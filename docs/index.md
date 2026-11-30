@@ -3,7 +3,7 @@ layout: default
 ---
 
 # 3D Human Motion Generation Research Papers
-### Automatically Updated on 2026.11.29
+### Automatically Updated on 2026.11.30
 ## Talking Face
 
 | Publish Date | Title | Authors | PDF | Code |
@@ -959,6 +959,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-27**|**M-WAM: Motion-Centric World Action Model**|Guangyang Wu et.al.|[2611.37674](http://arxiv.org/abs/2611.37674)|null|
+|**2026-11-27**|**CMC-WAM: Causal Mechanism Coupling for World Action Models**|Yao Zhou et.al.|[2611.37450](http://arxiv.org/abs/2611.37450)|null|
+|**2026-11-27**|**MoVelo: World-Grounded Human Motion Recovery with Feedback from Conditional Velocity Field**|Da Li et.al.|[2611.37331](http://arxiv.org/abs/2611.37331)|null|
+|**2026-11-27**|**TEEM: Task-Guided Event Evidence Memory for Long-Horizon Manipulation**|Bang Hu et.al.|[2611.37109](http://arxiv.org/abs/2611.37109)|null|
+|**2026-11-27**|**Quantitative Motion Memory: Enabling Vision-Language Models to Measure Motion Across Videos and Time**|Kyoungjin Jung et.al.|[2611.37019](http://arxiv.org/abs/2611.37019)|null|
+|**2026-11-27**|**Beyond Global Instructions: Stage-Aware Coordination for Long-Horizon VLA Manipulation**|Jingwei Zhang et.al.|[2611.37013](http://arxiv.org/abs/2611.37013)|null|
+|**2026-11-27**|**World-R0: A Unified Representation for World Modeling**|Yifeng Shi et.al.|[2611.37003](http://arxiv.org/abs/2611.37003)|null|
+|**2026-11-27**|**From Matching to Generation: Learning Hierarchical Semantic Motion IDs for Generative Text-to-Motion Retrieval**|Yizhou Chen et.al.|[2611.36827](http://arxiv.org/abs/2611.36827)|null|
+|**2026-11-27**|**SAGE-3D: Semantic-Aware 3D Representations for Generalizable Vision-Language-Action Models**|Pengxiang Ding et.al.|[2611.36815](http://arxiv.org/abs/2611.36815)|null|
+|**2026-11-27**|**InterRole: Late-Binding Interaction Evidence for Participant-Grounded Two-Person Motion Understanding**|Lin Wu et.al.|[2611.36812](http://arxiv.org/abs/2611.36812)|null|
 |**2026-11-25**|**Motion Beyond Pixels: Learning Future Visual Representations for Object-Centric Dynamics**|Chengzhi Zhao et.al.|[2611.34644](http://arxiv.org/abs/2611.34644)|null|
 |**2026-11-25**|**AGLR: Attribute-Guided Latent Refinement for Fine-Grained Humanoid Motion Generation and Editing**|Shuai Yuan et.al.|[2611.34519](http://arxiv.org/abs/2611.34519)|null|
 |**2026-11-25**|**Rehearse in 3D, Render in 2D: Physically Consistent and Editable Robot World Models**|Guangyu Liu et.al.|[2611.34288](http://arxiv.org/abs/2611.34288)|null|
@@ -2642,11 +2652,11 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-26**|**World2HOSI: A Multi-Expert Harness for Long-Horizon Human-Object-Scene Interaction Generation**|Jiushu Li et.al.|[2610.27725](http://arxiv.org/abs/2610.27725)|null|
 |**2026-11-24**|**COHERE4D: Training-Free Dense Surface Alignment for Coherent Metric 4D Human-Scene Reconstruction**|Zhumei Wang et.al.|[2611.32482](http://arxiv.org/abs/2611.32482)|null|
 |**2026-11-18**|**Inhabitant: An Agent Framework for Long-Horizon Human-Scene Interaction with Spatial Control and Quantitative Feedback**|Yao Zhang et.al.|[2611.25005](http://arxiv.org/abs/2611.25005)|null|
 |**2026-11-15**|**SGIP: Learning Scene-Grounded Interaction Priors for Scene-Aware Human Motion Prediction**|Donghyeon Soon et.al.|[2611.20076](http://arxiv.org/abs/2611.20076)|null|
 |**2026-11-09**|**3R-Adapter: Retrieval, Rewiring, and Refinement for Efficient Adaptation of 3D Reconstruction Model**|Zixiang Ai et.al.|[2611.11964](http://arxiv.org/abs/2611.11964)|null|
-|**2026-10-20**|**World2HOSI: A Multi-Expert Harness for Long-Horizon Human-Object-Scene Interaction Generation**|Jiushu Li et.al.|[2610.27725](http://arxiv.org/abs/2610.27725)|null|
 |**2026-10-20**|**InteractAgent: Agentic Human Motion Interaction with Memory-Augmented Reflection**|Senhe Zhang et.al.|[2610.25649](http://arxiv.org/abs/2610.25649)|null|
 |**2026-10-18**|**Generative Embodied Multiple Behavior Control Systems for Human-like Agents**|Chongyu Bao et.al.|[2609.22691](http://arxiv.org/abs/2609.22691)|null|
 |**2026-10-16**|**HAPACT: A Benchmark For Human-Centric Physical Impact Localization in Movies**|Youngrae Kim et.al.|[2610.22895](http://arxiv.org/abs/2610.22895)|null|
@@ -2822,6 +2832,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-26**|**DexHLM: An Egocentric Dexterous Human Loco-Manipulation Dataset for Humanoids with Tactile Prediction**|Zhenyu Wei et.al.|[2611.35954](http://arxiv.org/abs/2611.35954)|null|
+|**2026-11-26**|**COACT: Learning Human-Humanoid Collaborative Carrying via Contact-Guided Motion Tracking**|Yibo Xia et.al.|[2611.35808](http://arxiv.org/abs/2611.35808)|null|
 |**2026-11-25**|**FineDex: Bridging Fine-Grained Human-Object Interaction Generation to Dexterous Humanoid Manipulation**|Yujia Zeng et.al.|[2611.34884](http://arxiv.org/abs/2611.34884)|null|
 |**2026-11-25**|**CamAct: Learning Robotic Manipulation from In-the-Wild Videos via Camera Motion**|Haoming Gu et.al.|[2611.34257](http://arxiv.org/abs/2611.34257)|null|
 |**2026-11-24**|**HARI4D: Hand-Articulation Aware 4D Reconstruction of Human-Object Interaction**|Semin Kim et.al.|[2611.32932](http://arxiv.org/abs/2611.32932)|null|
@@ -3210,6 +3222,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-27**|**When Hospital Robots Ask Staff for Help: Forecasting Human Support in Robot Dispatch**|Krzysztof Siwek et.al.|[2611.37626](http://arxiv.org/abs/2611.37626)|null|
+|**2026-11-27**|**Vibe Coding Reality: Rapid Prototyping of Spatially Aware Augmented Reality Applications**|Jan Kolberg et.al.|[2611.37505](http://arxiv.org/abs/2611.37505)|null|
+|**2026-11-27**|**Comparing Dialogue Management Strategies with a Modular Platform for Conversational Agent Voting Advice Applications**|Selene Báez Santamaría et.al.|[2611.37484](http://arxiv.org/abs/2611.37484)|null|
+|**2026-11-27**|**Towards Human-Like Interaction: A Structured Psychological Computation Framework for Persistent Personality, Dynamic Affect, and Experiential Learning**|Haotian Lan et.al.|[2611.37352](http://arxiv.org/abs/2611.37352)|null|
+|**2026-11-27**|**Constraint-Aware Decision Support for Tactical Air Mission Planning**|Hasan Taha Bagci et.al.|[2611.37335](http://arxiv.org/abs/2611.37335)|null|
+|**2026-11-27**|**AI Disclosure Penalizes Source Authenticity More Than Intended Use**|Minsu Park et.al.|[2611.37021](http://arxiv.org/abs/2611.37021)|null|
+|**2026-11-27**|**When Models Disagree with the Majority: Human-Supported Errors in Dynamic Facial Expression Recognition**|Yash Pandey et.al.|[2611.36984](http://arxiv.org/abs/2611.36984)|null|
+|**2026-11-27**|**Stitching Well-being: Negotiating Embodied Engagement with an Embroidery Toolkit among Female STEM Students**|Xinglin Sun et.al.|[2611.36961](http://arxiv.org/abs/2611.36961)|null|
+|**2026-11-27**|**HandContextLLM: Task-Aware Evidence Selection for Continuous Hand-Task Understanding and Forecasting**|Chiyue Wang et.al.|[2611.36854](http://arxiv.org/abs/2611.36854)|null|
+|**2026-11-27**|**Scout: A Game-Based Framework for Teaching Token, Energy, and Water Awareness in AI-Assisted Programming**|Abdur R. Shahid et.al.|[2611.36822](http://arxiv.org/abs/2611.36822)|null|
 |**2026-11-25**|**MidasTUI: Instant Tangible User Interfaces for Wearable Displays using Everyday Objects**|Wen Ying et.al.|[2611.34945](http://arxiv.org/abs/2611.34945)|null|
 |**2026-11-25**|**Supporting Without Taking Over: AI Support in Gratitude Writing**|Thu Bui et.al.|[2611.34673](http://arxiv.org/abs/2611.34673)|null|
 |**2026-11-25**|**Procedure Inference as Memory: Learning Recruiter Decision Procedures from OKF-Structured Episodes in Multi-Session Hiring Assistants**|Praveen Kumar Bodigutla et.al.|[2611.34576](http://arxiv.org/abs/2611.34576)|null|
