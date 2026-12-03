@@ -3,7 +3,7 @@ layout: default
 ---
 
 # 3D Human Motion Generation Research Papers
-### Automatically Updated on 2026.12.01
+### Automatically Updated on 2026.12.03
 ## Talking Face
 
 | Publish Date | Title | Authors | PDF | Code |
@@ -959,6 +959,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-02**|**WAMderer: Spatially Grounded World-Action Model for Coherent Traversals**|Siyoon Jin et.al.|[2612.04359](http://arxiv.org/abs/2612.04359)|null|
+|**2026-12-02**|**SomaWAM: Learning How the Body Meets the World**|Yinxi Wang et.al.|[2612.04358](http://arxiv.org/abs/2612.04358)|null|
+|**2026-12-02**|**Look Back, Look Ahead, Act Now: Bridging World Prediction and Robot Action**|Zuoxu Wang et.al.|[2612.04141](http://arxiv.org/abs/2612.04141)|null|
+|**2026-12-02**|**PACE: Progress Actively-internalized Conditioning Execution for Long-horizon Manipulation**|Fei Ni et.al.|[2612.04051](http://arxiv.org/abs/2612.04051)|null|
+|**2026-12-02**|**Denoising-Time Heterogeneity in VLA Action Generation: A Controlled Study via Step-Wise Expert Aggregation**|Baolong Gao et.al.|[2612.03961](http://arxiv.org/abs/2612.03961)|null|
+|**2026-12-02**|**EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands**|Zuxing Lu et.al.|[2612.03948](http://arxiv.org/abs/2612.03948)|null|
+|**2026-12-02**|**Beyond Static Policies: Deployment-Time Intelligence Across the Execution Timeline of Vision-Language-Action Models**|Xuan Dong et.al.|[2612.03897](http://arxiv.org/abs/2612.03897)|null|
+|**2026-12-02**|**Test-Time Self-Supervised Learning for Motion Diffusion from Occluded Videos**|Zihao Wu et.al.|[2612.03722](http://arxiv.org/abs/2612.03722)|null|
+|**2026-12-02**|**Language-Guided Vision-Token Selection for Communication-Efficient Split Inference of Vision-Language-Action Models**|Takumi Majima et.al.|[2612.03186](http://arxiv.org/abs/2612.03186)|null|
+|**2026-12-01**|**RoCoCo: Role-Controllable Co-Generation of Video and 3D Motion for Two-Person Interactions**|Maksat Kengeskanov et.al.|[2612.02450](http://arxiv.org/abs/2612.02450)|null|
 |**2026-11-27**|**M-WAM: Motion-Centric World Action Model**|Guangyang Wu et.al.|[2611.37674](http://arxiv.org/abs/2611.37674)|null|
 |**2026-11-27**|**CMC-WAM: Causal Mechanism Coupling for World Action Models**|Yao Zhou et.al.|[2611.37450](http://arxiv.org/abs/2611.37450)|null|
 |**2026-11-27**|**MoVelo: World-Grounded Human Motion Recovery with Feedback from Conditional Velocity Field**|Da Li et.al.|[2611.37331](http://arxiv.org/abs/2611.37331)|null|
@@ -2652,6 +2662,9 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-02**|**H-MoGe: Leveraging Human-Scale Cues for Metric Monocular Geometry**|Kaiwen Wang et.al.|[2612.03132](http://arxiv.org/abs/2612.03132)|null|
+|**2026-12-02**|**ENACT: Single-Image Human-Scene Interaction Motion from Language via Foundation-Model Orchestration**|Sreehari Rajan et.al.|[2612.02234](http://arxiv.org/abs/2612.02234)|null|
+|**2026-12-01**|**Recovering Humans in Context: Joint 4D Scene and Human Body Reconstruction from Monocular Video**|Dror Moran et.al.|[2612.02040](http://arxiv.org/abs/2612.02040)|null|
 |**2026-11-26**|**World2HOSI: A Multi-Expert Harness for Long-Horizon Human-Object-Scene Interaction Generation**|Jiushu Li et.al.|[2610.27725](http://arxiv.org/abs/2610.27725)|null|
 |**2026-11-24**|**COHERE4D: Training-Free Dense Surface Alignment for Coherent Metric 4D Human-Scene Reconstruction**|Zhumei Wang et.al.|[2611.32482](http://arxiv.org/abs/2611.32482)|null|
 |**2026-11-18**|**Inhabitant: An Agent Framework for Long-Horizon Human-Scene Interaction with Spatial Control and Quantitative Feedback**|Yao Zhang et.al.|[2611.25005](http://arxiv.org/abs/2611.25005)|null|
@@ -2832,6 +2845,13 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-02**|**Rover: Interaction-Preserving Video Reshooting**|Chaoyue Song et.al.|[2612.04354](http://arxiv.org/abs/2612.04354)|null|
+|**2026-12-02**|**EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands**|Zuxing Lu et.al.|[2612.03948](http://arxiv.org/abs/2612.03948)|null|
+|**2026-12-01**|**Aligning Arm-Guided Prosthetic Hands with Latent Human Intent through Uncertainty-Aware Semantic Reasoning**|Zhaoda Du et.al.|[2612.02685](http://arxiv.org/abs/2612.02685)|null|
+|**2026-11-30**|**Art2Sim: Learning Physically Executable Full-Body Humanoid Interaction with Articulated Objects from Video Priors**|Hang Ye et.al.|[2611.41803](http://arxiv.org/abs/2611.41803)|null|
+|**2026-11-30**|**Long-Term Composition of Human-Object Interactions**|Dayoung Gong et.al.|[2611.40241](http://arxiv.org/abs/2611.40241)|null|
+|**2026-11-29**|**Amortizing Object-Trajectory Tracking with a Differentiable Contact World Model**|Zhewen He et.al.|[2611.39343](http://arxiv.org/abs/2611.39343)|null|
+|**2026-11-28**|**A multi-domain physical AI agent for operating energy systems**|Yoon Pyo Lee et.al.|[2611.39146](http://arxiv.org/abs/2611.39146)|null|
 |**2026-11-26**|**DexHLM: An Egocentric Dexterous Human Loco-Manipulation Dataset for Humanoids with Tactile Prediction**|Zhenyu Wei et.al.|[2611.35954](http://arxiv.org/abs/2611.35954)|null|
 |**2026-11-26**|**COACT: Learning Human-Humanoid Collaborative Carrying via Contact-Guided Motion Tracking**|Yibo Xia et.al.|[2611.35808](http://arxiv.org/abs/2611.35808)|null|
 |**2026-11-25**|**FineDex: Bridging Fine-Grained Human-Object Interaction Generation to Dexterous Humanoid Manipulation**|Yujia Zeng et.al.|[2611.34884](http://arxiv.org/abs/2611.34884)|null|
@@ -3222,6 +3242,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-02**|**Inferring cognitive profiles with cognition-conditioned deep inverse planning**|Sounak Banerjee et.al.|[2612.04336](http://arxiv.org/abs/2612.04336)|null|
+|**2026-12-02**|**Machine Learning-Based Prediction of MaaS Availabilities for Sustainable, Intermodal Mobility**|Uwe Zeltmann et.al.|[2612.04245](http://arxiv.org/abs/2612.04245)|null|
+|**2026-12-02**|**Shell or Screen? Benchmarking Personal Assistant Agents on a Computer in Use**|Kangjia Zhao et.al.|[2612.04217](http://arxiv.org/abs/2612.04217)|null|
+|**2026-12-02**|**SYNAPSE: a browser-based platform for designing and running cognitive experiments in indoor-environment research**|Puneet Tomar et.al.|[2612.03842](http://arxiv.org/abs/2612.03842)|null|
+|**2026-12-02**|**SuriTrain: A Platform to Train Network Intrusion Detection Rule Engineers**|Koen T. W. Teuwen et.al.|[2612.03796](http://arxiv.org/abs/2612.03796)|null|
+|**2026-12-02**|**Boring Killer: Staged Defamiliarization for Camera-Mediated Everyday XR Narration**|Qing Zhang et.al.|[2612.03574](http://arxiv.org/abs/2612.03574)|null|
+|**2026-12-02**|**Tracing Collaborative Knowledge Construction under GenAI Facilitation**|Yujing Zhang et.al.|[2612.03526](http://arxiv.org/abs/2612.03526)|null|
+|**2026-12-02**|**Synthetic Reference Audio: Generated Sound as an Intermediate Step to Real Library Recordings in Film Sound Design**|Christoph Johannes Weber et.al.|[2612.03517](http://arxiv.org/abs/2612.03517)|null|
+|**2026-12-02**|**Mixture-of-Readers (MoRe): Enabling Scanpath Generation for Different Reader Groups**|Anna Bondar et.al.|[2612.03499](http://arxiv.org/abs/2612.03499)|null|
+|**2026-12-02**|**Exploring AI-Mediated Bi-Directional Assistance for Online Sharing Activities**|Zeyu Wang et.al.|[2612.03478](http://arxiv.org/abs/2612.03478)|null|
 |**2026-11-27**|**When Hospital Robots Ask Staff for Help: Forecasting Human Support in Robot Dispatch**|Krzysztof Siwek et.al.|[2611.37626](http://arxiv.org/abs/2611.37626)|null|
 |**2026-11-27**|**Vibe Coding Reality: Rapid Prototyping of Spatially Aware Augmented Reality Applications**|Jan Kolberg et.al.|[2611.37505](http://arxiv.org/abs/2611.37505)|null|
 |**2026-11-27**|**Comparing Dialogue Management Strategies with a Modular Platform for Conversational Agent Voting Advice Applications**|Selene Báez Santamaría et.al.|[2611.37484](http://arxiv.org/abs/2611.37484)|null|
