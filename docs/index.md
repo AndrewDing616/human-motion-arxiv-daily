@@ -3,7 +3,7 @@ layout: default
 ---
 
 # 3D Human Motion Generation Research Papers
-### Automatically Updated on 2026.12.03
+### Automatically Updated on 2026.12.05
 ## Talking Face
 
 | Publish Date | Title | Authors | PDF | Code |
@@ -959,6 +959,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-03**|**EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture**|Wataru Ikeda et.al.|[2612.06320](http://arxiv.org/abs/2612.06320)|null|
+|**2026-12-03**|**RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos**|Mingfei Chen et.al.|[2612.06297](http://arxiv.org/abs/2612.06297)|null|
+|**2026-12-03**|**WAX: Grounding World-Action Representation for Cross-Embodiment Robot Learning**|Zhihao Sun et.al.|[2612.06185](http://arxiv.org/abs/2612.06185)|null|
+|**2026-12-03**|**RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model**|Chenhui Dong et.al.|[2612.06159](http://arxiv.org/abs/2612.06159)|null|
+|**2026-12-03**|**Beyond Joint Angles: Exploring Structured Kinematic Representations for LLM-Based Motion Understanding**|Xiangxin Cheng et.al.|[2612.05802](http://arxiv.org/abs/2612.05802)|null|
+|**2026-12-03**|**GuidedVTLA: Where Proactive Tactile Guidance Meets Reactive Tactile Refinement**|Shengqi Xu et.al.|[2612.05631](http://arxiv.org/abs/2612.05631)|null|
+|**2026-12-03**|**InterPlay: Bridging Physical Simulation and Flexible Video Generation**|León Begiristain et.al.|[2612.05419](http://arxiv.org/abs/2612.05419)|null|
+|**2026-12-03**|**MotionRelay: Real-Time Generation and Continuous Execution of Long-Horizon Humanoid Motions**|Yuwei Gui et.al.|[2612.05191](http://arxiv.org/abs/2612.05191)|null|
+|**2026-12-03**|**PEACH: Grasping Fast, Accelerating Objects with a VLA and High-Speed Vision**|Taiga Ohbe et.al.|[2612.05027](http://arxiv.org/abs/2612.05027)|null|
+|**2026-12-03**|**In4Graph: Incremental Global-Temporal 4D Scene Graph Generation for Dynamic Human Environments**|Jaewon Bae et.al.|[2612.04994](http://arxiv.org/abs/2612.04994)|null|
 |**2026-12-02**|**WAMderer: Spatially Grounded World-Action Model for Coherent Traversals**|Siyoon Jin et.al.|[2612.04359](http://arxiv.org/abs/2612.04359)|null|
 |**2026-12-02**|**SomaWAM: Learning How the Body Meets the World**|Yinxi Wang et.al.|[2612.04358](http://arxiv.org/abs/2612.04358)|null|
 |**2026-12-02**|**Look Back, Look Ahead, Act Now: Bridging World Prediction and Robot Action**|Zuoxu Wang et.al.|[2612.04141](http://arxiv.org/abs/2612.04141)|null|
@@ -2662,6 +2672,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-03**|**InterWeave: Bring Human-Object Interactions into 3D Scenes via Hierarchical Motion and Contact Generation**|Yukang Gao et.al.|[2612.05040](http://arxiv.org/abs/2612.05040)|null|
 |**2026-12-02**|**H-MoGe: Leveraging Human-Scale Cues for Metric Monocular Geometry**|Kaiwen Wang et.al.|[2612.03132](http://arxiv.org/abs/2612.03132)|null|
 |**2026-12-02**|**ENACT: Single-Image Human-Scene Interaction Motion from Language via Foundation-Model Orchestration**|Sreehari Rajan et.al.|[2612.02234](http://arxiv.org/abs/2612.02234)|null|
 |**2026-12-01**|**Recovering Humans in Context: Joint 4D Scene and Human Body Reconstruction from Monocular Video**|Dror Moran et.al.|[2612.02040](http://arxiv.org/abs/2612.02040)|null|
@@ -2845,6 +2856,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-03**|**InterWeave: Bring Human-Object Interactions into 3D Scenes via Hierarchical Motion and Contact Generation**|Yukang Gao et.al.|[2612.05040](http://arxiv.org/abs/2612.05040)|null|
+|**2026-12-03**|**In4Graph: Incremental Global-Temporal 4D Scene Graph Generation for Dynamic Human Environments**|Jaewon Bae et.al.|[2612.04994](http://arxiv.org/abs/2612.04994)|null|
 |**2026-12-02**|**Rover: Interaction-Preserving Video Reshooting**|Chaoyue Song et.al.|[2612.04354](http://arxiv.org/abs/2612.04354)|null|
 |**2026-12-02**|**EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands**|Zuxing Lu et.al.|[2612.03948](http://arxiv.org/abs/2612.03948)|null|
 |**2026-12-01**|**Aligning Arm-Guided Prosthetic Hands with Latent Human Intent through Uncertainty-Aware Semantic Reasoning**|Zhaoda Du et.al.|[2612.02685](http://arxiv.org/abs/2612.02685)|null|
@@ -3242,6 +3255,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-03**|**RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos**|Mingfei Chen et.al.|[2612.06297](http://arxiv.org/abs/2612.06297)|null|
+|**2026-12-03**|**Compensating for Time Delay in Risk-Sensitive Teleoperation**|Mason O. Smith et.al.|[2612.06236](http://arxiv.org/abs/2612.06236)|null|
+|**2026-12-03**|**DarijaEEG: An EEG Corpus of Imagined and Articulated Speech in Moroccan Darija, with a Reproducible Decoding Benchmark**|Sanae Belfrouh et.al.|[2612.06184](http://arxiv.org/abs/2612.06184)|null|
+|**2026-12-03**|**Testing a Safety-Critical Matching Component of an LLM-Based Simulated Patient: Blind Test Sets, Overfitted Cut-offs and a Cascade**|Faaz Khan Mohammad et.al.|[2612.05991](http://arxiv.org/abs/2612.05991)|null|
+|**2026-12-03**|**TraceMetis: Towards Agent Comprehensibility**|Zhao Zhang et.al.|[2612.05953](http://arxiv.org/abs/2612.05953)|null|
+|**2026-12-03**|**Where Did This Come From, and Why? Giving Agents the Computation and Intent Behind Every Output with marimo-lens**|Péter Ferenc Gyarmati et.al.|[2612.05904](http://arxiv.org/abs/2612.05904)|null|
+|**2026-12-03**|**Deciding before AI advice: Greater perceived ownership, no later advantage in health-claim verification**|Christoph Trattner et.al.|[2612.05758](http://arxiv.org/abs/2612.05758)|null|
+|**2026-12-03**|**Invisible Repair Work in Live Lectures: Where AI Can Augment the Lecturer-Student Loop**|Lai Wei et.al.|[2612.05573](http://arxiv.org/abs/2612.05573)|null|
+|**2026-12-03**|**MayDay, Workplace Companion AI**|Azarang Etemadi et.al.|[2612.05502](http://arxiv.org/abs/2612.05502)|null|
+|**2026-12-03**|**Whose Taste Is It Anyway? How Visual Preference Models Represent Individuals**|Selin Dursun et.al.|[2612.05377](http://arxiv.org/abs/2612.05377)|null|
 |**2026-12-02**|**Inferring cognitive profiles with cognition-conditioned deep inverse planning**|Sounak Banerjee et.al.|[2612.04336](http://arxiv.org/abs/2612.04336)|null|
 |**2026-12-02**|**Machine Learning-Based Prediction of MaaS Availabilities for Sustainable, Intermodal Mobility**|Uwe Zeltmann et.al.|[2612.04245](http://arxiv.org/abs/2612.04245)|null|
 |**2026-12-02**|**Shell or Screen? Benchmarking Personal Assistant Agents on a Computer in Use**|Kangjia Zhao et.al.|[2612.04217](http://arxiv.org/abs/2612.04217)|null|
