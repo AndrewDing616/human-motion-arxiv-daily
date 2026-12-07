@@ -3,7 +3,7 @@ layout: default
 ---
 
 # 3D Human Motion Generation Research Papers
-### Automatically Updated on 2026.12.06
+### Automatically Updated on 2026.12.07
 ## Talking Face
 
 | Publish Date | Title | Authors | PDF | Code |
@@ -959,6 +959,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-04**|**MotionEVA: Real-Time Streaming Text-to-Motion Synthesis with Empirical Variational Autoencoders**|Riku Takahashi et.al.|[2612.07664](http://arxiv.org/abs/2612.07664)|null|
+|**2026-12-04**|**StaDy: Factorizing the World into Static and Dynamic via Likelihood Matching**|Frank Fundel et.al.|[2612.07632](http://arxiv.org/abs/2612.07632)|null|
+|**2026-12-04**|**AM-TEC: Action-Relevant Multimodal Token Routing via Expert Choice in Vision-Language-Action Models**|Shichao Fan et.al.|[2612.07450](http://arxiv.org/abs/2612.07450)|null|
+|**2026-12-04**|**PACE: Predicting Action-Critical Evidence for KV Cache Compression in GUI Agents**|Haoxiang Lei et.al.|[2612.07418](http://arxiv.org/abs/2612.07418)|null|
+|**2026-12-04**|**RaDiGen: Radar Data Generation via Multi-Channel Conditional Diffusion**|Anming Bai et.al.|[2612.07217](http://arxiv.org/abs/2612.07217)|null|
+|**2026-12-04**|**Human Motion Tracking with a Kinematic Parameterization of Extremal Contours**|David Knossow et.al.|[2612.07108](http://arxiv.org/abs/2612.07108)|null|
+|**2026-12-04**|**From Expert Paths to Task Failure: Visual Backdoors in MoE Robot Policies**|Linghan Chen et.al.|[2612.07000](http://arxiv.org/abs/2612.07000)|null|
+|**2026-12-04**|**OmniStage: Directable Video Generation by Routing Unaligned Appearance References to Coarse 3D Geometry**|Jiayi Wu et.al.|[2612.06925](http://arxiv.org/abs/2612.06925)|null|
+|**2026-12-04**|**CoRGI: Collision-Aware VLA Replanning via Adaptive Guidance and Tail-to-Latent Initialization**|Jumin Lee et.al.|[2612.06850](http://arxiv.org/abs/2612.06850)|null|
+|**2026-12-04**|**$Φ$ -WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation**|Shuaiyang Xie et.al.|[2612.06836](http://arxiv.org/abs/2612.06836)|null|
 |**2026-12-03**|**EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture**|Wataru Ikeda et.al.|[2612.06320](http://arxiv.org/abs/2612.06320)|null|
 |**2026-12-03**|**RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos**|Mingfei Chen et.al.|[2612.06297](http://arxiv.org/abs/2612.06297)|null|
 |**2026-12-03**|**WAX: Grounding World-Action Representation for Cross-Embodiment Robot Learning**|Zhihao Sun et.al.|[2612.06185](http://arxiv.org/abs/2612.06185)|null|
@@ -2672,7 +2682,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-12-03**|**InterWeave: Bring Human-Object Interactions into 3D Scenes via Hierarchical Motion and Contact Generation**|Yukang Gao et.al.|[2612.05040](http://arxiv.org/abs/2612.05040)|null|
+|**2026-12-04**|**InterWeave: Bring Human-Object Interactions into 3D Scenes via Hierarchical Motion and Contact Generation**|Yukang Gao et.al.|[2612.05040](http://arxiv.org/abs/2612.05040)|null|
 |**2026-12-02**|**H-MoGe: Leveraging Human-Scale Cues for Metric Monocular Geometry**|Kaiwen Wang et.al.|[2612.03132](http://arxiv.org/abs/2612.03132)|null|
 |**2026-12-02**|**ENACT: Single-Image Human-Scene Interaction Motion from Language via Foundation-Model Orchestration**|Sreehari Rajan et.al.|[2612.02234](http://arxiv.org/abs/2612.02234)|null|
 |**2026-12-01**|**Recovering Humans in Context: Joint 4D Scene and Human Body Reconstruction from Monocular Video**|Dror Moran et.al.|[2612.02040](http://arxiv.org/abs/2612.02040)|null|
@@ -2856,7 +2866,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-12-03**|**InterWeave: Bring Human-Object Interactions into 3D Scenes via Hierarchical Motion and Contact Generation**|Yukang Gao et.al.|[2612.05040](http://arxiv.org/abs/2612.05040)|null|
+|**2026-12-04**|**InterWeave: Bring Human-Object Interactions into 3D Scenes via Hierarchical Motion and Contact Generation**|Yukang Gao et.al.|[2612.05040](http://arxiv.org/abs/2612.05040)|null|
+|**2026-12-03**|**O-JAT: Object-centric Reasoning-Action-Observation Joint Agentic Training for Video Understanding**|Qi Long et.al.|[2612.06478](http://arxiv.org/abs/2612.06478)|null|
 |**2026-12-03**|**In4Graph: Incremental Global-Temporal 4D Scene Graph Generation for Dynamic Human Environments**|Jaewon Bae et.al.|[2612.04994](http://arxiv.org/abs/2612.04994)|null|
 |**2026-12-02**|**Rover: Interaction-Preserving Video Reshooting**|Chaoyue Song et.al.|[2612.04354](http://arxiv.org/abs/2612.04354)|null|
 |**2026-12-02**|**EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands**|Zuxing Lu et.al.|[2612.03948](http://arxiv.org/abs/2612.03948)|null|
@@ -3255,6 +3266,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-04**|**"This AI Can Make Mistakes": How Disclaimer Wording Affects Reliance on a Biased AI**|Katherine Zellner et.al.|[2612.07938](http://arxiv.org/abs/2612.07938)|null|
+|**2026-12-04**|**BanglaMedKG: An Integrated Knowledge Graph of Bangladeshi Medicinal Plants for Biomedical Knowledge Exploration**|Sumaiya Islam et.al.|[2612.07882](http://arxiv.org/abs/2612.07882)|null|
+|**2026-12-04**|**EIDORA: The Embedding Space Explorer for Collection Data**|Tillmann Ohm et.al.|[2612.07877](http://arxiv.org/abs/2612.07877)|null|
+|**2026-12-04**|**Beyond the Helpline Number: How College Students Envision Safer Use of General-Purpose AI Chatbots in Mental Health Contexts**|Shyama Prasad Dash et.al.|[2612.07871](http://arxiv.org/abs/2612.07871)|null|
+|**2026-12-04**|**Misconceptions in CS Students' Mental Models of AI Code Completion Tools**|Rahad Arman Nabid et.al.|[2612.07827](http://arxiv.org/abs/2612.07827)|null|
+|**2026-12-04**|**Expected Comfort in Embodied Learning: A Framework of Design Considerations and a Validated Measurement Scale**|Xiaoxuan Li et.al.|[2612.07801](http://arxiv.org/abs/2612.07801)|null|
+|**2026-12-04**|**Belief-Based Geometric Policy Composition for Shared Autonomy**|Kay Pompetzki et.al.|[2612.07790](http://arxiv.org/abs/2612.07790)|null|
+|**2026-12-04**|**When AI Agents Fall Short: Evaluating Computer-Use Agents for Nonvisual Interaction**|Satwik Ram Kodandaram et.al.|[2612.07780](http://arxiv.org/abs/2612.07780)|null|
+|**2026-12-04**|**Exploring The Industry Transition To Post-Quantum Cryptography**|Ivana Singr Trummová et.al.|[2612.07544](http://arxiv.org/abs/2612.07544)|null|
+|**2026-12-04**|**Towards Scalable XR Haptics: Measuring, Generating, and Rendering Rich Physical Properties Across Diverse Objects**|Arata Jingu et.al.|[2612.07380](http://arxiv.org/abs/2612.07380)|null|
 |**2026-12-03**|**RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos**|Mingfei Chen et.al.|[2612.06297](http://arxiv.org/abs/2612.06297)|null|
 |**2026-12-03**|**Compensating for Time Delay in Risk-Sensitive Teleoperation**|Mason O. Smith et.al.|[2612.06236](http://arxiv.org/abs/2612.06236)|null|
 |**2026-12-03**|**DarijaEEG: An EEG Corpus of Imagined and Articulated Speech in Moroccan Darija, with a Reproducible Decoding Benchmark**|Sanae Belfrouh et.al.|[2612.06184](http://arxiv.org/abs/2612.06184)|null|
