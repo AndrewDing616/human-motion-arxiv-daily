@@ -3,7 +3,7 @@ layout: default
 ---
 
 # 3D Human Motion Generation Research Papers
-### Automatically Updated on 2026.12.07
+### Automatically Updated on 2026.12.08
 ## Talking Face
 
 | Publish Date | Title | Authors | PDF | Code |
