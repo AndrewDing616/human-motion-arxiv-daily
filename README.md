@@ -14,6 +14,16 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-07**|**SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation**|Bin Wang et.al.|[2612.11628](http://arxiv.org/abs/2612.11628)|null|
+|**2026-12-07**|**ACUC-FM: Anchored Contextual UtilityCalibrated Flow Matching for Multi-Agent Interactive Trajectory Prediction**|Yanping Wu et.al.|[2612.11458](http://arxiv.org/abs/2612.11458)|null|
+|**2026-12-07**|**Motion Prior Conditioning for Visual Trajectory Forecasting**|Jingxi Zhang et.al.|[2612.11311](http://arxiv.org/abs/2612.11311)|null|
+|**2026-12-07**|**Peekaboo: Visibility-Adaptive World-Action Models for Occlusion-Robust UAV Tracking**|Zile Guo et.al.|[2612.11224](http://arxiv.org/abs/2612.11224)|null|
+|**2026-12-07**|**SatMind: A Benchmark and Baseline for Target-Centric Satellite Video Understanding**|Luxiao Xu et.al.|[2612.11058](http://arxiv.org/abs/2612.11058)|null|
+|**2026-12-07**|**MIRROR: Motion-Internalized Reasoning with Reciprocal On-Policy Reinforcement for Unified Motion Generation and Understanding**|Wenhao Shen et.al.|[2612.11000](http://arxiv.org/abs/2612.11000)|null|
+|**2026-12-07**|**PhysTune: Closed-Loop Physical Alignment of Autoregressive Motion Diffusion**|Dohun Lim et.al.|[2612.10992](http://arxiv.org/abs/2612.10992)|null|
+|**2026-12-07**|**EMBODY: From Egocentric Human Demonstrations to Whole-Body Humanoid Loco-Manipulation**|Ilyass Taouil et.al.|[2612.10702](http://arxiv.org/abs/2612.10702)|null|
+|**2026-12-07**|**3D Human Motion Differencing**|Shiyao Xu et.al.|[2612.10465](http://arxiv.org/abs/2612.10465)|null|
+|**2026-12-07**|**KPE-AC: Kinetic Path Energy for Adaptive Chunking in Vision-Language-Action Models**|Junhyuk Lee et.al.|[2612.10401](http://arxiv.org/abs/2612.10401)|null|
 |**2026-12-04**|**MotionEVA: Real-Time Streaming Text-to-Motion Synthesis with Empirical Variational Autoencoders**|Riku Takahashi et.al.|[2612.07664](http://arxiv.org/abs/2612.07664)|null|
 |**2026-12-04**|**StaDy: Factorizing the World into Static and Dynamic via Likelihood Matching**|Frank Fundel et.al.|[2612.07632](http://arxiv.org/abs/2612.07632)|null|
 |**2026-12-04**|**AM-TEC: Action-Relevant Multimodal Token Routing via Expert Choice in Vision-Language-Action Models**|Shichao Fan et.al.|[2612.07450](http://arxiv.org/abs/2612.07450)|null|
@@ -1739,6 +1749,9 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-07**|**ELLSA-Bench: Towards Omnimodal Benchmarking of Closed-Loop Human-Scene-Robot Interaction**|Renrui Zhang et.al.|[2612.11226](http://arxiv.org/abs/2612.11226)|null|
+|**2026-12-05**|**Motion Streaming Needs Less History: A Future-Driven Model for Real-Time Responsive Human Motion and Interaction Generation**|Yingzhao Jian et.al.|[2612.08816](http://arxiv.org/abs/2612.08816)|null|
+|**2026-12-04**|**RoomActor: Metric Human Motion from a Single Photograph and a Sentence**|Jingong Chen et.al.|[2612.08348](http://arxiv.org/abs/2612.08348)|null|
 |**2026-12-04**|**InterWeave: Bring Human-Object Interactions into 3D Scenes via Hierarchical Motion and Contact Generation**|Yukang Gao et.al.|[2612.05040](http://arxiv.org/abs/2612.05040)|null|
 |**2026-12-02**|**H-MoGe: Leveraging Human-Scale Cues for Metric Monocular Geometry**|Kaiwen Wang et.al.|[2612.03132](http://arxiv.org/abs/2612.03132)|null|
 |**2026-12-02**|**ENACT: Single-Image Human-Scene Interaction Motion from Language via Foundation-Model Orchestration**|Sreehari Rajan et.al.|[2612.02234](http://arxiv.org/abs/2612.02234)|null|
@@ -1925,6 +1938,9 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-07**|**PhysTune: Closed-Loop Physical Alignment of Autoregressive Motion Diffusion**|Dohun Lim et.al.|[2612.10992](http://arxiv.org/abs/2612.10992)|null|
+|**2026-12-07**|**EMBODY: From Egocentric Human Demonstrations to Whole-Body Humanoid Loco-Manipulation**|Ilyass Taouil et.al.|[2612.10702](http://arxiv.org/abs/2612.10702)|null|
+|**2026-12-04**|**BeyondContact: Function-Aware Retargeting of Human-Object Interactions to Humanoids and New Objects**|Yusu Fang et.al.|[2612.08389](http://arxiv.org/abs/2612.08389)|null|
 |**2026-12-04**|**InterWeave: Bring Human-Object Interactions into 3D Scenes via Hierarchical Motion and Contact Generation**|Yukang Gao et.al.|[2612.05040](http://arxiv.org/abs/2612.05040)|null|
 |**2026-12-03**|**O-JAT: Object-centric Reasoning-Action-Observation Joint Agentic Training for Video Understanding**|Qi Long et.al.|[2612.06478](http://arxiv.org/abs/2612.06478)|null|
 |**2026-12-03**|**In4Graph: Incremental Global-Temporal 4D Scene Graph Generation for Dynamic Human Environments**|Jaewon Bae et.al.|[2612.04994](http://arxiv.org/abs/2612.04994)|null|
@@ -2327,6 +2343,16 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-07**|**Customizing Agents from Past Trajectories: An Interaction Design Space and Self-Grounded Probe**|Ningzhi Tang et.al.|[2612.11660](http://arxiv.org/abs/2612.11660)|null|
+|**2026-12-07**|**RaSTAR: Joint Multi-Person Tracking and Interaction-Aware Activity Recognition in Motion with mmWave Radar**|Zichao Shen et.al.|[2612.11655](http://arxiv.org/abs/2612.11655)|null|
+|**2026-12-07**|**What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction**|Yang Liu et.al.|[2612.11568](http://arxiv.org/abs/2612.11568)|null|
+|**2026-12-07**|**AI Usage Limits and Token Anxiety: The Effects of Resource Visibility on Model Selection, Prompting, and Trust in AI Recommendations**|Felicia Fang-Yi Tan et.al.|[2612.11559](http://arxiv.org/abs/2612.11559)|null|
+|**2026-12-07**|**It Speaks Like Me, but Can It Speak for Me? Curating Mimetic Agents for Delegated Workplace Communication**|Portia Wang et.al.|[2612.11555](http://arxiv.org/abs/2612.11555)|null|
+|**2026-12-07**|**Useful to Me, Harmful to Society: Young Adults' LLM Use, Purpose Repertoires, and Assessments of Societal Impact**|Eve Spiro et.al.|[2612.11487](http://arxiv.org/abs/2612.11487)|null|
+|**2026-12-07**|**Counting repetitions in continuous strength workouts from one inertial sensor**|Dimitri Werwein et.al.|[2612.11464](http://arxiv.org/abs/2612.11464)|null|
+|**2026-12-07**|**Chat-First Data Analytics**|Ulrich Matter et.al.|[2612.11415](http://arxiv.org/abs/2612.11415)|null|
+|**2026-12-07**|**Rethinking Frictionless Design: A NeuroIS Investigation of Intentional Friction in Generative AI-Assisted Task Performance**|K. Sollazzo et.al.|[2612.11295](http://arxiv.org/abs/2612.11295)|null|
+|**2026-12-07**|**Evaluating the Usability of Password Managers in Virtual Reality**|Emiram Kablo et.al.|[2612.11220](http://arxiv.org/abs/2612.11220)|null|
 |**2026-12-04**|**"This AI Can Make Mistakes": How Disclaimer Wording Affects Reliance on a Biased AI**|Katherine Zellner et.al.|[2612.07938](http://arxiv.org/abs/2612.07938)|null|
 |**2026-12-04**|**BanglaMedKG: An Integrated Knowledge Graph of Bangladeshi Medicinal Plants for Biomedical Knowledge Exploration**|Sumaiya Islam et.al.|[2612.07882](http://arxiv.org/abs/2612.07882)|null|
 |**2026-12-04**|**EIDORA: The Embedding Space Explorer for Collection Data**|Tillmann Ohm et.al.|[2612.07877](http://arxiv.org/abs/2612.07877)|null|
