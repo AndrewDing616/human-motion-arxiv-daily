@@ -3,7 +3,7 @@ layout: default
 ---
 
 # 3D Human Motion Generation Research Papers
-### Automatically Updated on 2026.12.08
+### Automatically Updated on 2026.12.09
 ## Talking Face
 
 | Publish Date | Title | Authors | PDF | Code |
@@ -959,6 +959,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-08**|**VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models**|Zijing Hu et.al.|[2612.13611](http://arxiv.org/abs/2612.13611)|null|
+|**2026-12-08**|**Robust, Then Precise: Making Video Models Great Point Trackers**|Kolja Bauer et.al.|[2612.13468](http://arxiv.org/abs/2612.13468)|null|
+|**2026-12-08**|**LeapBot-CE: Learning Cloud-Edge Interfaces for Asynchronous World Action Models**|Daojie Peng et.al.|[2612.13438](http://arxiv.org/abs/2612.13438)|null|
+|**2026-12-08**|**Beyond the Executed Prefix: Risk-Aware Full-Chunk Optimization for Robotic Manipulation**|Junjie Ding et.al.|[2612.13380](http://arxiv.org/abs/2612.13380)|null|
+|**2026-12-08**|**MotionMontage: Towards Controllable Cinematic Human-Camera Motion Generation**|Ruizhang Xu et.al.|[2612.13372](http://arxiv.org/abs/2612.13372)|null|
+|**2026-12-08**|**Detection of Moving Objects via an Event-based Camera and a Fast Steering Mirror**|Chathushka Ranasinghe et.al.|[2612.13074](http://arxiv.org/abs/2612.13074)|null|
+|**2026-12-08**|**Retrospection, Inspection and Prospection: Holistic Temporal Modeling for Vision-and-Language Navigation**|Nan Song et.al.|[2612.13021](http://arxiv.org/abs/2612.13021)|null|
+|**2026-12-08**|**Motion Atlas: Zero-Shot Humanoid Control via Execution-Aware Graph Search**|Gao Zhu et.al.|[2612.12968](http://arxiv.org/abs/2612.12968)|null|
+|**2026-12-08**|**RoboAct-WorldVLA: Reinforcing Action Generation with a Latent Action-Understanding World Model**|Zhiyuan Zhang et.al.|[2612.12818](http://arxiv.org/abs/2612.12818)|null|
+|**2026-12-08**|**HU2NUT: Human-Aware Humanoid Navigation Over Uneven Terrain via Hierarchical Deep Reinforcement Learning**|Wei Zhu et.al.|[2612.12609](http://arxiv.org/abs/2612.12609)|null|
 |**2026-12-07**|**SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation**|Bin Wang et.al.|[2612.11628](http://arxiv.org/abs/2612.11628)|null|
 |**2026-12-07**|**ACUC-FM: Anchored Contextual UtilityCalibrated Flow Matching for Multi-Agent Interactive Trajectory Prediction**|Yanping Wu et.al.|[2612.11458](http://arxiv.org/abs/2612.11458)|null|
 |**2026-12-07**|**Motion Prior Conditioning for Visual Trajectory Forecasting**|Jingxi Zhang et.al.|[2612.11311](http://arxiv.org/abs/2612.11311)|null|
@@ -3282,6 +3292,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-08**|**Engineering Markov Blankets for Clinical Triage: Triadic Active Inference Analysis of Interactive Scheduling Artifacts**|Cumhur Erkut et.al.|[2612.13629](http://arxiv.org/abs/2612.13629)|null|
+|**2026-12-08**|**A Taxonomy of Remote Support Functions for Passenger Road Vehicle Fleets**|Trusna Meher et.al.|[2612.13616](http://arxiv.org/abs/2612.13616)|null|
+|**2026-12-08**|**OfficeRL: Training Office-Editing Agents via Verified Task Synthesis**|Mingxuan Li et.al.|[2612.13448](http://arxiv.org/abs/2612.13448)|null|
+|**2026-12-08**|**Ambient Scribing as a Contrast Agent for Clinical Documentation**|Naren Akash et.al.|[2612.13360](http://arxiv.org/abs/2612.13360)|null|
+|**2026-12-08**|**Execution-Verified Multiagent Pipelines for Natural Language Visualization Code Generation**|Arian Yavari et.al.|[2612.13330](http://arxiv.org/abs/2612.13330)|null|
+|**2026-12-08**|**Designing Persistent Musical Metaverses: A Multi-Dimensional Framework for Interaction, Collaboration and Creative Space Organization**|Michel Buffa et.al.|[2612.13255](http://arxiv.org/abs/2612.13255)|null|
+|**2026-12-08**|**A dataset of phishing and legitimate emails with human classification judgments and psychometric profiles**|Giuseppe Desolda et.al.|[2612.13187](http://arxiv.org/abs/2612.13187)|null|
+|**2026-12-08**|**Artists' Strategies to Circumvent Representational Biases and Censorship in Text-to-Image Generation**|Mijntje de Groote et.al.|[2612.12955](http://arxiv.org/abs/2612.12955)|null|
+|**2026-12-08**|**Out of One, Many? A Logistic Regression Passes the Same Test**|Swaroop Panda et.al.|[2612.12946](http://arxiv.org/abs/2612.12946)|null|
+|**2026-12-08**|**XR and AI for Sustainable Building Renovation: An Integrated Measure-Model-Make Approach**|Gottfried Hofmann et.al.|[2612.12850](http://arxiv.org/abs/2612.12850)|null|
 |**2026-12-07**|**Customizing Agents from Past Trajectories: An Interaction Design Space and Self-Grounded Probe**|Ningzhi Tang et.al.|[2612.11660](http://arxiv.org/abs/2612.11660)|null|
 |**2026-12-07**|**RaSTAR: Joint Multi-Person Tracking and Interaction-Aware Activity Recognition in Motion with mmWave Radar**|Zichao Shen et.al.|[2612.11655](http://arxiv.org/abs/2612.11655)|null|
 |**2026-12-07**|**What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction**|Yang Liu et.al.|[2612.11568](http://arxiv.org/abs/2612.11568)|null|
