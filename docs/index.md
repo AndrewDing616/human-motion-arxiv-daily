@@ -3,7 +3,7 @@ layout: default
 ---
 
 # 3D Human Motion Generation Research Papers
-### Automatically Updated on 2026.12.09
+### Automatically Updated on 2026.12.10
 ## Talking Face
 
 | Publish Date | Title | Authors | PDF | Code |
@@ -959,6 +959,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-09**|**Gaia-VLA: A Geometric Spatial-Adaptive Vision-Language-Action Model**|Xin Liu et.al.|[2612.14139](http://arxiv.org/abs/2612.14139)|null|
+|**2026-12-08**|**GPS-VLA: Grounded Perceptual and Symbolic Memory for Vision-Language-Action Models**|Kumar Manas et.al.|[2612.14078](http://arxiv.org/abs/2612.14078)|null|
 |**2026-12-08**|**VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models**|Zijing Hu et.al.|[2612.13611](http://arxiv.org/abs/2612.13611)|null|
 |**2026-12-08**|**Robust, Then Precise: Making Video Models Great Point Trackers**|Kolja Bauer et.al.|[2612.13468](http://arxiv.org/abs/2612.13468)|null|
 |**2026-12-08**|**LeapBot-CE: Learning Cloud-Edge Interfaces for Asynchronous World Action Models**|Daojie Peng et.al.|[2612.13438](http://arxiv.org/abs/2612.13438)|null|
@@ -3292,6 +3294,12 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-09**|**Social touch from a humanoid robot can modulate medial frontal negativity**|Haruaki Fukuda et.al.|[2612.14267](http://arxiv.org/abs/2612.14267)|null|
+|**2026-12-09**|**Autonomous Driving as Physical AI Coach for High-Performance Driving**|Makoto Suminaka et.al.|[2612.14212](http://arxiv.org/abs/2612.14212)|null|
+|**2026-12-09**|**Exploring Within-Semester Course Workload Trends**|Conrad Borchers et.al.|[2612.14108](http://arxiv.org/abs/2612.14108)|null|
+|**2026-12-08**|**Creation Method of Komorebi Design Using Deep Learning and Evolutionary Algorithm**|Keita Kado et.al.|[2612.14083](http://arxiv.org/abs/2612.14083)|null|
+|**2026-12-08**|**VaniSetu: A Human-AI Collaborative Framework for Scalable Conversational Speech Corpus Creation in Low-Resource Settings**|Rishabh Kumar et.al.|[2612.13852](http://arxiv.org/abs/2612.13852)|null|
+|**2026-12-08**|**Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations**|George Koomullil et.al.|[2612.13798](http://arxiv.org/abs/2612.13798)|null|
 |**2026-12-08**|**Engineering Markov Blankets for Clinical Triage: Triadic Active Inference Analysis of Interactive Scheduling Artifacts**|Cumhur Erkut et.al.|[2612.13629](http://arxiv.org/abs/2612.13629)|null|
 |**2026-12-08**|**A Taxonomy of Remote Support Functions for Passenger Road Vehicle Fleets**|Trusna Meher et.al.|[2612.13616](http://arxiv.org/abs/2612.13616)|null|
 |**2026-12-08**|**OfficeRL: Training Office-Editing Agents via Verified Task Synthesis**|Mingxuan Li et.al.|[2612.13448](http://arxiv.org/abs/2612.13448)|null|
