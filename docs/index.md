@@ -3,7 +3,7 @@ layout: default
 ---
 
 # 3D Human Motion Generation Research Papers
-### Automatically Updated on 2026.12.10
+### Automatically Updated on 2026.12.11
 ## Talking Face
 
 | Publish Date | Title | Authors | PDF | Code |
@@ -959,6 +959,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-10**|**DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering**|Clinton Enwerem et.al.|[2612.17331](http://arxiv.org/abs/2612.17331)|null|
+|**2026-12-10**|**CoAct: Contact-Grounded Human-Scene Interaction Synthesis with Agent Guidance**|Xinyi Zhang et.al.|[2612.17010](http://arxiv.org/abs/2612.17010)|null|
+|**2026-12-10**|**CF-MoE: Decision-Aligned Credit Factorization for Mixture-of-Experts Agents**|Qiwei Zeng et.al.|[2612.16587](http://arxiv.org/abs/2612.16587)|null|
+|**2026-12-10**|**HandsInMotion: Anatomy-Guided Diffusion for Text- and Body-Conditioned 3D Hand Motion Synthesis**|Omar Ikne et.al.|[2612.16585](http://arxiv.org/abs/2612.16585)|null|
+|**2026-12-10**|**Casual Exo2Ego: From Third-Person Recordings to First-Person Videos**|Meng-Li Shih et.al.|[2612.16424](http://arxiv.org/abs/2612.16424)|null|
+|**2026-12-10**|**LabFixer: A Policy-Agnostic Execution Framework for Reliable Embodied Manipulation in Biomedical Laboratories**|Zhaohui Du et.al.|[2612.16223](http://arxiv.org/abs/2612.16223)|null|
+|**2026-12-10**|**Film2World: Reconstructing Worlds from Edited Films through Semantic and Geometric Reasoning**|Yijiang Liu et.al.|[2612.16144](http://arxiv.org/abs/2612.16144)|null|
+|**2026-12-10**|**Soft impedance learning in musculoskeletal simulation enables versatile knee exoskeleton control**|Ilseung Park et.al.|[2612.16077](http://arxiv.org/abs/2612.16077)|null|
+|**2026-12-10**|**Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models**|Sohyun An et.al.|[2612.15996](http://arxiv.org/abs/2612.15996)|null|
+|**2026-12-09**|**EgoStage: Scene-Grounded Egocentric Video and 3D Hand Motion Generation**|Bikram Boote et.al.|[2612.15791](http://arxiv.org/abs/2612.15791)|null|
 |**2026-12-09**|**Gaia-VLA: A Geometric Spatial-Adaptive Vision-Language-Action Model**|Xin Liu et.al.|[2612.14139](http://arxiv.org/abs/2612.14139)|null|
 |**2026-12-08**|**GPS-VLA: Grounded Perceptual and Symbolic Memory for Vision-Language-Action Models**|Kumar Manas et.al.|[2612.14078](http://arxiv.org/abs/2612.14078)|null|
 |**2026-12-08**|**VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models**|Zijing Hu et.al.|[2612.13611](http://arxiv.org/abs/2612.13611)|null|
@@ -2704,6 +2714,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-10**|**Dwell3R: Streaming 4D Human-Scene Reconstruction with Persistent Spatiotemporal Memory**|Pradyumna YM et.al.|[2612.17158](http://arxiv.org/abs/2612.17158)|null|
+|**2026-12-10**|**CoAct: Contact-Grounded Human-Scene Interaction Synthesis with Agent Guidance**|Xinyi Zhang et.al.|[2612.17010](http://arxiv.org/abs/2612.17010)|null|
 |**2026-12-07**|**ELLSA-Bench: Towards Omnimodal Benchmarking of Closed-Loop Human-Scene-Robot Interaction**|Renrui Zhang et.al.|[2612.11226](http://arxiv.org/abs/2612.11226)|null|
 |**2026-12-05**|**Motion Streaming Needs Less History: A Future-Driven Model for Real-Time Responsive Human Motion and Interaction Generation**|Yingzhao Jian et.al.|[2612.08816](http://arxiv.org/abs/2612.08816)|null|
 |**2026-12-04**|**RoomActor: Metric Human Motion from a Single Photograph and a Sentence**|Jingong Chen et.al.|[2612.08348](http://arxiv.org/abs/2612.08348)|null|
@@ -2891,6 +2903,11 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-10**|**PRIMA: Plausible Human-Object-Scene Reconstruction with Interaction-Guided Multi-modal Agents**|Yuxuan Xue et.al.|[2612.17240](http://arxiv.org/abs/2612.17240)|null|
+|**2026-12-10**|**UpMimic: Unified Physical Grounding of Heterogeneous Motion and Diverse Shapes in Human-Object Interaction**|Junyu Zhang et.al.|[2612.17239](http://arxiv.org/abs/2612.17239)|null|
+|**2026-12-10**|**RRL-HOI: Reflective Reinforcement Learning for Open-Vocabulary HOI Detection**|Yongchao Xu et.al.|[2612.16593](http://arxiv.org/abs/2612.16593)|null|
+|**2026-12-09**|**FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions**|Daniel Zou et.al.|[2612.15683](http://arxiv.org/abs/2612.15683)|null|
+|**2026-12-09**|**CIRCA: Learning Scene-Grounded Motion Agents for Long-Horizon Human-Object-Scene Interaction**|Zipeng Li et.al.|[2612.14932](http://arxiv.org/abs/2612.14932)|null|
 |**2026-12-07**|**PhysTune: Closed-Loop Physical Alignment of Autoregressive Motion Diffusion**|Dohun Lim et.al.|[2612.10992](http://arxiv.org/abs/2612.10992)|null|
 |**2026-12-07**|**EMBODY: From Egocentric Human Demonstrations to Whole-Body Humanoid Loco-Manipulation**|Ilyass Taouil et.al.|[2612.10702](http://arxiv.org/abs/2612.10702)|null|
 |**2026-12-04**|**BeyondContact: Function-Aware Retargeting of Human-Object Interactions to Humanoids and New Objects**|Yusu Fang et.al.|[2612.08389](http://arxiv.org/abs/2612.08389)|null|
@@ -3294,6 +3311,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-10**|**Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans**|Nataliya Kosmyna et.al.|[2612.17326](http://arxiv.org/abs/2612.17326)|null|
+|**2026-12-10**|**What Can My Robot Do? Revealing Policy Modes through Guided Diffusion for Shared Autonomy**|Y. Isabel Liu et.al.|[2612.17166](http://arxiv.org/abs/2612.17166)|null|
+|**2026-12-10**|**When Agent Responses Shape What Follows: Safety in a Deployed AI Teammate**|Sue Hyun Park et.al.|[2612.17122](http://arxiv.org/abs/2612.17122)|null|
+|**2026-12-10**|**Detective Eyes: Environment-Responsive Narrative Interfaces that Turn Looking into Storytelling**|Qing Zhang et.al.|[2612.17120](http://arxiv.org/abs/2612.17120)|null|
+|**2026-12-10**|**Is it Explanation or Control? An Experimental Study of Counterfactual Explanations and User Control in News Recommender Systems**|Fehmican Aydemir et.al.|[2612.17106](http://arxiv.org/abs/2612.17106)|null|
+|**2026-12-10**|**How Far May the Assistant Go? Reading Delegation Limits and Testing Conditional Instructions with Their Authors**|Madhav Sunil et.al.|[2612.17008](http://arxiv.org/abs/2612.17008)|null|
+|**2026-12-10**|**Multidimensional Scaling by Stochastic Gradient Descent**|Daniel Hangan et.al.|[2612.16898](http://arxiv.org/abs/2612.16898)|null|
+|**2026-12-10**|**Toroidal Graph Drawing by Stochastic Gradient Descent**|Jacob Miller et.al.|[2612.16877](http://arxiv.org/abs/2612.16877)|null|
+|**2026-12-10**|**FleetClaw: An LLM-integrated coordination layer to increase operator situational awareness for heterogeneous robotic fleets with multimodal data sources**|Rabea Rogge et.al.|[2612.16809](http://arxiv.org/abs/2612.16809)|null|
+|**2026-12-10**|**Descript: Creating and Composing Reusable Image-Based Palettes from Hand-Crafted Material**|Theo Jaunet et.al.|[2612.16453](http://arxiv.org/abs/2612.16453)|null|
 |**2026-12-09**|**Social touch from a humanoid robot can modulate medial frontal negativity**|Haruaki Fukuda et.al.|[2612.14267](http://arxiv.org/abs/2612.14267)|null|
 |**2026-12-09**|**Autonomous Driving as Physical AI Coach for High-Performance Driving**|Makoto Suminaka et.al.|[2612.14212](http://arxiv.org/abs/2612.14212)|null|
 |**2026-12-09**|**Exploring Within-Semester Course Workload Trends**|Conrad Borchers et.al.|[2612.14108](http://arxiv.org/abs/2612.14108)|null|
