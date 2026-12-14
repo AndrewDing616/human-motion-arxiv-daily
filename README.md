@@ -1,5 +1,5 @@
 # 3D Human Motion Generation Research Papers
-### Automatically Updated on 2026.12.13
+### Automatically Updated on 2026.12.14
 <details>
   <summary>Table of Contents</summary>
   <ol>
@@ -14,6 +14,14 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-11**|**Neural Motion Generator: Learning Ordered Multi-Goal Motion without Demonstrations**|Chen Yang et.al.|[2612.18506](http://arxiv.org/abs/2612.18506)|null|
+|**2026-12-11**|**SHADOW: Steering Generalist Humanoid Control through Terrain and Contact Gradients**|Haitong He et.al.|[2612.18505](http://arxiv.org/abs/2612.18505)|null|
+|**2026-12-11**|**$Σ$ -0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration**|Sheng Yin et.al.|[2612.18396](http://arxiv.org/abs/2612.18396)|null|
+|**2026-12-11**|**ColorGUI Technical Report: A Robust Real-Device Mobile GUI Agent Built on Model-Harness Co-Evolution**|Teng Wang et.al.|[2612.18323](http://arxiv.org/abs/2612.18323)|null|
+|**2026-12-11**|**Prior Learning for Variational Human Pose Generation**|Cuong Le et.al.|[2612.18273](http://arxiv.org/abs/2612.18273)|null|
+|**2026-12-11**|**σ-Shift: Rethinking Flow Initialization for One-Step Action Generation in World-Action Models**|Lin Li et.al.|[2612.18007](http://arxiv.org/abs/2612.18007)|null|
+|**2026-12-10**|**NetVLA: Networked Vision-Language-Action Models for Coordinated Multi-Robot Manipulation**|Jiahe Cao et.al.|[2612.17748](http://arxiv.org/abs/2612.17748)|null|
+|**2026-12-10**|**Alpaca: An Interactive Platform for Social Robot Navigation**|Pranav Goyal et.al.|[2612.17737](http://arxiv.org/abs/2612.17737)|null|
 |**2026-12-10**|**DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering**|Clinton Enwerem et.al.|[2612.17331](http://arxiv.org/abs/2612.17331)|null|
 |**2026-12-10**|**CoAct: Contact-Grounded Human-Scene Interaction Synthesis with Agent Guidance**|Xinyi Zhang et.al.|[2612.17010](http://arxiv.org/abs/2612.17010)|null|
 |**2026-12-10**|**CF-MoE: Decision-Aligned Credit Factorization for Mixture-of-Experts Agents**|Qiwei Zeng et.al.|[2612.16587](http://arxiv.org/abs/2612.16587)|null|
@@ -1765,7 +1773,7 @@
 |**2023-12-05**|**Space-Time Diffusion Features for Zero-Shot Text-Driven Motion Transfer**|Danah Yatim et.al.|[2311.17009](http://arxiv.org/abs/2311.17009)|null|
 |**2022-09-01**|**MotionDiffuse: Text-Driven Human Motion Generation with Diffusion Model**|Mingyuan Zhang et.al.|[2208.15001](http://arxiv.org/abs/2208.15001)|null|
 
-<p align=right>(<a href=#updated-on-20261213>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261214>back to top</a>)</p>
 
 ## Human-Scene Interaction (HSI)
 
@@ -1956,16 +1964,17 @@
 |**2022-10-19**|**HUMANISE: Language-conditioned Human Motion Generation in 3D Scenes**|Zan Wang et.al.|[2210.09729](http://arxiv.org/abs/2210.09729)|null|
 |**2022-05-27**|**Towards Diverse and Natural Scene-aware 3D Human Motion Synthesis**|Jingbo Wang et.al.|[2205.13001](http://arxiv.org/abs/2205.13001)|null|
 
-<p align=right>(<a href=#updated-on-20261213>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261214>back to top</a>)</p>
 
 ## Human-Object Interaction (HOI)
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-11**|**FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions**|Daniel Zou et.al.|[2612.15683](http://arxiv.org/abs/2612.15683)|null|
+|**2026-12-10**|**Video-GRASP: Learning to Compose Evidence for Detailed Human Activity Understanding**|Arjun Somayazulu et.al.|[2612.17699](http://arxiv.org/abs/2612.17699)|null|
 |**2026-12-10**|**PRIMA: Plausible Human-Object-Scene Reconstruction with Interaction-Guided Multi-modal Agents**|Yuxuan Xue et.al.|[2612.17240](http://arxiv.org/abs/2612.17240)|null|
 |**2026-12-10**|**UpMimic: Unified Physical Grounding of Heterogeneous Motion and Diverse Shapes in Human-Object Interaction**|Junyu Zhang et.al.|[2612.17239](http://arxiv.org/abs/2612.17239)|null|
 |**2026-12-10**|**RRL-HOI: Reflective Reinforcement Learning for Open-Vocabulary HOI Detection**|Yongchao Xu et.al.|[2612.16593](http://arxiv.org/abs/2612.16593)|null|
-|**2026-12-09**|**FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions**|Daniel Zou et.al.|[2612.15683](http://arxiv.org/abs/2612.15683)|null|
 |**2026-12-09**|**CIRCA: Learning Scene-Grounded Motion Agents for Long-Horizon Human-Object-Scene Interaction**|Zipeng Li et.al.|[2612.14932](http://arxiv.org/abs/2612.14932)|null|
 |**2026-12-07**|**PhysTune: Closed-Loop Physical Alignment of Autoregressive Motion Diffusion**|Dohun Lim et.al.|[2612.10992](http://arxiv.org/abs/2612.10992)|null|
 |**2026-12-07**|**EMBODY: From Egocentric Human Demonstrations to Whole-Body Humanoid Loco-Manipulation**|Ilyass Taouil et.al.|[2612.10702](http://arxiv.org/abs/2612.10702)|null|
@@ -2366,12 +2375,22 @@
 |**2021-01-05**|**The Challenges in Modeling Human Performance in 3D Space with Fitts' Law**|Eleftherios Triantafyllidis et.al.|[2101.00260](http://arxiv.org/abs/2101.00260)|null|
 |**2020-09-29**|**Human-Object Interaction Detection:A Quick Survey and Examination of Methods**|Trevor Bergstrom et.al.|[2009.12950](http://arxiv.org/abs/2009.12950)|null|
 
-<p align=right>(<a href=#updated-on-20261213>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261214>back to top</a>)</p>
 
 ## Human-Human Interaction (HHI)
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-11**|**Who Punishes LLM Alignment? User Characteristics and the Evaluation of Ethical Response Refusals**|Stefan Pasch et.al.|[2612.18514](http://arxiv.org/abs/2612.18514)|null|
+|**2026-12-11**|**An Approach and Evaluation of Visual Counterfactual Explanations Using Semantic Parts Metadata**|Florence Böttger et.al.|[2612.18497](http://arxiv.org/abs/2612.18497)|null|
+|**2026-12-11**|**Mechanism Operations in Learned Representation Space Using Structured Natural Language: Preliminary Study on Context-Guided Operations and Design-Intent Injection**|Kazuki Abe et.al.|[2612.18413](http://arxiv.org/abs/2612.18413)|null|
+|**2026-12-11**|**Towards Designing Intelligent Systems to Measure Inclusion, Reflection, and Authenticity in Deliberation**|Francesco Veri et.al.|[2612.18208](http://arxiv.org/abs/2612.18208)|null|
+|**2026-12-11**|**A Conceptual Framework for Intelligent Dialogue Augmentation with Interactive Visual Scaffolds**|Matthijs Jansen op de Haar et.al.|[2612.18203](http://arxiv.org/abs/2612.18203)|null|
+|**2026-12-11**|**"I Know My Method, but Not How to Show It": Human-AI Collaborative Progressive Intent Specification for Methodology Figure Authoring**|Hayley Y. W. Gu et.al.|[2612.18193](http://arxiv.org/abs/2612.18193)|null|
+|**2026-12-11**|**PermeaSense: Toward a Studio-Ready Fabrication Pipeline and Toolkit for Liquid-Metal Deformable On-Body Interfaces**|Sark Pangrui Xing et.al.|[2612.18020](http://arxiv.org/abs/2612.18020)|null|
+|**2026-12-11**|**Adaptive Event Detection and Communication for Multi-Robot Supervision**|Richard Attfield et.al.|[2612.17858](http://arxiv.org/abs/2612.17858)|null|
+|**2026-12-11**|**Policy-Governed Progressive Autonomy for Vision Agents**|Edward C. Cheng et.al.|[2612.17843](http://arxiv.org/abs/2612.17843)|null|
+|**2026-12-10**|**Cultural Alignment in Large Language Models: Temporal Shifts and Version Effects Across Languages and Subcultures**|Tim Schlippe et.al.|[2612.17771](http://arxiv.org/abs/2612.17771)|null|
 |**2026-12-10**|**Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans**|Nataliya Kosmyna et.al.|[2612.17326](http://arxiv.org/abs/2612.17326)|null|
 |**2026-12-10**|**What Can My Robot Do? Revealing Policy Modes through Guided Diffusion for Shared Autonomy**|Y. Isabel Liu et.al.|[2612.17166](http://arxiv.org/abs/2612.17166)|null|
 |**2026-12-10**|**When Agent Responses Shape What Follows: Safety in a Deployed AI Teammate**|Sue Hyun Park et.al.|[2612.17122](http://arxiv.org/abs/2612.17122)|null|
@@ -5202,7 +5221,7 @@
 |**2024-03-29**|**InterGen: Diffusion-based Multi-human Motion Generation under Complex Interactions**|Han Liang et.al.|[2304.05684](http://arxiv.org/abs/2304.05684)|null|
 |**2024-02-26**|**Understanding Entrainment in Human Groups: Optimising Human-Robot Collaboration from Lessons Learned during Human-Human Collaboration**|Eike Schneiders et.al.|[2402.15427](http://arxiv.org/abs/2402.15427)|null|
 
-<p align=right>(<a href=#updated-on-20261213>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261214>back to top</a>)</p>
 
 Notes: 
 
