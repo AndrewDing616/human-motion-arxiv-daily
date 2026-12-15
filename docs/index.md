@@ -3,7 +3,7 @@ layout: default
 ---
 
 # 3D Human Motion Generation Research Papers
-### Automatically Updated on 2026.12.14
+### Automatically Updated on 2026.12.15
 ## Talking Face
 
 | Publish Date | Title | Authors | PDF | Code |
@@ -959,6 +959,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-14**|**SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning**|Sangli Teng et.al.|[2612.22962](http://arxiv.org/abs/2612.22962)|null|
+|**2026-12-14**|**PRIORA: Integrating Multimodal Reasoning and Learned Action Priors for Generalist Robot Manipulation**|Yuanzhe Ni et.al.|[2612.22936](http://arxiv.org/abs/2612.22936)|null|
+|**2026-12-14**|**Direct Text-Driven Humanoid Control as Motion Diffusion**|Zichong Meng et.al.|[2612.22772](http://arxiv.org/abs/2612.22772)|null|
+|**2026-12-14**|**ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling**|Dongxu Wei et.al.|[2612.22746](http://arxiv.org/abs/2612.22746)|null|
+|**2026-12-14**|**ScaleMore: Scaling Object Motion Representations for Robotic Manipulation**|Shouwang Huang et.al.|[2612.22658](http://arxiv.org/abs/2612.22658)|null|
+|**2026-12-14**|**DriveRSI: Recursive Self-Improvement of World Action Models for End-to-end Autonomous Driving**|Zhenjie Yang et.al.|[2612.22613](http://arxiv.org/abs/2612.22613)|null|
+|**2026-12-14**|**I-HWM: Identifiable Phase Space for Hamiltonian World Models**|Boyao Yang et.al.|[2612.22529](http://arxiv.org/abs/2612.22529)|null|
+|**2026-12-14**|**Target-Sensitive Interpersonal Animation Generation**|Sinan Sonlu et.al.|[2612.22384](http://arxiv.org/abs/2612.22384)|null|
+|**2026-12-14**|**SuperDexGen: Generating Dexterous Manipulation Demonstrations from Egocentric Human Videos via Hand-Object Tracking and Contact-Guided Curriculum Learning**|Yixuan Li et.al.|[2612.22349](http://arxiv.org/abs/2612.22349)|null|
+|**2026-12-14**|**FORGE: Towards Adaptive Symbolic Learning for Multimodal Neuro-Symbolic System with Hierarchical Action**|Zihao Deng et.al.|[2612.22230](http://arxiv.org/abs/2612.22230)|null|
 |**2026-12-11**|**Neural Motion Generator: Learning Ordered Multi-Goal Motion without Demonstrations**|Chen Yang et.al.|[2612.18506](http://arxiv.org/abs/2612.18506)|null|
 |**2026-12-11**|**SHADOW: Steering Generalist Humanoid Control through Terrain and Contact Gradients**|Haitong He et.al.|[2612.18505](http://arxiv.org/abs/2612.18505)|null|
 |**2026-12-11**|**$Σ$ -0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration**|Sheng Yin et.al.|[2612.18396](http://arxiv.org/abs/2612.18396)|null|
@@ -2911,6 +2921,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-14**|**HOIster: Subject-conditioned Transferable Embedding Reasoning for Open-Vocabulary HOI Detection**|Lea Zancani et.al.|[2612.22541](http://arxiv.org/abs/2612.22541)|null|
+|**2026-12-12**|**FullDexArt: Full-Body Dexterous Manipulation of Articulated Objects**|Denys Iliash et.al.|[2612.19799](http://arxiv.org/abs/2612.19799)|null|
 |**2026-12-11**|**FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions**|Daniel Zou et.al.|[2612.15683](http://arxiv.org/abs/2612.15683)|null|
 |**2026-12-10**|**Video-GRASP: Learning to Compose Evidence for Detailed Human Activity Understanding**|Arjun Somayazulu et.al.|[2612.17699](http://arxiv.org/abs/2612.17699)|null|
 |**2026-12-10**|**PRIMA: Plausible Human-Object-Scene Reconstruction with Interaction-Guided Multi-modal Agents**|Yuxuan Xue et.al.|[2612.17240](http://arxiv.org/abs/2612.17240)|null|
@@ -3320,6 +3332,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-14**|**SeeNN Visualizer: A Holistic Way to Interpret Convolutional Neural Networks**|Amina Izbassar et.al.|[2612.22894](http://arxiv.org/abs/2612.22894)|null|
+|**2026-12-14**|**Defending Authority When Artifacts No Longer Certify Expertise: Occupational Credentialing after Generative AI**|Qing Xiao et.al.|[2612.22768](http://arxiv.org/abs/2612.22768)|null|
+|**2026-12-14**|**Would You Notice? How Users Respond When a Large Language Model Assistant Is Silently Updated**|Zihan Chen et.al.|[2612.22758](http://arxiv.org/abs/2612.22758)|null|
+|**2026-12-14**|**What Do Daily AI Users Want? Wider Use and Human Control in Anthropic's Global Interviews**|Oleg Smirnov et.al.|[2612.22732](http://arxiv.org/abs/2612.22732)|null|
+|**2026-12-14**|**Do AI Learning Modes Improve Learning Outcomes? An Empirical Study in AI Education**|Wenhan Lyu et.al.|[2612.22620](http://arxiv.org/abs/2612.22620)|null|
+|**2026-12-14**|**Beyond Subject Independence: Counterbalanced Evaluation Reveals Stimulus Dependence in EEG Emotion Recognition**|Hao Chen et.al.|[2612.22562](http://arxiv.org/abs/2612.22562)|null|
+|**2026-12-14**|**Acceptance Bands for Evaluation and Reward Modeling in Legal Drafting**|Scott C. Worland et.al.|[2612.22272](http://arxiv.org/abs/2612.22272)|null|
+|**2026-12-14**|**Living Beneath the Cloud: Community Accountability and Political Transitions Around a State-Owned Data Center in Bangladesh**|ATM Mizanur Rahman et.al.|[2612.22196](http://arxiv.org/abs/2612.22196)|null|
+|**2026-12-14**|**Exploring 3D Cardiac Anatomy Reconstruction from Smartphone Inertial Sensing**|Lei Wang et.al.|[2612.21996](http://arxiv.org/abs/2612.21996)|null|
+|**2026-12-14**|**SoloXR: Streamlined XR Teleoperation for Humanoid Data Collection**|Matteo Calabria et.al.|[2612.21978](http://arxiv.org/abs/2612.21978)|null|
 |**2026-12-11**|**Who Punishes LLM Alignment? User Characteristics and the Evaluation of Ethical Response Refusals**|Stefan Pasch et.al.|[2612.18514](http://arxiv.org/abs/2612.18514)|null|
 |**2026-12-11**|**An Approach and Evaluation of Visual Counterfactual Explanations Using Semantic Parts Metadata**|Florence Böttger et.al.|[2612.18497](http://arxiv.org/abs/2612.18497)|null|
 |**2026-12-11**|**Mechanism Operations in Learned Representation Space Using Structured Natural Language: Preliminary Study on Context-Guided Operations and Design-Intent Injection**|Kazuki Abe et.al.|[2612.18413](http://arxiv.org/abs/2612.18413)|null|
