@@ -1,5 +1,5 @@
 # 3D Human Motion Generation Research Papers
-### Automatically Updated on 2026.12.16
+### Automatically Updated on 2026.12.17
 <details>
   <summary>Table of Contents</summary>
   <ol>
@@ -14,6 +14,16 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-16**|**Beyond the Beat: Integrating Lyrics and Music for Emotion and Semantic Aware Dance Generation**|Xinhao Cai et.al.|[2612.26953](http://arxiv.org/abs/2612.26953)|null|
+|**2026-12-16**|**From Motion Space to Perception Space: Rendering-Domain Reinforcement Learning for Text-to-Motion Generation**|Xinhao Cai et.al.|[2612.26893](http://arxiv.org/abs/2612.26893)|null|
+|**2026-12-16**|**GigaBrain-R0: Recursive Self-Improvement-Empowered Online RL for Precise Robotic Manipulation**| GigaBrain Team et.al.|[2612.26856](http://arxiv.org/abs/2612.26856)|null|
+|**2026-12-16**|**Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation**|Zhonghao Yan et.al.|[2612.26675](http://arxiv.org/abs/2612.26675)|null|
+|**2026-12-16**|**PMM: Physicalizing the Motion Manifold through Supervised Tracking**|Mingyi Shi et.al.|[2612.26671](http://arxiv.org/abs/2612.26671)|null|
+|**2026-12-16**|**MooM: A Unified Multimodal Motion Engine for Heterogeneous Humanoids**|Tianyu Xiong et.al.|[2612.26521](http://arxiv.org/abs/2612.26521)|null|
+|**2026-12-16**|**FlexTrack: Adaptive Frame Rate Control for Efficient Multi-Object Tracking on Edge Devices**|Xujiang Tang et.al.|[2612.26504](http://arxiv.org/abs/2612.26504)|null|
+|**2026-12-16**|**CoLa-WAM: Learning Compact Task-Aware Latents for Real-Time World Action Models**|Zhinan Yu et.al.|[2612.26488](http://arxiv.org/abs/2612.26488)|null|
+|**2026-12-16**|**HOI2ROI: Toward Reliable Indoor Humanoid Loco-Manipulation from Generated Human-Object Interaction**|Tuan Anh Tran et.al.|[2612.26246](http://arxiv.org/abs/2612.26246)|null|
+|**2026-12-16**|**Correct Me (Not): Effect of Robot Motion Predictability on Human Corrections**|Yijun Zhou et.al.|[2612.26165](http://arxiv.org/abs/2612.26165)|null|
 |**2026-12-15**|**PokeBot: Physics-Ready Digital Twins from a Phone and a Poke**|Yuze Cai et.al.|[2612.25144](http://arxiv.org/abs/2612.25144)|null|
 |**2026-12-15**|**Hierarchical Policy Learning for Dexterous Manipulation: Status and Future**|Yunsong Zhou et.al.|[2612.24999](http://arxiv.org/abs/2612.24999)|null|
 |**2026-12-15**|**Identifying Embodiment Gaps as Context for Cross-Embodiment Robotic Policy Learning**|Zhaolong Shen et.al.|[2612.24804](http://arxiv.org/abs/2612.24804)|null|
@@ -1793,7 +1803,7 @@
 |**2023-12-05**|**Space-Time Diffusion Features for Zero-Shot Text-Driven Motion Transfer**|Danah Yatim et.al.|[2311.17009](http://arxiv.org/abs/2311.17009)|null|
 |**2022-09-01**|**MotionDiffuse: Text-Driven Human Motion Generation with Diffusion Model**|Mingyuan Zhang et.al.|[2208.15001](http://arxiv.org/abs/2208.15001)|null|
 
-<p align=right>(<a href=#updated-on-20261216>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261217>back to top</a>)</p>
 
 ## Human-Scene Interaction (HSI)
 
@@ -1986,12 +1996,13 @@
 |**2022-10-19**|**HUMANISE: Language-conditioned Human Motion Generation in 3D Scenes**|Zan Wang et.al.|[2210.09729](http://arxiv.org/abs/2210.09729)|null|
 |**2022-05-27**|**Towards Diverse and Natural Scene-aware 3D Human Motion Synthesis**|Jingbo Wang et.al.|[2205.13001](http://arxiv.org/abs/2205.13001)|null|
 
-<p align=right>(<a href=#updated-on-20261216>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261217>back to top</a>)</p>
 
 ## Human-Object Interaction (HOI)
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-16**|**HOI2ROI: Toward Reliable Indoor Humanoid Loco-Manipulation from Generated Human-Object Interaction**|Tuan Anh Tran et.al.|[2612.26246](http://arxiv.org/abs/2612.26246)|null|
 |**2026-12-15**|**StepGauss: Reconstructing Evolving 3D Scenes from Egocentric Videos**|Zitong Huang et.al.|[2612.24275](http://arxiv.org/abs/2612.24275)|null|
 |**2026-12-14**|**HOIster: Subject-conditioned Transferable Embedding Reasoning for Open-Vocabulary HOI Detection**|Lea Zancani et.al.|[2612.22541](http://arxiv.org/abs/2612.22541)|null|
 |**2026-12-12**|**FullDexArt: Full-Body Dexterous Manipulation of Articulated Objects**|Denys Iliash et.al.|[2612.19799](http://arxiv.org/abs/2612.19799)|null|
@@ -2400,12 +2411,22 @@
 |**2021-01-05**|**The Challenges in Modeling Human Performance in 3D Space with Fitts' Law**|Eleftherios Triantafyllidis et.al.|[2101.00260](http://arxiv.org/abs/2101.00260)|null|
 |**2020-09-29**|**Human-Object Interaction Detection:A Quick Survey and Examination of Methods**|Trevor Bergstrom et.al.|[2009.12950](http://arxiv.org/abs/2009.12950)|null|
 
-<p align=right>(<a href=#updated-on-20261216>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261217>back to top</a>)</p>
 
 ## Human-Human Interaction (HHI)
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-16**|**Explorative AD: Toward Conversational Audio Description for a $360^{\circ}$ VR Musical Experience with Blind and Low-Vision Viewers**|Khang Dang et.al.|[2612.27208](http://arxiv.org/abs/2612.27208)|null|
+|**2026-12-16**|**Student Perceptions of QMplus Usability in a Sino-British Transnational Education Programme**|Dimitrios Chiotis et.al.|[2612.26878](http://arxiv.org/abs/2612.26878)|null|
+|**2026-12-16**|**Studying Mathematical Reasoning through the Gadget Game**|Jonas Bayer et.al.|[2612.26859](http://arxiv.org/abs/2612.26859)|null|
+|**2026-12-16**|**SCAMBRIDGE: Bridging Language Models and Humans in Scam Detection through Psychological Techniques**|Zhiqi Wang et.al.|[2612.26774](http://arxiv.org/abs/2612.26774)|null|
+|**2026-12-16**|**DuplexGUI: Benchmarking Full-Duplex Interaction for GUI Agents**|Haowen Hu et.al.|[2612.26760](http://arxiv.org/abs/2612.26760)|null|
+|**2026-12-16**|**An Email-Based Marine Data-Science Agent**|Willi Rath et.al.|[2612.26727](http://arxiv.org/abs/2612.26727)|null|
+|**2026-12-16**|**Vibe-Anime: Making 2D Performances Programmable through a Unified Object Model and Synchronized Spatial Computation**|Qin Sun et.al.|[2612.26712](http://arxiv.org/abs/2612.26712)|null|
+|**2026-12-16**|**Multimodal Learning Analytics in Open-Ended Learning Environments**|Gautam Biswas et.al.|[2612.26618](http://arxiv.org/abs/2612.26618)|null|
+|**2026-12-16**|**Estimating Operator Fatigue During Manual Assembly with a State-Space Model of Wearable Eye-Tracking Signals**|Margaret Bowen et.al.|[2612.26384](http://arxiv.org/abs/2612.26384)|null|
+|**2026-12-16**|**SyDH: An Audiovisual Speech Corpus of Audio-Driven Digital Humans**|Dinh Nam Pham et.al.|[2612.26353](http://arxiv.org/abs/2612.26353)|null|
 |**2026-12-15**|**Towards a Mechanistic Understanding of Delusional Belief Formation during Interactions with AI Chatbots: An Experimental Study**|Zoe Stanley et.al.|[2612.25037](http://arxiv.org/abs/2612.25037)|null|
 |**2026-12-15**|**Sipping Wine in VR: Enhancing Immersed Product Testing Research with Mixed Reality Interactions**|Imogen Barker et.al.|[2612.24885](http://arxiv.org/abs/2612.24885)|null|
 |**2026-12-15**|**Sensor reactivity and generalization limits in mouth-near MOX recordings for emotion recognition**|Nicolai Plintz et.al.|[2612.24830](http://arxiv.org/abs/2612.24830)|null|
@@ -5266,7 +5287,7 @@
 |**2024-03-29**|**InterGen: Diffusion-based Multi-human Motion Generation under Complex Interactions**|Han Liang et.al.|[2304.05684](http://arxiv.org/abs/2304.05684)|null|
 |**2024-02-26**|**Understanding Entrainment in Human Groups: Optimising Human-Robot Collaboration from Lessons Learned during Human-Human Collaboration**|Eike Schneiders et.al.|[2402.15427](http://arxiv.org/abs/2402.15427)|null|
 
-<p align=right>(<a href=#updated-on-20261216>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261217>back to top</a>)</p>
 
 Notes: 
 
