@@ -3,7 +3,7 @@ layout: default
 ---
 
 # 3D Human Motion Generation Research Papers
-### Automatically Updated on 2026.12.17
+### Automatically Updated on 2026.12.18
 ## Talking Face
 
 | Publish Date | Title | Authors | PDF | Code |
@@ -959,6 +959,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**CrowdDirector: Controllable Multi-Human Motion Generation via Sparse Social Coordination**|Yiming Huang et.al.|[2612.29413](http://arxiv.org/abs/2612.29413)|null|
+|**2026-12-17**|**DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising**|Yuanhao Guo et.al.|[2612.29037](http://arxiv.org/abs/2612.29037)|null|
+|**2026-12-17**|**MOTIF: A Language-Annotated Motion Capture Dataset with Integrated Fingers**|Jooyoung Bae et.al.|[2612.28923](http://arxiv.org/abs/2612.28923)|null|
+|**2026-12-17**|**AnySole: Visual-Tactile Human Motion Reconstruction under Visual Failure**|Yuxuan Fang et.al.|[2612.28751](http://arxiv.org/abs/2612.28751)|null|
+|**2026-12-17**|**Graph2Act-VLA: Enhancing Long-Horizon Manipulation with Object-Centric Graph Representations of Stage Goals**|Shuai Shao et.al.|[2612.28606](http://arxiv.org/abs/2612.28606)|null|
+|**2026-12-17**|**ReSoccer: Learning Generalized Humanoid Soccer Skills via Human-in-the-Loop Recursive Improvement**|Xiefeng Wu et.al.|[2612.28589](http://arxiv.org/abs/2612.28589)|null|
+|**2026-12-17**|**GAF-WAM: Geometry-Aligned Features for Direct Geometric Conditioning within the Action Expert in World Action Models**|Ying Chai et.al.|[2612.28387](http://arxiv.org/abs/2612.28387)|null|
+|**2026-12-17**|**EgoFusion: Joint Head-Wrist Visual-Inertial Odometry in the Wild**|Jiahao Ai et.al.|[2612.28282](http://arxiv.org/abs/2612.28282)|null|
+|**2026-12-17**|**Ego2Robot: Generating Object-Centric Robot Demonstrations from Egocentric Videos with Astra**|Jianli Sun et.al.|[2612.28251](http://arxiv.org/abs/2612.28251)|null|
+|**2026-12-17**|**Dependency-guided Partitioning and Scheduling for Accelerating Vision-Language-Action Inference**|Whoi Ree Ha et.al.|[2612.28082](http://arxiv.org/abs/2612.28082)|null|
 |**2026-12-16**|**Beyond the Beat: Integrating Lyrics and Music for Emotion and Semantic Aware Dance Generation**|Xinhao Cai et.al.|[2612.26953](http://arxiv.org/abs/2612.26953)|null|
 |**2026-12-16**|**From Motion Space to Perception Space: Rendering-Domain Reinforcement Learning for Text-to-Motion Generation**|Xinhao Cai et.al.|[2612.26893](http://arxiv.org/abs/2612.26893)|null|
 |**2026-12-16**|**GigaBrain-R0: Recursive Self-Improvement-Empowered Online RL for Precise Robotic Manipulation**| GigaBrain Team et.al.|[2612.26856](http://arxiv.org/abs/2612.26856)|null|
@@ -3356,6 +3366,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**CrowdDirector: Controllable Multi-Human Motion Generation via Sparse Social Coordination**|Yiming Huang et.al.|[2612.29413](http://arxiv.org/abs/2612.29413)|null|
+|**2026-12-17**|**Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt**|Matthew Gombolay et.al.|[2612.29398](http://arxiv.org/abs/2612.29398)|null|
+|**2026-12-17**|**Artificial intelligence assistant versus manual search of national and local clinical guidelines by doctors (Clinical Arena): randomised crossover study**|Samuel Thio et.al.|[2612.29127](http://arxiv.org/abs/2612.29127)|null|
+|**2026-12-17**|**Quantifying Modality Contribution in Continuous User Memory**|Yurii Laba et.al.|[2612.29118](http://arxiv.org/abs/2612.29118)|null|
+|**2026-12-17**|**The User Is Gone, the System Remains: Post-User Security and Digital Governance After Death**|Supriya Khadka et.al.|[2612.29059](http://arxiv.org/abs/2612.29059)|null|
+|**2026-12-17**|**Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling**|Shihao Xu et.al.|[2612.28948](http://arxiv.org/abs/2612.28948)|null|
+|**2026-12-17**|**An Empirical Case Study of Human-AI Workflow in Mathematics Lecture Preparation**|Dimitrios Chiotis et.al.|[2612.28889](http://arxiv.org/abs/2612.28889)|null|
+|**2026-12-17**|**User Satisfaction Prediction in the Era of AI-Generated Summaries at NAVER**|Jina Lee et.al.|[2612.28886](http://arxiv.org/abs/2612.28886)|null|
+|**2026-12-17**|**The Non-Player Character Bank**|Xiao Zhang et.al.|[2612.28679](http://arxiv.org/abs/2612.28679)|null|
+|**2026-12-17**|**Is this chatbot trustworthy? How motivated reasoning and attitudes towards AI affect perceptions of AI-attributed information about politics**|Victoria Vziatysheva et.al.|[2612.28512](http://arxiv.org/abs/2612.28512)|null|
 |**2026-12-16**|**Explorative AD: Toward Conversational Audio Description for a $360^{\circ}$ VR Musical Experience with Blind and Low-Vision Viewers**|Khang Dang et.al.|[2612.27208](http://arxiv.org/abs/2612.27208)|null|
 |**2026-12-16**|**Student Perceptions of QMplus Usability in a Sino-British Transnational Education Programme**|Dimitrios Chiotis et.al.|[2612.26878](http://arxiv.org/abs/2612.26878)|null|
 |**2026-12-16**|**Studying Mathematical Reasoning through the Gadget Game**|Jonas Bayer et.al.|[2612.26859](http://arxiv.org/abs/2612.26859)|null|
