@@ -3,7 +3,7 @@ layout: default
 ---
 
 # 3D Human Motion Generation Research Papers
-### Automatically Updated on 2026.12.20
+### Automatically Updated on 2026.12.21
 ## Talking Face
 
 | Publish Date | Title | Authors | PDF | Code |
@@ -959,6 +959,13 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-18**|**PhyRes: Retargeting Humanoid Motion for the Controller, Not the Pose**|Keyu Ji et.al.|[2612.30626](http://arxiv.org/abs/2612.30626)|null|
+|**2026-12-18**|**TacMimic: Tactile-Aware World Model Is All You Need for Dexterous Hand-Object Tracking Control**|Zhaoyang Liu et.al.|[2612.30622](http://arxiv.org/abs/2612.30622)|null|
+|**2026-12-18**|**The Evaluator Within: Uncovering Emergent Self-Evaluation in Embodied Models**|Yongkang Deng et.al.|[2612.30320](http://arxiv.org/abs/2612.30320)|null|
+|**2026-12-18**|**CrossMemVLA: Anchor-Event Memory Coupling for Vision-Language-Action Models**|Wei Chai et.al.|[2612.30283](http://arxiv.org/abs/2612.30283)|null|
+|**2026-12-18**|**Dexterous In-Hand Reorientation via Proprioceptive World Action Model**|Zitong Feng et.al.|[2612.30207](http://arxiv.org/abs/2612.30207)|null|
+|**2026-12-18**|**DancingThings: Procedural Data Generation for Optical Flow with Spline-Based Deformation**|Stamatis Alexandropoulos et.al.|[2612.30142](http://arxiv.org/abs/2612.30142)|null|
+|**2026-12-17**|**ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation**|Remy Sabathier et.al.|[2612.29558](http://arxiv.org/abs/2612.29558)|null|
 |**2026-12-17**|**CrowdDirector: Controllable Multi-Human Motion Generation via Sparse Social Coordination**|Yiming Huang et.al.|[2612.29413](http://arxiv.org/abs/2612.29413)|null|
 |**2026-12-17**|**DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising**|Yuanhao Guo et.al.|[2612.29037](http://arxiv.org/abs/2612.29037)|null|
 |**2026-12-17**|**MOTIF: A Language-Annotated Motion Capture Dataset with Integrated Fingers**|Jooyoung Bae et.al.|[2612.28923](http://arxiv.org/abs/2612.28923)|null|
@@ -3366,6 +3373,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-18**|**When Privacy Notices Matter: Investigating the Impact of Timing and Frequency on the Salience of iOS App Privacy Notices**|Jialiang Yan et.al.|[2612.31129](http://arxiv.org/abs/2612.31129)|null|
+|**2026-12-18**|**Small fine-tuned language models can be used to infer hidden personal information from people**|Lennart Luettgau et.al.|[2612.31094](http://arxiv.org/abs/2612.31094)|null|
+|**2026-12-18**|**Beyond the HUD: A Multimodal Pilot Study of Player Immersion in Video Games**|Marco Cremaschi et.al.|[2612.30904](http://arxiv.org/abs/2612.30904)|null|
+|**2026-12-18**|**CorticAll: A Universal Intracortical Decoder For Communication BCIs**|Michal Olak et.al.|[2612.30820](http://arxiv.org/abs/2612.30820)|null|
+|**2026-12-18**|**Co-Authoring Interactive 3D Scenes with LLM Agents: Editable Layout Plans and Behavior Nodes in a Running Scene**|Phong Nguyen et.al.|[2612.30598](http://arxiv.org/abs/2612.30598)|null|
+|**2026-12-18**|**"I Don't Like That, Show Me Less": Why Adolescent's Attempts to Manage Personalization on Social Media Backfire, and How Design and Policy Can Support Them Better**|Luka Bekavac et.al.|[2612.30589](http://arxiv.org/abs/2612.30589)|null|
+|**2026-12-18**|**When What to Model Is Unclear: Developing Social Simulations for Wicked Policy Problems**|Yuxuan Li et.al.|[2612.30558](http://arxiv.org/abs/2612.30558)|null|
+|**2026-12-18**|**PolicyProbe: Using Robot Policies to Prioritize and Evaluate Explanations of Embodied Skill**|Hyunyoung Han et.al.|[2612.30529](http://arxiv.org/abs/2612.30529)|null|
+|**2026-12-18**|**Beyond Training the Child: A Scoping Review and Interview Study of Everyday Fairness in Children's Conflict Technologies**|Jiangtao Gong et.al.|[2612.30522](http://arxiv.org/abs/2612.30522)|null|
+|**2026-12-18**|**Bridges to Support: Understanding Practical Opportunities and Boundaries for AI during Mental Health Crisis**|Keertana Namuduri et.al.|[2612.30217](http://arxiv.org/abs/2612.30217)|null|
 |**2026-12-17**|**CrowdDirector: Controllable Multi-Human Motion Generation via Sparse Social Coordination**|Yiming Huang et.al.|[2612.29413](http://arxiv.org/abs/2612.29413)|null|
 |**2026-12-17**|**Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt**|Matthew Gombolay et.al.|[2612.29398](http://arxiv.org/abs/2612.29398)|null|
 |**2026-12-17**|**Artificial intelligence assistant versus manual search of national and local clinical guidelines by doctors (Clinical Arena): randomised crossover study**|Samuel Thio et.al.|[2612.29127](http://arxiv.org/abs/2612.29127)|null|
