@@ -3373,6 +3373,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-18**|**Spot: Coupled Document and Affinity Diagram Views for Inductive Qualitative Data Analysis, with or without AI**|Max Henry et.al.|[2612.31310](http://arxiv.org/abs/2612.31310)|null|
+|**2026-12-18**|**LLM as a Privacy Agent: Investigating Interdependent Privacy Decisions**|Wesley H. Kwan et.al.|[2612.31206](http://arxiv.org/abs/2612.31206)|null|
 |**2026-12-18**|**When Privacy Notices Matter: Investigating the Impact of Timing and Frequency on the Salience of iOS App Privacy Notices**|Jialiang Yan et.al.|[2612.31129](http://arxiv.org/abs/2612.31129)|null|
 |**2026-12-18**|**Small fine-tuned language models can be used to infer hidden personal information from people**|Lennart Luettgau et.al.|[2612.31094](http://arxiv.org/abs/2612.31094)|null|
 |**2026-12-18**|**Beyond the HUD: A Multimodal Pilot Study of Player Immersion in Video Games**|Marco Cremaschi et.al.|[2612.30904](http://arxiv.org/abs/2612.30904)|null|
