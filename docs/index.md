@@ -3,7 +3,7 @@ layout: default
 ---
 
 # 3D Human Motion Generation Research Papers
-### Automatically Updated on 2026.12.21
+### Automatically Updated on 2026.12.22
 ## Talking Face
 
 | Publish Date | Title | Authors | PDF | Code |
@@ -959,6 +959,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-21**|**Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots**|Runpei Dong et.al.|[2612.35514](http://arxiv.org/abs/2612.35514)|null|
+|**2026-12-21**|**CPAR: Current-Anchored Future Prediction with Progressive Action Refinement for World Action Models**|Qipeng Liu et.al.|[2612.35237](http://arxiv.org/abs/2612.35237)|null|
+|**2026-12-21**|**DR-JEPA: Dead Reckoning with JEPA World Models for Long-Horizon Manipulation under Unreliable Vision**|Yonghao Wang et.al.|[2612.35193](http://arxiv.org/abs/2612.35193)|null|
+|**2026-12-21**|**REARVIEW: A Memory-Augmented World-Action Model with Key-Moment Lookahead for Humanoid Whole-Body Manipulation**|Xinyuan Lv et.al.|[2612.35153](http://arxiv.org/abs/2612.35153)|null|
+|**2026-12-21**|**Dance Like Nobody's Listening: Wrong-Music Controls for the Beat Alignment Score**|Mateusz Modrzejewski et.al.|[2612.35127](http://arxiv.org/abs/2612.35127)|null|
+|**2026-12-21**|**Boundaries of data driven random walks on discrete ergodic groupoids**|Alessio Savini et.al.|[2612.34931](http://arxiv.org/abs/2612.34931)|null|
+|**2026-12-21**|**Temporal alignment of Moticon OpenGo sensor insole data in public human motion datasets**|Yueqian Liu et.al.|[2612.34860](http://arxiv.org/abs/2612.34860)|null|
+|**2026-12-21**|**QH Align: Pre-Adaptation Selection of Vision Language Action Models via First-Step Noise-Representation Alignment**|Zheyu Lin et.al.|[2612.34418](http://arxiv.org/abs/2612.34418)|null|
+|**2026-12-21**|**Embodied Interaction Harness: A Real-Time Runtime for Multimodal Human-Robot Interaction**|Yunfei Liu et.al.|[2612.34237](http://arxiv.org/abs/2612.34237)|null|
+|**2026-12-21**|**Boosting Compositional Generalization in VLAs with World Understanding from JEPA**|Miao Jin et.al.|[2612.33834](http://arxiv.org/abs/2612.33834)|null|
 |**2026-12-18**|**PhyRes: Retargeting Humanoid Motion for the Controller, Not the Pose**|Keyu Ji et.al.|[2612.30626](http://arxiv.org/abs/2612.30626)|null|
 |**2026-12-18**|**TacMimic: Tactile-Aware World Model Is All You Need for Dexterous Hand-Object Tracking Control**|Zhaoyang Liu et.al.|[2612.30622](http://arxiv.org/abs/2612.30622)|null|
 |**2026-12-18**|**The Evaluator Within: Uncovering Emergent Self-Evaluation in Embodied Models**|Yongkang Deng et.al.|[2612.30320](http://arxiv.org/abs/2612.30320)|null|
@@ -2960,6 +2970,11 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-21**|**CoLM: Controllable Generation for Text-Driven Humanoid Loco-Manipulation**|Han Jiang et.al.|[2612.35354](http://arxiv.org/abs/2612.35354)|null|
+|**2026-12-21**|**Experience Prompting: In-context Adaptation to Object Physics in Video Models**|Zitian Tang et.al.|[2612.34022](http://arxiv.org/abs/2612.34022)|null|
+|**2026-12-20**|**Density-Aware Policy Adaptation for Reference-Guided Whole-Body Loco-Manipulation**|Feifan Liu et.al.|[2612.32859](http://arxiv.org/abs/2612.32859)|null|
+|**2026-12-20**|**GEMS: Geometry-Enhanced Modeling and Sampling for HOI Video Generation**|Zhongyi Cai et.al.|[2612.32805](http://arxiv.org/abs/2612.32805)|null|
+|**2026-12-19**|**MiroHOI: From Multi-View Human-Object Interaction to Cross-Embodiment Robot Learning**|Zhouyingcheng Liao et.al.|[2612.32280](http://arxiv.org/abs/2612.32280)|null|
 |**2026-12-16**|**HOI2ROI: Toward Reliable Indoor Humanoid Loco-Manipulation from Generated Human-Object Interaction**|Tuan Anh Tran et.al.|[2612.26246](http://arxiv.org/abs/2612.26246)|null|
 |**2026-12-15**|**StepGauss: Reconstructing Evolving 3D Scenes from Egocentric Videos**|Zitong Huang et.al.|[2612.24275](http://arxiv.org/abs/2612.24275)|null|
 |**2026-12-14**|**HOIster: Subject-conditioned Transferable Embedding Reasoning for Open-Vocabulary HOI Detection**|Lea Zancani et.al.|[2612.22541](http://arxiv.org/abs/2612.22541)|null|
@@ -3373,6 +3388,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-21**|**linkageaudit: Sampling-based audits of linked data for statistical analysis in R**|Murat Sariyar et.al.|[2612.35426](http://arxiv.org/abs/2612.35426)|null|
+|**2026-12-21**|**When the Population Prior Is the Ceiling: On the Recoverability of Individual Affective Differences in EEG-fNIRS Continuous Emotion Regression under Small-Cohort Data**|Jiaxi Yuan et.al.|[2612.35404](http://arxiv.org/abs/2612.35404)|null|
+|**2026-12-21**|**Prompt, Guide, Verify: Preventing Security Defects Through Security-Aware Developer-AI Interaction**|José Guedes et.al.|[2612.35367](http://arxiv.org/abs/2612.35367)|null|
+|**2026-12-21**|**Sharing the Sidewalk by Design: Exploring Universal Design Principles for Last-Mile Delivery Robots with and for People of Diverse Abilities**|Omar Khan et.al.|[2612.35364](http://arxiv.org/abs/2612.35364)|null|
+|**2026-12-21**|**Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming**|Tuğçe Nur Pekçetin et.al.|[2612.35217](http://arxiv.org/abs/2612.35217)|null|
+|**2026-12-21**|**Recovery Misread as Relapse: Benchmarking Temporal Trajectory Blindness in Social Media Mental Health Screening**|Fiza Pathan et.al.|[2612.35202](http://arxiv.org/abs/2612.35202)|null|
+|**2026-12-21**|**Beyond Knowledge Transfer: Non-Human Embodiment for Environmental Education**|Htet Htet June Han et.al.|[2612.35200](http://arxiv.org/abs/2612.35200)|null|
+|**2026-12-21**|**Close Encounters: An Empirical Field-Study on Effects of Interventions Mitigating Phubbing Behavior**|Luca Maxim Meinhardt et.al.|[2612.35157](http://arxiv.org/abs/2612.35157)|null|
+|**2026-12-21**|**Preparing for Humanoid Robot Integration in Construction Sites: Autonomy, Operational Integration, and Safety Management**|Sihoo Yoon et.al.|[2612.35051](http://arxiv.org/abs/2612.35051)|null|
+|**2026-12-21**|**longanon: Statistical Analysis of Disclosure-Controlled Longitudinal Data Releases in R**|Marko Miletic et.al.|[2612.34965](http://arxiv.org/abs/2612.34965)|null|
 |**2026-12-18**|**Spot: Coupled Document and Affinity Diagram Views for Inductive Qualitative Data Analysis, with or without AI**|Max Henry et.al.|[2612.31310](http://arxiv.org/abs/2612.31310)|null|
 |**2026-12-18**|**LLM as a Privacy Agent: Investigating Interdependent Privacy Decisions**|Wesley H. Kwan et.al.|[2612.31206](http://arxiv.org/abs/2612.31206)|null|
 |**2026-12-18**|**When Privacy Notices Matter: Investigating the Impact of Timing and Frequency on the Salience of iOS App Privacy Notices**|Jialiang Yan et.al.|[2612.31129](http://arxiv.org/abs/2612.31129)|null|
