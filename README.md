@@ -1,5 +1,5 @@
 # 3D Human Motion Generation Research Papers
-### Automatically Updated on 2026.12.22
+### Automatically Updated on 2026.12.23
 <details>
   <summary>Table of Contents</summary>
   <ol>
@@ -14,6 +14,16 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-22**|**Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction**|Robin Courant et.al.|[2612.37736](http://arxiv.org/abs/2612.37736)|null|
+|**2026-12-22**|**PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh**|Di Wu et.al.|[2612.37657](http://arxiv.org/abs/2612.37657)|null|
+|**2026-12-22**|**CooperTrace: Cooperative Multi-Modal End-to-End Motion Prediction via V2X Communication**|Bo Wu et.al.|[2612.37560](http://arxiv.org/abs/2612.37560)|null|
+|**2026-12-22**|**Physical intelligence through interaction and unified belief-grounded reasoning**|Zhengrong Ling et.al.|[2612.37187](http://arxiv.org/abs/2612.37187)|null|
+|**2026-12-22**|**Parallelizing Flows for One-Pass Action Generation**|Kangye Ji et.al.|[2612.37079](http://arxiv.org/abs/2612.37079)|null|
+|**2026-12-22**|**CoRe-WAM: Condition-Aligned Distillation and Recurrent Action Refinement for Efficient World-Action Models**|Feiyang Fu et.al.|[2612.36925](http://arxiv.org/abs/2612.36925)|null|
+|**2026-12-22**|**A Heterogeneous Graph Neural Network for Nonergodic Ground-Motion Prediction: Resolving Station Response and Its Deep-Basin Signature**|Xianwei Liu et.al.|[2612.36921](http://arxiv.org/abs/2612.36921)|null|
+|**2026-12-22**|**Rapid prediction of seismic wavefields in 3D geological and topographical settings using a Tensorized Fourier Neural Operator**|Marco Migliavacca et.al.|[2612.36822](http://arxiv.org/abs/2612.36822)|null|
+|**2026-12-22**|**HA-WAM: Hierarchical and Asymmetric Representation Supervision for V-JEPA World-Action Models**|Xian Wu et.al.|[2612.36753](http://arxiv.org/abs/2612.36753)|null|
+|**2026-12-22**|**Induced G-actions via multiorders**|Tomasz Downarowicz et.al.|[2612.36708](http://arxiv.org/abs/2612.36708)|null|
 |**2026-12-21**|**Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots**|Runpei Dong et.al.|[2612.35514](http://arxiv.org/abs/2612.35514)|null|
 |**2026-12-21**|**CPAR: Current-Anchored Future Prediction with Progressive Action Refinement for World Action Models**|Qipeng Liu et.al.|[2612.35237](http://arxiv.org/abs/2612.35237)|null|
 |**2026-12-21**|**DR-JEPA: Dead Reckoning with JEPA World Models for Long-Horizon Manipulation under Unreliable Vision**|Yonghao Wang et.al.|[2612.35193](http://arxiv.org/abs/2612.35193)|null|
@@ -1830,7 +1840,7 @@
 |**2023-12-05**|**Space-Time Diffusion Features for Zero-Shot Text-Driven Motion Transfer**|Danah Yatim et.al.|[2311.17009](http://arxiv.org/abs/2311.17009)|null|
 |**2022-09-01**|**MotionDiffuse: Text-Driven Human Motion Generation with Diffusion Model**|Mingyuan Zhang et.al.|[2208.15001](http://arxiv.org/abs/2208.15001)|null|
 
-<p align=right>(<a href=#updated-on-20261222>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261223>back to top</a>)</p>
 
 ## Human-Scene Interaction (HSI)
 
@@ -2023,7 +2033,7 @@
 |**2022-10-19**|**HUMANISE: Language-conditioned Human Motion Generation in 3D Scenes**|Zan Wang et.al.|[2210.09729](http://arxiv.org/abs/2210.09729)|null|
 |**2022-05-27**|**Towards Diverse and Natural Scene-aware 3D Human Motion Synthesis**|Jingbo Wang et.al.|[2205.13001](http://arxiv.org/abs/2205.13001)|null|
 
-<p align=right>(<a href=#updated-on-20261222>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261223>back to top</a>)</p>
 
 ## Human-Object Interaction (HOI)
 
@@ -2443,12 +2453,22 @@
 |**2021-01-05**|**The Challenges in Modeling Human Performance in 3D Space with Fitts' Law**|Eleftherios Triantafyllidis et.al.|[2101.00260](http://arxiv.org/abs/2101.00260)|null|
 |**2020-09-29**|**Human-Object Interaction Detection:A Quick Survey and Examination of Methods**|Trevor Bergstrom et.al.|[2009.12950](http://arxiv.org/abs/2009.12950)|null|
 
-<p align=right>(<a href=#updated-on-20261222>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261223>back to top</a>)</p>
 
 ## Human-Human Interaction (HHI)
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-22**|**About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents**|Dimitri Staufer et.al.|[2612.37647](http://arxiv.org/abs/2612.37647)|null|
+|**2026-12-22**|**Learning from Partially Corrected Labels: A Framework for Human-in-the-Loop Data Curation with Statistical Guarantees**|Ren Yin et.al.|[2612.37605](http://arxiv.org/abs/2612.37605)|null|
+|**2026-12-22**|**Sensorless Bilateral Force Feedback for Low-Cost Scaled Teleoperation**|Leonardo Camacho Peláez et.al.|[2612.37569](http://arxiv.org/abs/2612.37569)|null|
+|**2026-12-22**|**From Narrative to Scene: Translating Life Review Interviews into 3D Virtual Reality Design Specifications for VR Reminiscence Therapy for People with Dementia**|Nicholas Quentin Smith et.al.|[2612.37514](http://arxiv.org/abs/2612.37514)|null|
+|**2026-12-22**|**This Decision Could Have Gone Either Way: Communicating Decision Stability in AI-Assisted Decision-Making**|Gilles Eerlings et.al.|[2612.37433](http://arxiv.org/abs/2612.37433)|null|
+|**2026-12-22**|**Digital Nudges for Secure Development: A Controlled Experiment on LLM-Assisted Coding**|Nicolás E. Díaz Ferreyra et.al.|[2612.37424](http://arxiv.org/abs/2612.37424)|null|
+|**2026-12-22**|**ContextProv: Visual Diagnosis of Context Assembly Provenance in Multi-agent Systems**|Xiaolin Wen et.al.|[2612.37271](http://arxiv.org/abs/2612.37271)|null|
+|**2026-12-22**|**Efficient Adaptation of EEG Foundation Models: Exact Subspace Bayes and Calibrated Fusion**|Sergey Musienko et.al.|[2612.37154](http://arxiv.org/abs/2612.37154)|null|
+|**2026-12-22**|**Tools for Thought: AI Tools for Evolving Thinking in Evolving Environments**|Kenneth Holstein et.al.|[2612.37122](http://arxiv.org/abs/2612.37122)|null|
+|**2026-12-22**|**The Intimacy Recognition Gap: Tracing Policy, User Control, and Accountability in Romantic AI Companion Apps**|Xiao Zhan et.al.|[2612.36989](http://arxiv.org/abs/2612.36989)|null|
 |**2026-12-21**|**linkageaudit: Sampling-based audits of linked data for statistical analysis in R**|Murat Sariyar et.al.|[2612.35426](http://arxiv.org/abs/2612.35426)|null|
 |**2026-12-21**|**When the Population Prior Is the Ceiling: On the Recoverability of Individual Affective Differences in EEG-fNIRS Continuous Emotion Regression under Small-Cohort Data**|Jiaxi Yuan et.al.|[2612.35404](http://arxiv.org/abs/2612.35404)|null|
 |**2026-12-21**|**Prompt, Guide, Verify: Preventing Security Defects Through Security-Aware Developer-AI Interaction**|José Guedes et.al.|[2612.35367](http://arxiv.org/abs/2612.35367)|null|
@@ -5351,7 +5371,7 @@
 |**2024-03-29**|**InterGen: Diffusion-based Multi-human Motion Generation under Complex Interactions**|Han Liang et.al.|[2304.05684](http://arxiv.org/abs/2304.05684)|null|
 |**2024-02-26**|**Understanding Entrainment in Human Groups: Optimising Human-Robot Collaboration from Lessons Learned during Human-Human Collaboration**|Eike Schneiders et.al.|[2402.15427](http://arxiv.org/abs/2402.15427)|null|
 
-<p align=right>(<a href=#updated-on-20261222>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261223>back to top</a>)</p>
 
 Notes: 
 
