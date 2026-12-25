@@ -1,5 +1,5 @@
 # 3D Human Motion Generation Research Papers
-### Automatically Updated on 2026.12.24
+### Automatically Updated on 2026.12.25
 <details>
   <summary>Table of Contents</summary>
   <ol>
@@ -14,6 +14,16 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-24**|**PPATO: Whole-Body Trajectory Optimization with a Tracking-Policy Prior for Humanoid-Object Interaction**|Wenxuan Ma et.al.|[2612.41247](http://arxiv.org/abs/2612.41247)|null|
+|**2026-12-24**|**Twelve long-period black hole binaries from Gaia DR4 and archival astrometry**|Kareem El-Badry et.al.|[2612.41239](http://arxiv.org/abs/2612.41239)|null|
+|**2026-12-24**|**Manicraft: Agentic Manipulation of Articulated Objects**|Fernando Julio Cendra et.al.|[2612.41040](http://arxiv.org/abs/2612.41040)|null|
+|**2026-12-24**|**Coordinated Denoising Stabilizes Cooperation in Diffusion Multi-Agent Reinforcement Learning**|Antao Xiang et.al.|[2612.40912](http://arxiv.org/abs/2612.40912)|null|
+|**2026-12-24**|**Hi-H2H: Human Motion Mid-Training for Data-Efficient Humanoid Learning**|Ming Yang et.al.|[2612.40758](http://arxiv.org/abs/2612.40758)|null|
+|**2026-12-24**|**R3M-WAM: Rethinking End-to-End Memory Supervision for History-Dependent Robotic Manipulation**|Yiqi Deng et.al.|[2612.40741](http://arxiv.org/abs/2612.40741)|null|
+|**2026-12-24**|**GRAM: Geometric Relational Action Model for Robotic Manipulation**|Yingji Zhong et.al.|[2612.40603](http://arxiv.org/abs/2612.40603)|null|
+|**2026-12-24**|**HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction**|Shaocong Dong et.al.|[2612.40471](http://arxiv.org/abs/2612.40471)|null|
+|**2026-12-23**|**PhysFauna: World-Grounded 3D Quadruped Motion Across Species**|Yuhan Wu et.al.|[2612.39975](http://arxiv.org/abs/2612.39975)|null|
+|**2026-12-23**|**SSPARC: Stable Streaming Parallel Text-to-Motion Humanoid Robot Controller**|Jinyi Sun et.al.|[2612.39819](http://arxiv.org/abs/2612.39819)|null|
 |**2026-12-23**|**TacSpace: Kinematic Hand-Cloud Querying with Spatial Tactile-Geometric Fusion for Contact-Rich Dexterous Manipulation**|Xingting Li et.al.|[2612.39639](http://arxiv.org/abs/2612.39639)|null|
 |**2026-12-23**|**Learning to Dynamically Ground Human Demonstrations for In-Context Robot Learning**|Qi Shao et.al.|[2612.39232](http://arxiv.org/abs/2612.39232)|null|
 |**2026-12-23**|**MARPLE: Large Language Models Are Scalable Robot Policy Learners**|Shijie Lian et.al.|[2612.39169](http://arxiv.org/abs/2612.39169)|null|
@@ -1849,7 +1859,7 @@
 |**2023-12-05**|**Space-Time Diffusion Features for Zero-Shot Text-Driven Motion Transfer**|Danah Yatim et.al.|[2311.17009](http://arxiv.org/abs/2311.17009)|null|
 |**2022-09-01**|**MotionDiffuse: Text-Driven Human Motion Generation with Diffusion Model**|Mingyuan Zhang et.al.|[2208.15001](http://arxiv.org/abs/2208.15001)|null|
 
-<p align=right>(<a href=#updated-on-20261224>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
 
 ## Human-Scene Interaction (HSI)
 
@@ -2042,13 +2052,14 @@
 |**2022-10-19**|**HUMANISE: Language-conditioned Human Motion Generation in 3D Scenes**|Zan Wang et.al.|[2210.09729](http://arxiv.org/abs/2210.09729)|null|
 |**2022-05-27**|**Towards Diverse and Natural Scene-aware 3D Human Motion Synthesis**|Jingbo Wang et.al.|[2205.13001](http://arxiv.org/abs/2205.13001)|null|
 
-<p align=right>(<a href=#updated-on-20261224>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
 
 ## Human-Object Interaction (HOI)
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
-|**2026-12-23**|**CineRef: Cinematic Reference-Guided Video Generation**|Qihang Zhou et.al.|[2612.39190](http://arxiv.org/abs/2612.39190)|null|
+|**2026-12-24**|**PPATO: Whole-Body Trajectory Optimization with a Tracking-Policy Prior for Humanoid-Object Interaction**|Wenxuan Ma et.al.|[2612.41247](http://arxiv.org/abs/2612.41247)|null|
+|**2026-12-24**|**CineRef: Cinematic Reference-Guided Video Generation**|Qihang Zhou et.al.|[2612.39190](http://arxiv.org/abs/2612.39190)|null|
 |**2026-12-23**|**HOI2ROI: Toward Reliable Indoor Humanoid Loco-Manipulation from Generated Human-Object Interaction**|Tuan Anh Tran et.al.|[2612.26246](http://arxiv.org/abs/2612.26246)|null|
 |**2026-12-21**|**CoLM: Controllable Generation for Text-Driven Humanoid Loco-Manipulation**|Han Jiang et.al.|[2612.35354](http://arxiv.org/abs/2612.35354)|null|
 |**2026-12-21**|**Experience Prompting: In-context Adaptation to Object Physics in Video Models**|Zitian Tang et.al.|[2612.34022](http://arxiv.org/abs/2612.34022)|null|
@@ -2463,12 +2474,22 @@
 |**2021-01-05**|**The Challenges in Modeling Human Performance in 3D Space with Fitts' Law**|Eleftherios Triantafyllidis et.al.|[2101.00260](http://arxiv.org/abs/2101.00260)|null|
 |**2020-09-29**|**Human-Object Interaction Detection:A Quick Survey and Examination of Methods**|Trevor Bergstrom et.al.|[2009.12950](http://arxiv.org/abs/2009.12950)|null|
 
-<p align=right>(<a href=#updated-on-20261224>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
 
 ## Human-Human Interaction (HHI)
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-24**|**Waterproof River: An AI Tutor for Waterproof**|Dick Arends et.al.|[2612.41392](http://arxiv.org/abs/2612.41392)|null|
+|**2026-12-24**|**DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support**|Tyler Morris et.al.|[2612.41344](http://arxiv.org/abs/2612.41344)|null|
+|**2026-12-24**|**Rethinking Multimodal Assessment of Anxiety: A Pilot Study on Binaural Beats Embedded in Classical Music**|Sarah S. Jo et.al.|[2612.41333](http://arxiv.org/abs/2612.41333)|null|
+|**2026-12-24**|**From trial to practice: a feasibility study on the sustainable implementation of a clinical decision support system for fall prevention in primary care**|Leonie Westerbeek et.al.|[2612.41115](http://arxiv.org/abs/2612.41115)|null|
+|**2026-12-24**|**Do Critical Questions Improve Argument Evaluation? An Experimental Study**|Blanca Calvo Figueras et.al.|[2612.41090](http://arxiv.org/abs/2612.41090)|null|
+|**2026-12-24**|**Understanding User Reliance on AI with Smart Glasses in Procedural Tasks**|Xianhao Carton Liu et.al.|[2612.40848](http://arxiv.org/abs/2612.40848)|null|
+|**2026-12-24**|**Designing Interfaces for GenAI in Education: A Systematic Survey of Interactive Systems in HCI and AIED Research**|Sizhe Cheng et.al.|[2612.40831](http://arxiv.org/abs/2612.40831)|null|
+|**2026-12-24**|**ExpoComic: Generating Interactive and Content-Faithful Comics from Expository Texts**|Sizhe Cheng et.al.|[2612.40830](http://arxiv.org/abs/2612.40830)|null|
+|**2026-12-24**|**LLM Personas as Creative Partners: How Synthetic Stakeholder Roles Shape Video-Based Ideation**|Tianhao He et.al.|[2612.40674](http://arxiv.org/abs/2612.40674)|null|
+|**2026-12-24**|**Jev-Interaction: Configurable Turn-Taking in Full-Duplex Voice Dialogue**|Zipeng Wu et.al.|[2612.40556](http://arxiv.org/abs/2612.40556)|null|
 |**2026-12-23**|**Vibe-It: Tracking AI Code Contributions and Developer Decisions across Revisions**|Nam Huynh et.al.|[2612.39567](http://arxiv.org/abs/2612.39567)|null|
 |**2026-12-23**|**Arguing with a Peer or an AI? Designing an LLM-driven Argumentation Agent to Foster Critical Thinking**|Chenyang Wang et.al.|[2612.39477](http://arxiv.org/abs/2612.39477)|null|
 |**2026-12-23**|**M2E: Lightweight Motion-to-Emotion Inference for Edge-Oriented Micro-Expression Recognition**|Jing He et.al.|[2612.39371](http://arxiv.org/abs/2612.39371)|null|
@@ -5391,7 +5412,7 @@
 |**2024-03-29**|**InterGen: Diffusion-based Multi-human Motion Generation under Complex Interactions**|Han Liang et.al.|[2304.05684](http://arxiv.org/abs/2304.05684)|null|
 |**2024-02-26**|**Understanding Entrainment in Human Groups: Optimising Human-Robot Collaboration from Lessons Learned during Human-Human Collaboration**|Eike Schneiders et.al.|[2402.15427](http://arxiv.org/abs/2402.15427)|null|
 
-<p align=right>(<a href=#updated-on-20261224>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261225>back to top</a>)</p>
 
 Notes: 
 
