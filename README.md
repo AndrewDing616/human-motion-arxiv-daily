@@ -1,5 +1,5 @@
 # 3D Human Motion Generation Research Papers
-### Automatically Updated on 2026.12.28
+### Automatically Updated on 2026.12.29
 <details>
   <summary>Table of Contents</summary>
   <ol>
@@ -14,6 +14,16 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-28**|**Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation**|Yu-Yang Sheng et.al.|[2612.45387](http://arxiv.org/abs/2612.45387)|null|
+|**2026-12-28**|**Learning to Drive from the Future, Planning Trajectories in One Forward Pass**|Chengrui Dong et.al.|[2612.45006](http://arxiv.org/abs/2612.45006)|null|
+|**2026-12-28**|**HERON-E0: Scaling Unified Skill Learning for Humanoid Loco-Manipulation**|Puyue Wang et.al.|[2612.44790](http://arxiv.org/abs/2612.44790)|null|
+|**2026-12-28**|**GeoAct: Queryable Geometric Representations for Autonomous Driving**|Hai Yang et.al.|[2612.44652](http://arxiv.org/abs/2612.44652)|null|
+|**2026-12-28**|**PETTS-55K: A Fine-Grained Elite-Gameplay Dataset and Anticipation Framework Towards Professional-Level Robot Table Tennis**|Naoya Takahashi et.al.|[2612.44575](http://arxiv.org/abs/2612.44575)|null|
+|**2026-12-28**|**Hi-AM: Efficient World-Action Modeling for Humanoid Loco-Manipulation**|Zhaowei Lu et.al.|[2612.44425](http://arxiv.org/abs/2612.44425)|null|
+|**2026-12-28**|**Gamma-Zero ( $γ_0$ ): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation**|Jiakun Zheng et.al.|[2612.44265](http://arxiv.org/abs/2612.44265)|null|
+|**2026-12-28**|**Real-Time Action Chunking for Relative-Action Robot Policies**|Anlan Yu et.al.|[2612.44153](http://arxiv.org/abs/2612.44153)|null|
+|**2026-12-27**|**Human-Scene Graph: Agentic Body-Aware Spatial Reasoning**|Miroslav Purkrabek et.al.|[2612.43410](http://arxiv.org/abs/2612.43410)|null|
+|**2026-12-27**|**NMPC-Based Hybrid Offline-Online Trajectory Control for Final Approach to Spinning Space Debris**|Kenta Iizuka et.al.|[2612.43238](http://arxiv.org/abs/2612.43238)|null|
 |**2026-12-24**|**PPATO: Whole-Body Trajectory Optimization with a Tracking-Policy Prior for Humanoid-Object Interaction**|Wenxuan Ma et.al.|[2612.41247](http://arxiv.org/abs/2612.41247)|null|
 |**2026-12-24**|**Twelve long-period black hole binaries from Gaia DR4 and archival astrometry**|Kareem El-Badry et.al.|[2612.41239](http://arxiv.org/abs/2612.41239)|null|
 |**2026-12-24**|**Manicraft: Agentic Manipulation of Articulated Objects**|Fernando Julio Cendra et.al.|[2612.41040](http://arxiv.org/abs/2612.41040)|null|
@@ -1859,12 +1869,13 @@
 |**2023-12-05**|**Space-Time Diffusion Features for Zero-Shot Text-Driven Motion Transfer**|Danah Yatim et.al.|[2311.17009](http://arxiv.org/abs/2311.17009)|null|
 |**2022-09-01**|**MotionDiffuse: Text-Driven Human Motion Generation with Diffusion Model**|Mingyuan Zhang et.al.|[2208.15001](http://arxiv.org/abs/2208.15001)|null|
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 ## Human-Scene Interaction (HSI)
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-27**|**Human-Scene Graph: Agentic Body-Aware Spatial Reasoning**|Miroslav Purkrabek et.al.|[2612.43410](http://arxiv.org/abs/2612.43410)|null|
 |**2026-12-15**|**Beyond Plausible Motion: Interaction-Feedback Optimization for Scene-Aware Human Motion Generation**|Haohan Zhang et.al.|[2612.23561](http://arxiv.org/abs/2612.23561)|null|
 |**2026-12-14**|**CHASER: Consistent Human-Anchored Metric Reconstruction of People, Scene and Camera with Motion Priors**|Zhiyin Qian et.al.|[2612.23448](http://arxiv.org/abs/2612.23448)|null|
 |**2026-12-10**|**Dwell3R: Streaming 4D Human-Scene Reconstruction with Persistent Spatiotemporal Memory**|Pradyumna YM et.al.|[2612.17158](http://arxiv.org/abs/2612.17158)|null|
@@ -2052,14 +2063,16 @@
 |**2022-10-19**|**HUMANISE: Language-conditioned Human Motion Generation in 3D Scenes**|Zan Wang et.al.|[2210.09729](http://arxiv.org/abs/2210.09729)|null|
 |**2022-05-27**|**Towards Diverse and Natural Scene-aware 3D Human Motion Synthesis**|Jingbo Wang et.al.|[2205.13001](http://arxiv.org/abs/2205.13001)|null|
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 ## Human-Object Interaction (HOI)
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-28**|**Crumble: Large-Scale Pretraining for Human-Object Interaction Reconstruction**|Alexandros Benetatos et.al.|[2612.44439](http://arxiv.org/abs/2612.44439)|null|
+|**2026-12-26**|**HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction**|David Romero et.al.|[2612.42892](http://arxiv.org/abs/2612.42892)|null|
+|**2026-12-26**|**CineRef: Cinematic Reference-Guided Video Generation**|Qihang Zhou et.al.|[2612.39190](http://arxiv.org/abs/2612.39190)|null|
 |**2026-12-24**|**PPATO: Whole-Body Trajectory Optimization with a Tracking-Policy Prior for Humanoid-Object Interaction**|Wenxuan Ma et.al.|[2612.41247](http://arxiv.org/abs/2612.41247)|null|
-|**2026-12-24**|**CineRef: Cinematic Reference-Guided Video Generation**|Qihang Zhou et.al.|[2612.39190](http://arxiv.org/abs/2612.39190)|null|
 |**2026-12-23**|**HOI2ROI: Toward Reliable Indoor Humanoid Loco-Manipulation from Generated Human-Object Interaction**|Tuan Anh Tran et.al.|[2612.26246](http://arxiv.org/abs/2612.26246)|null|
 |**2026-12-21**|**CoLM: Controllable Generation for Text-Driven Humanoid Loco-Manipulation**|Han Jiang et.al.|[2612.35354](http://arxiv.org/abs/2612.35354)|null|
 |**2026-12-21**|**Experience Prompting: In-context Adaptation to Object Physics in Video Models**|Zitian Tang et.al.|[2612.34022](http://arxiv.org/abs/2612.34022)|null|
@@ -2474,12 +2487,22 @@
 |**2021-01-05**|**The Challenges in Modeling Human Performance in 3D Space with Fitts' Law**|Eleftherios Triantafyllidis et.al.|[2101.00260](http://arxiv.org/abs/2101.00260)|null|
 |**2020-09-29**|**Human-Object Interaction Detection:A Quick Survey and Examination of Methods**|Trevor Bergstrom et.al.|[2009.12950](http://arxiv.org/abs/2009.12950)|null|
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 ## Human-Human Interaction (HHI)
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-28**|**SteMy: Designing Agentic AI to Support Biology Lab Workflows**|Enson Zheng et.al.|[2612.45214](http://arxiv.org/abs/2612.45214)|null|
+|**2026-12-28**|**Is AI the new calculator? Gains with the tool and learning without it**|Seyed Mahmoud Sajjadi Mohammadabadi et.al.|[2612.45142](http://arxiv.org/abs/2612.45142)|null|
+|**2026-12-28**|**Assessing Embodiment of an Ankle Exoskeleton: Can Wearable Robotic Assistance Preserve Agency?**|Paula Ferreira González et.al.|[2612.45039](http://arxiv.org/abs/2612.45039)|null|
+|**2026-12-28**|**Virtual Human Gaze Analysis: A Framework for Real-Time Gaze Mapping and Analysis on Animated Virtual Humans in XR**|Christian Merz et.al.|[2612.44945](http://arxiv.org/abs/2612.44945)|null|
+|**2026-12-28**|**What AI Gives and Takes from Qualitative Researchers**|Jose A. Guridi et.al.|[2612.44937](http://arxiv.org/abs/2612.44937)|null|
+|**2026-12-28**|**HapCap: Correcting the Haptic Knowledge of a Vision-Language Model with a Few Human Haptic Attribute Ratings**|Michikuni Eguchi et.al.|[2612.44630](http://arxiv.org/abs/2612.44630)|null|
+|**2026-12-28**|**Zero-Click News: How Evolving Search Interfaces Shape News Seeking**|Alisa Rieger et.al.|[2612.44610](http://arxiv.org/abs/2612.44610)|null|
+|**2026-12-28**|**Contextual Design Friction to Foster Mindful Interaction in Human-AI Collaboration**|Junti Zhang et.al.|[2612.44473](http://arxiv.org/abs/2612.44473)|null|
+|**2026-12-28**|**Human, AI, or Both? Visual Vocabulary and Mental Models of Content Origin**|Lili Dudas et.al.|[2612.44426](http://arxiv.org/abs/2612.44426)|null|
+|**2026-12-28**|**'Deshi Ad Studio': A Participatory AI Tool for Culturally Grounded Advertisement Making**|ATM Mizanur Rahman et.al.|[2612.44419](http://arxiv.org/abs/2612.44419)|null|
 |**2026-12-24**|**Waterproof River: An AI Tutor for Waterproof**|Dick Arends et.al.|[2612.41392](http://arxiv.org/abs/2612.41392)|null|
 |**2026-12-24**|**DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support**|Tyler Morris et.al.|[2612.41344](http://arxiv.org/abs/2612.41344)|null|
 |**2026-12-24**|**Rethinking Multimodal Assessment of Anxiety: A Pilot Study on Binaural Beats Embedded in Classical Music**|Sarah S. Jo et.al.|[2612.41333](http://arxiv.org/abs/2612.41333)|null|
@@ -5412,7 +5435,7 @@
 |**2024-03-29**|**InterGen: Diffusion-based Multi-human Motion Generation under Complex Interactions**|Han Liang et.al.|[2304.05684](http://arxiv.org/abs/2304.05684)|null|
 |**2024-02-26**|**Understanding Entrainment in Human Groups: Optimising Human-Robot Collaboration from Lessons Learned during Human-Human Collaboration**|Eike Schneiders et.al.|[2402.15427](http://arxiv.org/abs/2402.15427)|null|
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 Notes: 
 

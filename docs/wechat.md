@@ -1,5 +1,5 @@
 # 3D Human Motion Generation Research Papers
-> Updated on 2026.12.28
+> Updated on 2026.12.29
 <details>
   <summary>Table of Contents</summary>
   <ol>
@@ -850,7 +850,7 @@
 - 2020-08-29, **"It took me almost 30 minutes to practice this". Performance and Production Practices in Dance Challenge Videos on TikTok**, Daniel Klug et.al., Paper: [http://arxiv.org/abs/2008.13040](http://arxiv.org/abs/2008.13040)
 - 2025-09-22, **"I don't like my avatar": Investigating Human Digital Doubles**, Siyi Liu et.al., Paper: [http://arxiv.org/abs/2509.17748](http://arxiv.org/abs/2509.17748)
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 ## Image Animation
 
@@ -962,7 +962,7 @@
 - 2022-03-25, **3D GAN Inversion for Controllable Portrait Image Animation**, Connor Z. Lin et.al., Paper: [http://arxiv.org/abs/2203.13441](http://arxiv.org/abs/2203.13441)
 - 2023-03-10, **3D Cinemagraphy from a Single Image**, Xingyi Li et.al., Paper: [http://arxiv.org/abs/2303.05724](http://arxiv.org/abs/2303.05724)
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 ## Motion Generation
 
@@ -1472,6 +1472,7 @@
 - 2026-05-14, **Real2Sim in HOI: Toward Physically Plausible HOI Reconstruction from Monocular Videos**, Yubo Zhao et.al., Paper: [http://arxiv.org/abs/2605.14462](http://arxiv.org/abs/2605.14462)
 - 2026-05-12, **Real-Time Whole-Body Teleoperation of a Humanoid Robot Using IMU-Based Motion Capture with Sim2Sim and Sim2Real Validation**, Hamza Ahmed Durrani et.al., Paper: [http://arxiv.org/abs/2605.12347](http://arxiv.org/abs/2605.12347)
 - 2025-11-19, **Real-Time Optimal Control via Transformer Networks and Bernstein Polynomials**, Gage MacLin et.al., Paper: [http://arxiv.org/abs/2511.15588](http://arxiv.org/abs/2511.15588)
+- 2026-12-28, **Real-Time Action Chunking for Relative-Action Robot Policies**, Anlan Yu et.al., Paper: [http://arxiv.org/abs/2612.44153](http://arxiv.org/abs/2612.44153)
 - 2026-04-29, **Reactive Motion Generation via Phase-varying Neural Potential Functions**, Ahmet Tekden et.al., Paper: [http://arxiv.org/abs/2604.26450](http://arxiv.org/abs/2604.26450)
 - 2026-02-18, **Reactive Motion Generation With Particle-Based Perception in Dynamic Environments**, Xiyuan Zhao et.al., Paper: [http://arxiv.org/abs/2602.16462](http://arxiv.org/abs/2602.16462)
 - 2026-06-12, **ReactVLA: Fast and Lightweight Reactive Robot Manipulation via Improved Mean Flow Action Generation**, Yanzhao Guo et.al., Paper: [http://arxiv.org/abs/2606.14255](http://arxiv.org/abs/2606.14255)
@@ -1602,6 +1603,7 @@
 - 2026-10-08, **PLaW-VLA: Predictive Latent World Modeling for Vision-Language-Action Policies**, Yu Liu et.al., Paper: [http://arxiv.org/abs/2610.12285](http://arxiv.org/abs/2610.12285)
 - 2026-09-22, **PLAT: Sparse Timed Keyframe Motion Tracking for Humanoid Control via Privileged Latent Transition Learning**, Zepeng Wang et.al., Paper: [http://arxiv.org/abs/2609.25754](http://arxiv.org/abs/2609.25754)
 - 2026-10-19, **PICA-WAM: Visual Perturbation Invariance via Cross-Appearance Self-Alignment in World Action Models**, Yude Zou et.al., Paper: [http://arxiv.org/abs/2610.26813](http://arxiv.org/abs/2610.26813)
+- 2026-12-28, **PETTS-55K: A Fine-Grained Elite-Gameplay Dataset and Anticipation Framework Towards Professional-Level Robot Table Tennis**, Naoya Takahashi et.al., Paper: [http://arxiv.org/abs/2612.44575](http://arxiv.org/abs/2612.44575)
 - 2026-12-03, **PEACH: Grasping Fast, Accelerating Objects with a VLA and High-Speed Vision**, Taiga Ohbe et.al., Paper: [http://arxiv.org/abs/2612.05027](http://arxiv.org/abs/2612.05027)
 - 2026-10-27, **PDRVLA: A Vision-Language-Action Model with Physical Dynamics Representations**, Hanqing Wang et.al., Paper: [http://arxiv.org/abs/2610.37381](http://arxiv.org/abs/2610.37381)
 - 2026-02-04, **PDF-HR: Pose Distance Fields for Humanoid Robots**, Yi Gu et.al., Paper: [http://arxiv.org/abs/2602.04851](http://arxiv.org/abs/2602.04851)
@@ -1679,6 +1681,7 @@
 - 2026-05-26, **Natural Human Motion Recovery by Aligning High-Order Temporal Dynamics from Monocular Videos**, Dingkun Wei et.al., Paper: [http://arxiv.org/abs/2605.26879](http://arxiv.org/abs/2605.26879)
 - 2025-11-18, **NORA-1.5: A Vision-Language-Action Model Trained using World Model- and Action-based Preference Rewards**, Chia-Yu Hung et.al., Paper: [http://arxiv.org/abs/2511.14659](http://arxiv.org/abs/2511.14659)
 - 2025-11-19, **NMPC-based Motion Planning with Adaptive Weighting for Dynamic Object Interception**, Chen Cai et.al., Paper: [http://arxiv.org/abs/2511.15532](http://arxiv.org/abs/2511.15532)
+- 2026-12-27, **NMPC-Based Hybrid Offline-Online Trajectory Control for Final Approach to Spinning Space Debris**, Kenta Iizuka et.al., Paper: [http://arxiv.org/abs/2612.43238](http://arxiv.org/abs/2612.43238)
 - 2026-11-15, **NF-VLA: A Normalizing-Flow Baseline for Vision-Language-Action Learning**, Ruichen Deng et.al., Paper: [http://arxiv.org/abs/2611.20314](http://arxiv.org/abs/2611.20314)
 - 2026-11-03, **Möbius: A Unified Motion-Language Model Bridging Understanding and Generation**, Jiazhi Shu et.al., Paper: [http://arxiv.org/abs/2611.05279](http://arxiv.org/abs/2611.05279)
 - 2026-07-15, **Music-to-Dance Generation via Atomic Movements**, Xinhao Cai et.al., Paper: [http://arxiv.org/abs/2607.13978](http://arxiv.org/abs/2607.13978)
@@ -1838,6 +1841,7 @@
 - 2026-08-03, **Look Where It Matters: Adaptive Visual Refinement for Vision-Language-Action Models**, Jin Cui et.al., Paper: [http://arxiv.org/abs/2608.02197](http://arxiv.org/abs/2608.02197)
 - 2026-03-17, **Look Before Acting: Enhancing Vision Foundation Representations for Vision-Language-Action Models**, Yulin Luo et.al., Paper: [http://arxiv.org/abs/2603.15618](http://arxiv.org/abs/2603.15618)
 - 2026-12-02, **Look Back, Look Ahead, Act Now: Bridging World Prediction and Robot Action**, Zuoxu Wang et.al., Paper: [http://arxiv.org/abs/2612.04141](http://arxiv.org/abs/2612.04141)
+- 2026-12-28, **Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation**, Yu-Yang Sheng et.al., Paper: [http://arxiv.org/abs/2612.45387](http://arxiv.org/abs/2612.45387)
 - 2025-11-13, **LongComp: Long-Tail Compositional Zero-Shot Generalization for Robust Trajectory Prediction**, Benjamin Stoler et.al., Paper: [http://arxiv.org/abs/2511.10411](http://arxiv.org/abs/2511.10411)
 - 2026-06-26, **Long-Term Prediction of Local and Global Human Motion with Occlusion Recovery**, Qiaoyue Yang et.al., Paper: [http://arxiv.org/abs/2606.27900](http://arxiv.org/abs/2606.27900)
 - 2026-01-28, **Log2Motion: Biomechanical Motion Synthesis from Touch Logs**, Michał Patryk Miazga et.al., Paper: [http://arxiv.org/abs/2601.21043](http://arxiv.org/abs/2601.21043)
@@ -1866,6 +1870,7 @@
 - 2026-11-19, **Learning to Move from and for Manipulation Policies: Spatializing Latent Action Representations for Goal-Pose-Free Mobile Manipulation**, Siyuan Zheng et.al., Paper: [http://arxiv.org/abs/2611.25366](http://arxiv.org/abs/2611.25366)
 - 2026-12-23, **Learning to Dynamically Ground Human Demonstrations for In-Context Robot Learning**, Qi Shao et.al., Paper: [http://arxiv.org/abs/2612.39232](http://arxiv.org/abs/2612.39232)
 - 2026-02-25, **Learning to Drive is a Free Gift: Large-Scale Label-Free Autonomy Pretraining from Unposed In-The-Wild Videos**, Matthew Strong et.al., Paper: [http://arxiv.org/abs/2602.22091](http://arxiv.org/abs/2602.22091)
+- 2026-12-28, **Learning to Drive from the Future, Planning Trajectories in One Forward Pass**, Chengrui Dong et.al., Paper: [http://arxiv.org/abs/2612.45006](http://arxiv.org/abs/2612.45006)
 - 2025-12-09, **Learning to Control Physically-simulated 3D Characters via Generating and Mimicking 2D Motions**, Jianan Li et.al., Paper: [http://arxiv.org/abs/2512.08500](http://arxiv.org/abs/2512.08500)
 - 2026-08-20, **Learning to Beat: Phenotype-Guided Latent Flow with Regional Motion Priors for Biventricular Motion Synthesis**, Xuan Yang et.al., Paper: [http://arxiv.org/abs/2608.19738](http://arxiv.org/abs/2608.19738)
 - 2026-03-11, **Learning to Assist: Physics-Grounded Human-Human Control via Multi-Agent Reinforcement Learning**, Yuto Shibata et.al., Paper: [http://arxiv.org/abs/2603.11346](http://arxiv.org/abs/2603.11346)
@@ -2036,6 +2041,7 @@
 - 2026-05-25, **HumanFlow -- Diffusion-Driven MAV Navigation Among Humans via Tightly-Coupled Motion Tracking, Forecasting, and Control**, Simon Schaefer et.al., Paper: [http://arxiv.org/abs/2605.25685](http://arxiv.org/abs/2605.25685)
 - 2026-06-02, **Human2Humanoid: Physics-Aware Cross-Morphology Motion Retargeting for Humanoid Robots**, Tianchen Huang et.al., Paper: [http://arxiv.org/abs/2606.03476](http://arxiv.org/abs/2606.03476)
 - 2026-06-30, **Human-as-Humanoid: Enabling Zero-Shot Humanoid Learning from Ego-Exo Human Videos with Human-Aligned Embodiments**, Xiaopeng Lin et.al., Paper: [http://arxiv.org/abs/2606.32009](http://arxiv.org/abs/2606.32009)
+- 2026-12-27, **Human-Scene Graph: Agentic Body-Aware Spatial Reasoning**, Miroslav Purkrabek et.al., Paper: [http://arxiv.org/abs/2612.43410](http://arxiv.org/abs/2612.43410)
 - 2026-02-11, **Human Preference Modeling Using Visual Motion Prediction Improves Robot Skill Learning from Egocentric Human Video**, Mrinal Verghese et.al., Paper: [http://arxiv.org/abs/2602.11393](http://arxiv.org/abs/2602.11393)
 - 2025-09-05, **Human Motion Video Generation: A Survey**, Haiwei Xue et.al., Paper: [http://arxiv.org/abs/2509.03883](http://arxiv.org/abs/2509.03883)
 - 2026-12-04, **Human Motion Tracking with a Kinematic Parameterization of Extremal Contours**, David Knossow et.al., Paper: [http://arxiv.org/abs/2612.07108](http://arxiv.org/abs/2612.07108)
@@ -2062,6 +2068,7 @@
 - 2026-10-29, **HiFOR: Hierarchical Foresight with Action-Guided World Grounding for Vision-Language-Action Model**, Rongxing Ding et.al., Paper: [http://arxiv.org/abs/2610.40373](http://arxiv.org/abs/2610.40373)
 - 2026-02-05, **HiCrowd: Hierarchical Crowd Flow Alignment for Dense Human Environments**, Yufei Zhu et.al., Paper: [http://arxiv.org/abs/2602.05608](http://arxiv.org/abs/2602.05608)
 - 2026-12-24, **Hi-H2H: Human Motion Mid-Training for Data-Efficient Humanoid Learning**, Ming Yang et.al., Paper: [http://arxiv.org/abs/2612.40758](http://arxiv.org/abs/2612.40758)
+- 2026-12-28, **Hi-AM: Efficient World-Action Modeling for Humanoid Loco-Manipulation**, Zhaowei Lu et.al., Paper: [http://arxiv.org/abs/2612.44425](http://arxiv.org/abs/2612.44425)
 - 2025-11-26, **Heterotic Black Holes in Duality-Invariant Formalism**, Upamanyu Moitra et.al., Paper: [http://arxiv.org/abs/2511.21687](http://arxiv.org/abs/2511.21687)
 - 2025-11-18, **Heterogeneous Multi-Agent Proximal Policy Optimization for Power Distribution System Restoration**, Parya Dolatyabi et.al., Paper: [http://arxiv.org/abs/2511.14730](http://arxiv.org/abs/2511.14730)
 - 2026-08-10, **HarnessWAM: Bridging Prediction and Deliberation in World Action Models**, Zhaopeng Gu et.al., Paper: [http://arxiv.org/abs/2608.09516](http://arxiv.org/abs/2608.09516)
@@ -2087,6 +2094,7 @@
 - 2026-01-28, **HINT: Hierarchical Interaction Modeling for Autoregressive Multi-Human Motion Generation**, Mengge Liu et.al., Paper: [http://arxiv.org/abs/2601.20383](http://arxiv.org/abs/2601.20383)
 - 2026-11-18, **HINT-WAM: Hindsight-Informed Training for World Action Models**, Phuong Tuan Dat et.al., Paper: [http://arxiv.org/abs/2611.24789](http://arxiv.org/abs/2611.24789)
 - 2026-04-09, **HEX: Humanoid-Aligned Experts for Cross-Embodiment Whole-Body Manipulation**, Shuanghao Bai et.al., Paper: [http://arxiv.org/abs/2604.07993](http://arxiv.org/abs/2604.07993)
+- 2026-12-28, **HERON-E0: Scaling Unified Skill Learning for Humanoid Loco-Manipulation**, Puyue Wang et.al., Paper: [http://arxiv.org/abs/2612.44790](http://arxiv.org/abs/2612.44790)
 - 2026-10-27, **HC2Robot: Hyper-Connection Transformers with Predicted Foresight for Multi-Terrain Humanoid Parkour**, Wenhao Xu et.al., Paper: [http://arxiv.org/abs/2610.36825](http://arxiv.org/abs/2610.36825)
 - 2026-02-14, **HBVLA: Pushing 1-Bit Post-Training Quantization for Vision-Language-Action Models**, Xin Yan et.al., Paper: [http://arxiv.org/abs/2602.13710](http://arxiv.org/abs/2602.13710)
 - 2026-09-16, **HAP: A Hand-Driven Active Perception Framework for Egocentric Head Motion Prediction**, Yunji Feng et.al., Paper: [http://arxiv.org/abs/2609.18548](http://arxiv.org/abs/2609.18548)
@@ -2115,6 +2123,7 @@
 - 2026-01-14, **GeoMotionGPT: Geometry-Aligned Motion Understanding with Large Language Models**, Zhankai Ye et.al., Paper: [http://arxiv.org/abs/2601.07632](http://arxiv.org/abs/2601.07632)
 - 2026-10-21, **GeoMem-VLA: Internalizing 3D Scene Understanding into Temporal Memory for Vision-Language-Action Models**, Qinfan Zhang et.al., Paper: [http://arxiv.org/abs/2610.29866](http://arxiv.org/abs/2610.29866)
 - 2026-06-11, **GeoHAT: Geometry-Adaptive Hybrid Action Transformer for Mobile Manipulation**, Xiangyu Zhu et.al., Paper: [http://arxiv.org/abs/2606.13394](http://arxiv.org/abs/2606.13394)
+- 2026-12-28, **GeoAct: Queryable Geometric Representations for Autonomous Driving**, Hai Yang et.al., Paper: [http://arxiv.org/abs/2612.44652](http://arxiv.org/abs/2612.44652)
 - 2026-09-17, **GeoAAC: Geometry-Based Adaptive Action Chunking from Denoising Trajectories in VLA Policies**, Xin Chen et.al., Paper: [http://arxiv.org/abs/2609.20776](http://arxiv.org/abs/2609.20776)
 - 2025-11-06, **GentleHumanoid: Learning Upper-body Compliance for Contact-rich Human and Object Interaction**, Qingzhou Lu et.al., Paper: [http://arxiv.org/abs/2511.04679](http://arxiv.org/abs/2511.04679)
 - 2025-12-01, **Generative Video Motion Editing with 3D Point Tracks**, Yao-Chih Lee et.al., Paper: [http://arxiv.org/abs/2512.02015](http://arxiv.org/abs/2512.02015)
@@ -2135,6 +2144,7 @@
 - 2026-05-20, **GaussianDream: A Feed-Forward 3D Gaussian World Model for Robotic Manipulation**, Zijian Zhang et.al., Paper: [http://arxiv.org/abs/2605.20752](http://arxiv.org/abs/2605.20752)
 - 2026-08-21, **Gaussian-Mixture Latent Flow for Stochastic 3D Human Motion Prediction**, Yue Ma et.al., Paper: [http://arxiv.org/abs/2608.21093](http://arxiv.org/abs/2608.21093)
 - 2026-09-16, **Gated Residual Body-Hand Coordination for Whole-Body Humanoid Teleoperation**, Ruiming Wu et.al., Paper: [http://arxiv.org/abs/2609.18763](http://arxiv.org/abs/2609.18763)
+- 2026-12-28, **Gamma-Zero ( $γ_0$ ): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation**, Jiakun Zheng et.al., Paper: [http://arxiv.org/abs/2612.44265](http://arxiv.org/abs/2612.44265)
 - 2026-08-25, **GameWAM: A World Action Model for Video Games**, Yuncheng Guo et.al., Paper: [http://arxiv.org/abs/2608.26200](http://arxiv.org/abs/2608.26200)
 - 2026-01-09, **Game connectivity and adaptive dynamics in many-action games**, Tom Johnston et.al., Paper: [http://arxiv.org/abs/2601.05965](http://arxiv.org/abs/2601.05965)
 - 2026-12-09, **Gaia-VLA: A Geometric Spatial-Adaptive Vision-Language-Action Model**, Xin Liu et.al., Paper: [http://arxiv.org/abs/2612.14139](http://arxiv.org/abs/2612.14139)
@@ -2811,7 +2821,7 @@
 - 2026-11-01, **$TF^2$ -Steering: Action Refinement with Tactile Forecasts and Feedback via Velocity-Field Steering**, Yiming Chen et.al., Paper: [http://arxiv.org/abs/2611.01483](http://arxiv.org/abs/2611.01483)
 - 2026-07-26, **$N_0$ -TWAM: Scaling Tactile-Native World-Action Model for Contact-Rich Manipulation**,  NeoteAI Team et.al., Paper: [http://arxiv.org/abs/2607.23783](http://arxiv.org/abs/2607.23783)
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 ## Human-Scene Interaction (HSI)
 
@@ -2909,6 +2919,7 @@
 - 2025-11-24, **IDSplat: Instance-Decomposed 3D Gaussian Splatting for Driving Scenes**, Carl Lindström et.al., Paper: [http://arxiv.org/abs/2511.19235](http://arxiv.org/abs/2511.19235)
 - 2025-11-28, **Hunyuan-GameCraft-2: Instruction-following Interactive Game World Model**, Junshu Tang et.al., Paper: [http://arxiv.org/abs/2511.23429](http://arxiv.org/abs/2511.23429)
 - 2025-10-07, **Human3R: Everyone Everywhere All at Once**, Yue Chen et.al., Paper: [http://arxiv.org/abs/2510.06219](http://arxiv.org/abs/2510.06219)
+- 2026-12-27, **Human-Scene Graph: Agentic Body-Aware Spatial Reasoning**, Miroslav Purkrabek et.al., Paper: [http://arxiv.org/abs/2612.43410](http://arxiv.org/abs/2612.43410)
 - 2025-10-15, **Human-MME: A Holistic Evaluation Benchmark for Human-Centric Multimodal Large Language Models**, Yuansen Liu et.al., Paper: [http://arxiv.org/abs/2509.26165](http://arxiv.org/abs/2509.26165)
 - 2026-04-07, **Human Interaction-Aware 3D Reconstruction from a Single Image**, Gwanghyun Kim et.al., Paper: [http://arxiv.org/abs/2604.05436](http://arxiv.org/abs/2604.05436)
 - 2025-12-09, **HuPrior3R: Incorporating Human Priors for Better 3D Dynamic Reconstruction from Monocular Videos**, Weitao Xiong et.al., Paper: [http://arxiv.org/abs/2512.06368](http://arxiv.org/abs/2512.06368)
@@ -3002,7 +3013,7 @@
 - 2026-11-09, **3R-Adapter: Retrieval, Rewiring, and Refinement for Efficient Adaptation of 3D Reconstruction Model**, Zixiang Ai et.al., Paper: [http://arxiv.org/abs/2611.11964](http://arxiv.org/abs/2611.11964)
 - 2025-12-05, **2K-Characters-10K-Stories: A Quality-Gated Stylized Narrative Dataset with Disentangled Control and Sequence Consistency**, Xingxi Yin et.al., Paper: [http://arxiv.org/abs/2512.05557](http://arxiv.org/abs/2512.05557)
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 ## Human-Object Interaction (HOI)
 
@@ -3257,6 +3268,7 @@
 - 2026-12-14, **HOIster: Subject-conditioned Transferable Embedding Reasoning for Open-Vocabulary HOI Detection**, Lea Zancani et.al., Paper: [http://arxiv.org/abs/2612.22541](http://arxiv.org/abs/2612.22541)
 - 2026-08-15, **HOIMask: Towards Generative Masked Modeling for Human Object Interaction Generation**, Yihong Ji et.al., Paper: [http://arxiv.org/abs/2608.15141](http://arxiv.org/abs/2608.15141)
 - 2026-04-05, **HOIGS: Human-Object Interaction Gaussian Splatting**, Taewoo Kim et.al., Paper: [http://arxiv.org/abs/2604.04016](http://arxiv.org/abs/2604.04016)
+- 2026-12-26, **HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction**, David Romero et.al., Paper: [http://arxiv.org/abs/2612.42892](http://arxiv.org/abs/2612.42892)
 - 2026-09-29, **HOIBlender: Blending Lightweight Detection with Vision-Language Priors for Efficient Human-Object Interaction Detection**, Junwen Chen et.al., Paper: [http://arxiv.org/abs/2609.23431](http://arxiv.org/abs/2609.23431)
 - 2026-12-23, **HOI2ROI: Toward Reliable Indoor Humanoid Loco-Manipulation from Generated Human-Object Interaction**, Tuan Anh Tran et.al., Paper: [http://arxiv.org/abs/2612.26246](http://arxiv.org/abs/2612.26246)
 - 2026-04-29, **HOI-aware Adaptive Network for Weakly-supervised Action Segmentation**, Runzhong Zhang et.al., Paper: [http://arxiv.org/abs/2604.26227](http://arxiv.org/abs/2604.26227)
@@ -3345,6 +3357,7 @@
 - 2025-12-04, **DEAR: Dataset for Evaluating the Aesthetics of RenderingDEAR: Dataset for Evaluating the Aesthetics of Rendering**, Vsevolod Plohotnuk et.al., Paper: [http://arxiv.org/abs/2512.05209](http://arxiv.org/abs/2512.05209)
 - 2026-01-17, **DAOS: A Multimodal In-cabin Behavior Monitoring with Driver Action-Object Synergy Dataset**, Yiming Li et.al., Paper: [http://arxiv.org/abs/2601.11990](http://arxiv.org/abs/2601.11990)
 - 2025-11-18, **D-PerceptCT: Deep Perceptual Enhancement for Low-Dose CT Images**, Taifour Yousra Nabila et.al., Paper: [http://arxiv.org/abs/2511.14518](http://arxiv.org/abs/2511.14518)
+- 2026-12-28, **Crumble: Large-Scale Pretraining for Human-Object Interaction Reconstruction**, Alexandros Benetatos et.al., Paper: [http://arxiv.org/abs/2612.44439](http://arxiv.org/abs/2612.44439)
 - 2026-09-29, **Counterfactual Video Generation Enables Scalable Humanoid Loco-Manipulation**, Zihan Wang et.al., Paper: [http://arxiv.org/abs/2609.38172](http://arxiv.org/abs/2609.38172)
 - 2024-07-16, **Controllable Human-Object Interaction Synthesis**, Jiaman Li et.al., Paper: [http://arxiv.org/abs/2312.03913](http://arxiv.org/abs/2312.03913)
 - 2025-12-04, **Contract-Driven QoE Auditing for Speech and Singing Services: From MOS Regression to Service Graphs**, Wenzhang Du et.al., Paper: [http://arxiv.org/abs/2512.04827](http://arxiv.org/abs/2512.04827)
@@ -3358,7 +3371,7 @@
 - 2026-12-21, **CoLM: Controllable Generation for Text-Driven Humanoid Loco-Manipulation**, Han Jiang et.al., Paper: [http://arxiv.org/abs/2612.35354](http://arxiv.org/abs/2612.35354)
 - 2026-04-21, **CoInteract: Physically-Consistent Human-Object Interaction Video Synthesis via Spatially-Structured Co-Generation**, Xiangyang Luo et.al., Paper: [http://arxiv.org/abs/2604.19636](http://arxiv.org/abs/2604.19636)
 - 2026-06-27, **CoGS: Compositional Dynamic Human-Object Scenes Gaussian Splatting from Monocular Video**, Jerrin Bright et.al., Paper: [http://arxiv.org/abs/2606.28820](http://arxiv.org/abs/2606.28820)
-- 2026-12-24, **CineRef: Cinematic Reference-Guided Video Generation**, Qihang Zhou et.al., Paper: [http://arxiv.org/abs/2612.39190](http://arxiv.org/abs/2612.39190)
+- 2026-12-26, **CineRef: Cinematic Reference-Guided Video Generation**, Qihang Zhou et.al., Paper: [http://arxiv.org/abs/2612.39190](http://arxiv.org/abs/2612.39190)
 - 2026-11-22, **CarlHOI: Counterfactual Predictive Imagination for Generalizable Multi-Humanoid Object Interaction under Constrained Environments**, Wenjie Lin et.al., Paper: [http://arxiv.org/abs/2611.29749](http://arxiv.org/abs/2611.29749)
 - 2021-03-11, **Careful with That! Observation of Human Movements to Estimate Objects Properties**, Linda Lastrico et.al., Paper: [http://arxiv.org/abs/2103.01555](http://arxiv.org/abs/2103.01555)
 - 2025-11-24, **Can Modern Vision Models Understand the Difference Between an Object and a Look-alike?**, Itay Cohen et.al., Paper: [http://arxiv.org/abs/2511.19200](http://arxiv.org/abs/2511.19200)
@@ -3422,7 +3435,7 @@
 - 2025-12-05, **A Hyperspectral Imaging Guided Robotic Grasping System**, Zheng Sun et.al., Paper: [http://arxiv.org/abs/2512.05578](http://arxiv.org/abs/2512.05578)
 - 2025-11-26, **A Customer Journey in the Land of Oz: Leveraging the Wizard of Oz Technique to Model Emotions in Customer Service Interactions**, Sofie Labat et.al., Paper: [http://arxiv.org/abs/2511.21909](http://arxiv.org/abs/2511.21909)
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 ## Human-Human Interaction (HHI)
 
@@ -3447,6 +3460,7 @@
 - 2026-07-15, **ZipLine: Visual Analysis of Multivariate Graphs with Predicate Logic**, Sjoerd Vink et.al., Paper: [http://arxiv.org/abs/2607.13767](http://arxiv.org/abs/2607.13767)
 - 2026-03-16, **Zero-Shot Reconstruction of Animatable 3D Avatars with Cloth Dynamics from a Single Image**, Joohyun Kwon et.al., Paper: [http://arxiv.org/abs/2603.14772](http://arxiv.org/abs/2603.14772)
 - 2025-11-19, **Zero-Shot Open-Vocabulary Human Motion Grounding with Test-Time Training**, Yunjiao Zhou et.al., Paper: [http://arxiv.org/abs/2511.15379](http://arxiv.org/abs/2511.15379)
+- 2026-12-28, **Zero-Click News: How Evolving Search Interfaces Shape News Seeking**, Alisa Rieger et.al., Paper: [http://arxiv.org/abs/2612.44610](http://arxiv.org/abs/2612.44610)
 - 2026-06-18, **Your Mouse and Eyes Secretly Leak Your Preference: LLM Alignment using Implicit Feedback from Users**, Haw-Shiuan Chang et.al., Paper: [http://arxiv.org/abs/2606.20482](http://arxiv.org/abs/2606.20482)
 - 2026-08-11, **Your LLM, Your Style: Behavioral Mode Axes for LLM Behavioral Control**, Haoze Liu et.al., Paper: [http://arxiv.org/abs/2608.10703](http://arxiv.org/abs/2608.10703)
 - 2025-12-19, **Your Eyes Controlled the Game: Real-Time Cognitive Training Adaptation based on Eye-Tracking and Physiological Data in Virtual Reality**, Dominik Szczepaniak et.al., Paper: [http://arxiv.org/abs/2512.17882](http://arxiv.org/abs/2512.17882)
@@ -3583,6 +3597,7 @@
 - 2026-12-10, **What Can My Robot Do? Revealing Policy Modes through Guided Diffusion for Shared Autonomy**, Y. Isabel Liu et.al., Paper: [http://arxiv.org/abs/2612.17166](http://arxiv.org/abs/2612.17166)
 - 2026-03-15, **What Are You Really Asking For? A Comparative 5W1H Analysis of Learner Questioning in CPR Training with IVAs in Screen-based and Augmented Reality Environments**, Hyerim Park et.al., Paper: [http://arxiv.org/abs/2603.14299](http://arxiv.org/abs/2603.14299)
 - 2026-12-15, **What Are We Measuring? Trivial Baselines and the Observability Ceiling in Video-Based Mind Wandering Detection**, Anna Bodonhelyi et.al., Paper: [http://arxiv.org/abs/2612.24386](http://arxiv.org/abs/2612.24386)
+- 2026-12-28, **What AI Gives and Takes from Qualitative Researchers**, Jose A. Guridi et.al., Paper: [http://arxiv.org/abs/2612.44937](http://arxiv.org/abs/2612.44937)
 - 2026-02-16, **Web-Scale Multimodal Summarization using CLIP-Based Semantic Alignment**, Mounvik K et.al., Paper: [http://arxiv.org/abs/2602.14889](http://arxiv.org/abs/2602.14889)
 - 2026-02-18, **Wearable AR for Restorative Breaks: How Interactive Narrative Experiences Support Relaxation for Young Adults**, Jindu Wang et.al., Paper: [http://arxiv.org/abs/2602.16323](http://arxiv.org/abs/2602.16323)
 - 2026-01-02, **Wave2Word: A Multimodal Transformer Framework for Joint EEG-Text Alignment and Multi-Task Representation Learning in Neurocritical Care**, Argha Kamal Samanta et.al., Paper: [http://arxiv.org/abs/2601.00670](http://arxiv.org/abs/2601.00670)
@@ -3624,6 +3639,7 @@
 - 2026-01-27, **VisGuardian: A Lightweight Group-based Privacy Control Technique For Front Camera Data From AR Glasses in Home Environments**, Shuning Zhang et.al., Paper: [http://arxiv.org/abs/2601.19502](http://arxiv.org/abs/2601.19502)
 - 2026-07-20, **Vis2Reg: Visibility-Aware Landmark-Free Geometric 3D--2D Registration for Liver Laparoscopy**, Jiaming Feng et.al., Paper: [http://arxiv.org/abs/2607.17810](http://arxiv.org/abs/2607.17810)
 - 2026-06-23, **Virtual Simulation for Mental Health**, Anna Fang et.al., Paper: [http://arxiv.org/abs/2606.24826](http://arxiv.org/abs/2606.24826)
+- 2026-12-28, **Virtual Human Gaze Analysis: A Framework for Real-Time Gaze Mapping and Analysis on Animated Virtual Humans in XR**, Christian Merz et.al., Paper: [http://arxiv.org/abs/2612.44945](http://arxiv.org/abs/2612.44945)
 - 2026-02-11, **Viewpoint Recommendation for Point Cloud Labeling through Interaction Cost Modeling**, Yu Zhang et.al., Paper: [http://arxiv.org/abs/2602.10871](http://arxiv.org/abs/2602.10871)
 - 2026-01-29, **Vidmento: Creating Video Stories Through Context-Aware Expansion With Generative Video**, Catherine Yeh et.al., Paper: [http://arxiv.org/abs/2601.22013](http://arxiv.org/abs/2601.22013)
 - 2026-05-15, **VideoSeeker: Incentivizing Instance-level Video Understanding via Native Agentic Tool Invocation**, Yiming Zhao et.al., Paper: [http://arxiv.org/abs/2605.16079](http://arxiv.org/abs/2605.16079)
@@ -4037,6 +4053,7 @@
 - 2026-09-22, **Stepping into the Margins: How Readers Want AI to Generate Footnotes**, Piper Vasicek et.al., Paper: [http://arxiv.org/abs/2609.26673](http://arxiv.org/abs/2609.26673)
 - 2026-04-01, **Steering through Time: Blending Longitudinal Data with Simulation to Rethink Human-Autonomous Vehicle Interaction**, Yasaman Hakiminejad et.al., Paper: [http://arxiv.org/abs/2604.00832](http://arxiv.org/abs/2604.00832)
 - 2025-11-24, **SteadyDancer: Harmonized and Coherent Human Image Animation with First-Frame Preservation**, Jiaming Zhang et.al., Paper: [http://arxiv.org/abs/2511.19320](http://arxiv.org/abs/2511.19320)
+- 2026-12-28, **SteMy: Designing Agentic AI to Support Biology Lab Workflows**, Enson Zheng et.al., Paper: [http://arxiv.org/abs/2612.45214](http://arxiv.org/abs/2612.45214)
 - 2026-05-05, **Stayin' Aligned Over Time: Towards Longitudinal Human-LLM Alignment via Contextual Reflection and Privacy-Preserving Behavioral Data**, Simret Araya Gebreegziabher et.al., Paper: [http://arxiv.org/abs/2605.04029](http://arxiv.org/abs/2605.04029)
 - 2026-02-17, **StatCounter: A Longitudinal Study of a Portable Scholarly Metric Display**, Jonas Oppenlaender et.al., Paper: [http://arxiv.org/abs/2602.15413](http://arxiv.org/abs/2602.15413)
 - 2026-05-11, **StartFlow: From Method Conception to Multi-Perspective Evaluation in UX Prototyping for Software Startups**, Guilherme Corredato Guerino et.al., Paper: [http://arxiv.org/abs/2605.10824](http://arxiv.org/abs/2605.10824)
@@ -4837,6 +4854,7 @@
 - 2025-12-03, **Is Lying Only Sinful in Islam? Exploring Religious Bias in Multilingual Large Language Models Across Major Religions**, Kazi Abrab Hossain et.al., Paper: [http://arxiv.org/abs/2512.03943](http://arxiv.org/abs/2512.03943)
 - 2026-06-11, **Is It You or Your Environment? A Bayesian Inference Framework for Genomically-Anchored Personalized Physiological Interpretation**, Aruna Dey et.al., Paper: [http://arxiv.org/abs/2606.13556](http://arxiv.org/abs/2606.13556)
 - 2026-02-03, **Is It Possible to Make Chatbots Virtuous? Investigating a Virtue-Based Design Methodology Applied to LLMs**, Matthew P. Lad et.al., Paper: [http://arxiv.org/abs/2602.03155](http://arxiv.org/abs/2602.03155)
+- 2026-12-28, **Is AI the new calculator? Gains with the tool and learning without it**, Seyed Mahmoud Sajjadi Mohammadabadi et.al., Paper: [http://arxiv.org/abs/2612.45142](http://arxiv.org/abs/2612.45142)
 - 2026-03-09, **IronEngine: Towards General AI Assistant**, Xi Mo et.al., Paper: [http://arxiv.org/abs/2603.08425](http://arxiv.org/abs/2603.08425)
 - 2026-12-03, **Invisible Repair Work in Live Lectures: Where AI Can Augment the Lecturer-Student Loop**, Lai Wei et.al., Paper: [http://arxiv.org/abs/2612.05573](http://arxiv.org/abs/2612.05573)
 - 2026-02-03, **Investigating the Influence of Spatial Ability in Augmented Reality-assisted Robot Programming**, Nicolas Leins et.al., Paper: [http://arxiv.org/abs/2602.03544](http://arxiv.org/abs/2602.03544)
@@ -4967,6 +4985,7 @@
 - 2026-11-16, **Human-AI Co-Ideation Across Socio-Technical Configurations: An Interactional Analysis of Planar and Immersive Workspaces**, Orit Shaer et.al., Paper: [http://arxiv.org/abs/2611.21125](http://arxiv.org/abs/2611.21125)
 - 2026-05-07, **Human-AI Co-Evolution and Epistemic Collapse: A Dynamical Systems Perspective**, Xuening Wu et.al., Paper: [http://arxiv.org/abs/2605.06347](http://arxiv.org/abs/2605.06347)
 - 2026-10-29, **Human--AI Interactions as First-Class Data: A Formal Interaction Model and Runtime for Explainable AI Collaboration**, Michela Taufer et.al., Paper: [http://arxiv.org/abs/2610.40006](http://arxiv.org/abs/2610.40006)
+- 2026-12-28, **Human, AI, or Both? Visual Vocabulary and Mental Models of Content Origin**, Lili Dudas et.al., Paper: [http://arxiv.org/abs/2612.44426](http://arxiv.org/abs/2612.44426)
 - 2026-07-29, **Human diversity fuels collective creativity that large language models cannot simulate or sustain**, Mengchen Dong et.al., Paper: [http://arxiv.org/abs/2607.26899](http://arxiv.org/abs/2607.26899)
 - 2026-08-14, **Human and Artificial Intelligence - Promoting Trustworthy and Understandable Collaboration**, Gilbert Drzyzga et.al., Paper: [http://arxiv.org/abs/2608.14291](http://arxiv.org/abs/2608.14291)
 - 2026-06-21, **Human and AI collaboration for pulmonary nodule segmentation**, Hongqiao Dong et.al., Paper: [http://arxiv.org/abs/2606.22486](http://arxiv.org/abs/2606.22486)
@@ -5037,6 +5056,7 @@
 - 2026-03-05, **Haptics in Cognition: Disruptor or Enabler of Memory?**, Bibeg Limbu et.al., Paper: [http://arxiv.org/abs/2603.05019](http://arxiv.org/abs/2603.05019)
 - 2026-11-03, **Haptic Shared Control for Multi-Robot Systems**, Maxime Bernard et.al., Paper: [http://arxiv.org/abs/2611.05027](http://arxiv.org/abs/2611.05027)
 - 2026-03-31, **HapCompass: A Rotational Haptic Device for Contact-Rich Robotic Teleoperation**, Xiangshan Tan et.al., Paper: [http://arxiv.org/abs/2603.30042](http://arxiv.org/abs/2603.30042)
+- 2026-12-28, **HapCap: Correcting the Haptic Knowledge of a Vision-Language Model with a Few Human Haptic Attribute Ratings**, Michikuni Eguchi et.al., Paper: [http://arxiv.org/abs/2612.44630](http://arxiv.org/abs/2612.44630)
 - 2025-11-27, **HandyLabel: Towards Post-Processing to Real-Time Annotation Using Skeleton Based Hand Gesture Recognition**, Sachin Kumar Singh et.al., Paper: [http://arxiv.org/abs/2511.22337](http://arxiv.org/abs/2511.22337)
 - 2026-08-07, **Hands-Off or Hands-On? Variation in Area Chair Practices and Implications for AI Support**, Ines Arous et.al., Paper: [http://arxiv.org/abs/2608.07425](http://arxiv.org/abs/2608.07425)
 - 2026-07-13, **HandPad: A Bimanual Hand Interface for Fluid Window Interactions in VR**, Wen Ying et.al., Paper: [http://arxiv.org/abs/2607.11807](http://arxiv.org/abs/2607.11807)
@@ -5669,6 +5689,7 @@
 - 2026-05-18, **Contextualized Dynamic Explanations: A Vision**, Zhicheng Liu et.al., Paper: [http://arxiv.org/abs/2605.18698](http://arxiv.org/abs/2605.18698)
 - 2026-02-08, **Contextualization or Rationalization? The Effect of Causal Priors on Data Visualization Interpretation**, Arran Zeyu Wang et.al., Paper: [http://arxiv.org/abs/2602.07748](http://arxiv.org/abs/2602.07748)
 - 2025-12-08, **ContextualSHAP : Enhancing SHAP Explanations Through Contextual Language Generation**, Latifa Dwiyanti et.al., Paper: [http://arxiv.org/abs/2512.07178](http://arxiv.org/abs/2512.07178)
+- 2026-12-28, **Contextual Design Friction to Foster Mindful Interaction in Human-AI Collaboration**, Junti Zhang et.al., Paper: [http://arxiv.org/abs/2612.44473](http://arxiv.org/abs/2612.44473)
 - 2026-12-22, **ContextProv: Visual Diagnosis of Context Assembly Provenance in Multi-agent Systems**, Xiaolin Wen et.al., Paper: [http://arxiv.org/abs/2612.37271](http://arxiv.org/abs/2612.37271)
 - 2025-12-31, **Context-aware LLM-based AI Agents for Human-centered Energy Management Systems in Smart Buildings**, Tianzhi He et.al., Paper: [http://arxiv.org/abs/2512.25055](http://arxiv.org/abs/2512.25055)
 - 2025-11-14, **Context-aware Adaptive Visualizations for Critical Decision Making**, Angela Lopez-Cardona et.al., Paper: [http://arxiv.org/abs/2511.11476](http://arxiv.org/abs/2511.11476)
@@ -6004,6 +6025,7 @@
 - 2026-11-06, **Assessing the Impact of Retrieval-Augmented Generation on Algorithmic Problem-Solving**, Gabriel Souza Baggio et.al., Paper: [http://arxiv.org/abs/2611.09791](http://arxiv.org/abs/2611.09791)
 - 2026-05-13, **Assessing the Creativity of Large Language Models: Testing, Limits, and New Frontiers**, Samuel Schapiro et.al., Paper: [http://arxiv.org/abs/2605.13450](http://arxiv.org/abs/2605.13450)
 - 2026-02-23, **Assessing Risks of Large Language Models in Mental Health Support: A Framework for Automated Clinical AI Red Teaming**, Ian Steenstra et.al., Paper: [http://arxiv.org/abs/2602.19948](http://arxiv.org/abs/2602.19948)
+- 2026-12-28, **Assessing Embodiment of an Ankle Exoskeleton: Can Wearable Robotic Assistance Preserve Agency?**, Paula Ferreira González et.al., Paper: [http://arxiv.org/abs/2612.45039](http://arxiv.org/abs/2612.45039)
 - 2026-06-23, **Assessing Distribution Shift in Human Activity Recognition for Domain Generalization**, Rebecca Adaimi et.al., Paper: [http://arxiv.org/abs/2606.24781](http://arxiv.org/abs/2606.24781)
 - 2026-04-01, **Assessing Affective Objectives for Communicative Visualizations**, Elsie Lee-Robbins et.al., Paper: [http://arxiv.org/abs/2604.01183](http://arxiv.org/abs/2604.01183)
 - 2026-10-15, **Asking Smarter Questions: Targeted Active Preference Learning for Underspecified Rewards**, Helena Merker et.al., Paper: [http://arxiv.org/abs/2610.22285](http://arxiv.org/abs/2610.22285)
@@ -6294,6 +6316,7 @@
 - 2026-06-10, **3-Key-Input: Exploring the Theoretical Minimum Keys for Text Entry**, Naoki Kimura et.al., Paper: [http://arxiv.org/abs/2606.11642](http://arxiv.org/abs/2606.11642)
 - 2025-12-23, **/UnmuteAll: Modeling Verbal Communication Patterns of Collaborative Contexts in MOBA Games**, Yongchan Son et.al., Paper: [http://arxiv.org/abs/2512.20116](http://arxiv.org/abs/2512.20116)
 - 2026-02-05, **(Computer) Vision in Action: Comparing Remote Sighted Assistance and a Multimodal Voice Agent in Inspection Sequences**, Damien Rudaz et.al., Paper: [http://arxiv.org/abs/2602.05671](http://arxiv.org/abs/2602.05671)
+- 2026-12-28, **'Deshi Ad Studio': A Participatory AI Tool for Culturally Grounded Advertisement Making**, ATM Mizanur Rahman et.al., Paper: [http://arxiv.org/abs/2612.44419](http://arxiv.org/abs/2612.44419)
 - 2026-03-31, **'AI' and Computer Science: Contradictions Emerge between Ideologies**, Andruid Kerne et.al., Paper: [http://arxiv.org/abs/2603.29746](http://arxiv.org/abs/2603.29746)
 - 2026-03-09, **''I don't want to break it'': An Exploration of Perceived Fragility in Shape-Changing Interfaces**, Eva Mackamul et.al., Paper: [http://arxiv.org/abs/2603.08107](http://arxiv.org/abs/2603.08107)
 - 2026-03-19, **$R$ -equivalence on Cubic Surfaces I: Existing Cases with Non-Trivial Universal Equivalence**, Dimitri Kanevsky et.al., Paper: [http://arxiv.org/abs/2603.19215](http://arxiv.org/abs/2603.19215)
@@ -6358,7 +6381,7 @@
 - 2026-02-24, **"Are You Sure?": An Empirical Study of Human Perception Vulnerability in LLM-Driven Agentic Systems**, Xinfeng Li et.al., Paper: [http://arxiv.org/abs/2602.21127](http://arxiv.org/abs/2602.21127)
 - 2026-04-15, **"AI Psychosis" in Context: How Conversation History Shapes LLM Responses to Delusional Beliefs**, Luke Nicholls et.al., Paper: [http://arxiv.org/abs/2604.13860](http://arxiv.org/abs/2604.13860)
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
 
 Notes: 
 
