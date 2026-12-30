@@ -3,7 +3,7 @@ layout: default
 ---
 
 # 3D Human Motion Generation Research Papers
-### Automatically Updated on 2026.12.29
+### Automatically Updated on 2026.12.30
 ## Talking Face
 
 | Publish Date | Title | Authors | PDF | Code |
@@ -959,6 +959,12 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-29**|**Grounding Video Understanding in 4D Motion Evidence**|Xuejun Zhang et.al.|[2612.47136](http://arxiv.org/abs/2612.47136)|null|
+|**2026-12-29**|**ReCAST-WAM: Rethinking Conditioning and Supervision Targets for Robust World-Action Modeling**|Shubin Chen et.al.|[2612.46953](http://arxiv.org/abs/2612.46953)|null|
+|**2026-12-29**|**StrokeForm: Semantic Co-Speech Gesture Generation with Kinematically Grounded Motion Tokens**|Jingchuan Hu et.al.|[2612.46211](http://arxiv.org/abs/2612.46211)|null|
+|**2026-12-29**|**Can Embodied Agents Proactively Take Socially Appropriate Actions?**|Yuto Shibata et.al.|[2612.46056](http://arxiv.org/abs/2612.46056)|null|
+|**2026-12-29**|**TCR-ARM: Tactile Context Representation and Action Refinement for Contact-Rich Robotic Manipulation**|Shilin Zhu et.al.|[2612.46047](http://arxiv.org/abs/2612.46047)|null|
+|**2026-12-29**|**From In-Distribution to Out-of-Distribution: Rethinking Inference and RoPE in World-Action Models**|Jiahao Li et.al.|[2612.45950](http://arxiv.org/abs/2612.45950)|null|
 |**2026-12-28**|**Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation**|Yu-Yang Sheng et.al.|[2612.45387](http://arxiv.org/abs/2612.45387)|null|
 |**2026-12-28**|**Learning to Drive from the Future, Planning Trajectories in One Forward Pass**|Chengrui Dong et.al.|[2612.45006](http://arxiv.org/abs/2612.45006)|null|
 |**2026-12-28**|**HERON-E0: Scaling Unified Skill Learning for Humanoid Loco-Manipulation**|Puyue Wang et.al.|[2612.44790](http://arxiv.org/abs/2612.44790)|null|
@@ -3010,6 +3016,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-29**|**CRAFT-4D: An Evolution-Aware Benchmark for Rethinking What Makes Point Cloud Video Understanding Truly 4D**|Jingkun Yan et.al.|[2612.45961](http://arxiv.org/abs/2612.45961)|null|
 |**2026-12-28**|**Crumble: Large-Scale Pretraining for Human-Object Interaction Reconstruction**|Alexandros Benetatos et.al.|[2612.44439](http://arxiv.org/abs/2612.44439)|null|
 |**2026-12-26**|**HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction**|David Romero et.al.|[2612.42892](http://arxiv.org/abs/2612.42892)|null|
 |**2026-12-26**|**CineRef: Cinematic Reference-Guided Video Generation**|Qihang Zhou et.al.|[2612.39190](http://arxiv.org/abs/2612.39190)|null|
@@ -3432,6 +3439,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-29**|**Toward Calibrating Mental Models of LLM-Infused Search through Onboarding**|Huang Oliver et.al.|[2612.47068](http://arxiv.org/abs/2612.47068)|null|
+|**2026-12-29**|**DtDTree: From Debate to Decision through Interactive Conflict-Centered LLM Debate Trees**|Lan Luo et.al.|[2612.47024](http://arxiv.org/abs/2612.47024)|null|
+|**2026-12-29**|**LogicalCompose: From a Graph of Ideas to an Article**|Marco Falda et.al.|[2612.46978](http://arxiv.org/abs/2612.46978)|null|
+|**2026-12-29**|**Aligned by Default, Divergent on Request:Human LLM Judgments of Social Touch for Embodied AI**|Hiroki Ishizuka et.al.|[2612.46877](http://arxiv.org/abs/2612.46877)|null|
+|**2026-12-29**|**Emotive Room: A BCI Interactive Architectural Interface**|Shuo Feng et.al.|[2612.46809](http://arxiv.org/abs/2612.46809)|null|
+|**2026-12-29**|**DuoRUA: Full-Duplex Human-Robot Interaction While Acting**|Yicheng Shi et.al.|[2612.46803](http://arxiv.org/abs/2612.46803)|null|
+|**2026-12-29**|**A Field-Validated Framework Integrating Digital Twins and Augmented Reality for Pedestrian Blind-Spot Safety Assistance**|Tao Yu et.al.|[2612.46748](http://arxiv.org/abs/2612.46748)|null|
+|**2026-12-29**|**Seeing the Fields: Interactive HTML Modules for Self-Study and a Flipped Electromagnetics Course**|Xuan-Quy Dao et.al.|[2612.46487](http://arxiv.org/abs/2612.46487)|null|
+|**2026-12-29**|**From Suppression to Navigation: Understanding and Designing for Situated LLM Sycophancy**|Yuchen Wu et.al.|[2612.46433](http://arxiv.org/abs/2612.46433)|null|
+|**2026-12-29**|**Task-Oriented Cross-Layer Adaptive Residual Enhancement for EEG Foundation Models**|Chenchao Yu et.al.|[2612.46309](http://arxiv.org/abs/2612.46309)|null|
 |**2026-12-28**|**SteMy: Designing Agentic AI to Support Biology Lab Workflows**|Enson Zheng et.al.|[2612.45214](http://arxiv.org/abs/2612.45214)|null|
 |**2026-12-28**|**Is AI the new calculator? Gains with the tool and learning without it**|Seyed Mahmoud Sajjadi Mohammadabadi et.al.|[2612.45142](http://arxiv.org/abs/2612.45142)|null|
 |**2026-12-28**|**Assessing Embodiment of an Ankle Exoskeleton: Can Wearable Robotic Assistance Preserve Agency?**|Paula Ferreira González et.al.|[2612.45039](http://arxiv.org/abs/2612.45039)|null|
