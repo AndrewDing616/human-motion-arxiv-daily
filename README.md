@@ -1,5 +1,5 @@
 # 3D Human Motion Generation Research Papers
-### Automatically Updated on 2026.12.30
+### Automatically Updated on 2026.12.31
 <details>
   <summary>Table of Contents</summary>
   <ol>
@@ -14,6 +14,13 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-30**|**AnthroVLA: Towards Human-Like Whole-Body Intelligence**|Xuchuan Chen et.al.|[2612.49157](http://arxiv.org/abs/2612.49157)|null|
+|**2026-12-30**|**SkyCUA: Towards Real-Time Computer-Use Agents**|Yuhan Guo et.al.|[2612.48821](http://arxiv.org/abs/2612.48821)|null|
+|**2026-12-30**|**SPINE: A 3D-Stacked, Private Near-Memory Architecture for On-Robot Multi-Rate VLA Inference**|Weikai Xu et.al.|[2612.48608](http://arxiv.org/abs/2612.48608)|null|
+|**2026-12-30**|**CR-VLA: Compression-Robust Vision-Language-Action Models for Remote Deployment**|Chang Wu et.al.|[2612.48262](http://arxiv.org/abs/2612.48262)|null|
+|**2026-12-30**|**Arm2Body: Cross-Morphology Whole-Body Motion Retargeting from Robot Arm Demonstrations**|Zijian Yang et.al.|[2612.47680](http://arxiv.org/abs/2612.47680)|null|
+|**2026-12-30**|**MotionFuse: Multi-Stream Motion Fusion for Motion Generation**|E-Ro Nguyen et.al.|[2612.47675](http://arxiv.org/abs/2612.47675)|null|
+|**2026-12-29**|**SignDiT: Hand-Faithful Pose-Guided Video Generation for Sign Language**|Zhewen He et.al.|[2612.47450](http://arxiv.org/abs/2612.47450)|null|
 |**2026-12-29**|**Grounding Video Understanding in 4D Motion Evidence**|Xuejun Zhang et.al.|[2612.47136](http://arxiv.org/abs/2612.47136)|null|
 |**2026-12-29**|**ReCAST-WAM: Rethinking Conditioning and Supervision Targets for Robust World-Action Modeling**|Shubin Chen et.al.|[2612.46953](http://arxiv.org/abs/2612.46953)|null|
 |**2026-12-29**|**StrokeForm: Semantic Co-Speech Gesture Generation with Kinematically Grounded Motion Tokens**|Jingchuan Hu et.al.|[2612.46211](http://arxiv.org/abs/2612.46211)|null|
@@ -1875,7 +1882,7 @@
 |**2023-12-05**|**Space-Time Diffusion Features for Zero-Shot Text-Driven Motion Transfer**|Danah Yatim et.al.|[2311.17009](http://arxiv.org/abs/2311.17009)|null|
 |**2022-09-01**|**MotionDiffuse: Text-Driven Human Motion Generation with Diffusion Model**|Mingyuan Zhang et.al.|[2208.15001](http://arxiv.org/abs/2208.15001)|null|
 
-<p align=right>(<a href=#updated-on-20261230>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261231>back to top</a>)</p>
 
 ## Human-Scene Interaction (HSI)
 
@@ -2069,7 +2076,7 @@
 |**2022-10-19**|**HUMANISE: Language-conditioned Human Motion Generation in 3D Scenes**|Zan Wang et.al.|[2210.09729](http://arxiv.org/abs/2210.09729)|null|
 |**2022-05-27**|**Towards Diverse and Natural Scene-aware 3D Human Motion Synthesis**|Jingbo Wang et.al.|[2205.13001](http://arxiv.org/abs/2205.13001)|null|
 
-<p align=right>(<a href=#updated-on-20261230>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261231>back to top</a>)</p>
 
 ## Human-Object Interaction (HOI)
 
@@ -2494,12 +2501,22 @@
 |**2021-01-05**|**The Challenges in Modeling Human Performance in 3D Space with Fitts' Law**|Eleftherios Triantafyllidis et.al.|[2101.00260](http://arxiv.org/abs/2101.00260)|null|
 |**2020-09-29**|**Human-Object Interaction Detection:A Quick Survey and Examination of Methods**|Trevor Bergstrom et.al.|[2009.12950](http://arxiv.org/abs/2009.12950)|null|
 
-<p align=right>(<a href=#updated-on-20261230>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261231>back to top</a>)</p>
 
 ## Human-Human Interaction (HHI)
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-30**|**Threat Protection Configuration for AI-Assisted Programming**|Chao Zhang et.al.|[2612.49152](http://arxiv.org/abs/2612.49152)|null|
+|**2026-12-30**|**Designing Child-AI Relationships: Parents' Perspectives on AI Companions**|Lanjing Liu et.al.|[2612.49151](http://arxiv.org/abs/2612.49151)|null|
+|**2026-12-30**|**Context Cards: Understanding How Artists Use Materialized Context to Steer AI Feedback and Reassess Their Creative Intentions**|Wen-Fan Wang et.al.|[2612.49073](http://arxiv.org/abs/2612.49073)|null|
+|**2026-12-30**|**Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions**|Zihan Chen et.al.|[2612.49042](http://arxiv.org/abs/2612.49042)|null|
+|**2026-12-30**|**Doubt Where Doubt Is Due: Metacognitive AI and the Use of Peer Information in Collective Decisions**|Xiang Cheng et.al.|[2612.49032](http://arxiv.org/abs/2612.49032)|null|
+|**2026-12-30**|**Beyond Shared Context: Infrastructuring Human-Agent Work**|Siân Lindley et.al.|[2612.48754](http://arxiv.org/abs/2612.48754)|null|
+|**2026-12-30**|**Who Gets to Decide? Generative AI and Occupational Jurisdiction in UX Practice**|Prakash Chandra Shukla et.al.|[2612.48682](http://arxiv.org/abs/2612.48682)|null|
+|**2026-12-30**|**Exploring Road Crossing Challenges and Accessible eHMI Concepts for Deaf and Hard-of-Hearing Pedestrians: A Multidisciplinary Focus Group Study**|Wenge Xu et.al.|[2612.48580](http://arxiv.org/abs/2612.48580)|null|
+|**2026-12-30**|**Can LLM agents collaborate rationally under a budget?**|Christian Poelitz et.al.|[2612.48433](http://arxiv.org/abs/2612.48433)|null|
+|**2026-12-30**|**InterChartQA: Benchmarking Multimodal Large Language Models for Interaction-Driven Chart Analysis**|Wenjia Hua et.al.|[2612.48365](http://arxiv.org/abs/2612.48365)|null|
 |**2026-12-29**|**Toward Calibrating Mental Models of LLM-Infused Search through Onboarding**|Huang Oliver et.al.|[2612.47068](http://arxiv.org/abs/2612.47068)|null|
 |**2026-12-29**|**DtDTree: From Debate to Decision through Interactive Conflict-Centered LLM Debate Trees**|Lan Luo et.al.|[2612.47024](http://arxiv.org/abs/2612.47024)|null|
 |**2026-12-29**|**LogicalCompose: From a Graph of Ideas to an Article**|Marco Falda et.al.|[2612.46978](http://arxiv.org/abs/2612.46978)|null|
@@ -5452,7 +5469,7 @@
 |**2024-03-29**|**InterGen: Diffusion-based Multi-human Motion Generation under Complex Interactions**|Han Liang et.al.|[2304.05684](http://arxiv.org/abs/2304.05684)|null|
 |**2024-02-26**|**Understanding Entrainment in Human Groups: Optimising Human-Robot Collaboration from Lessons Learned during Human-Human Collaboration**|Eike Schneiders et.al.|[2402.15427](http://arxiv.org/abs/2402.15427)|null|
 
-<p align=right>(<a href=#updated-on-20261230>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261231>back to top</a>)</p>
 
 Notes: 
 

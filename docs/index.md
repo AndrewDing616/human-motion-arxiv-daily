@@ -3,7 +3,7 @@ layout: default
 ---
 
 # 3D Human Motion Generation Research Papers
-### Automatically Updated on 2026.12.30
+### Automatically Updated on 2026.12.31
 ## Talking Face
 
 | Publish Date | Title | Authors | PDF | Code |
@@ -959,6 +959,13 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-30**|**AnthroVLA: Towards Human-Like Whole-Body Intelligence**|Xuchuan Chen et.al.|[2612.49157](http://arxiv.org/abs/2612.49157)|null|
+|**2026-12-30**|**SkyCUA: Towards Real-Time Computer-Use Agents**|Yuhan Guo et.al.|[2612.48821](http://arxiv.org/abs/2612.48821)|null|
+|**2026-12-30**|**SPINE: A 3D-Stacked, Private Near-Memory Architecture for On-Robot Multi-Rate VLA Inference**|Weikai Xu et.al.|[2612.48608](http://arxiv.org/abs/2612.48608)|null|
+|**2026-12-30**|**CR-VLA: Compression-Robust Vision-Language-Action Models for Remote Deployment**|Chang Wu et.al.|[2612.48262](http://arxiv.org/abs/2612.48262)|null|
+|**2026-12-30**|**Arm2Body: Cross-Morphology Whole-Body Motion Retargeting from Robot Arm Demonstrations**|Zijian Yang et.al.|[2612.47680](http://arxiv.org/abs/2612.47680)|null|
+|**2026-12-30**|**MotionFuse: Multi-Stream Motion Fusion for Motion Generation**|E-Ro Nguyen et.al.|[2612.47675](http://arxiv.org/abs/2612.47675)|null|
+|**2026-12-29**|**SignDiT: Hand-Faithful Pose-Guided Video Generation for Sign Language**|Zhewen He et.al.|[2612.47450](http://arxiv.org/abs/2612.47450)|null|
 |**2026-12-29**|**Grounding Video Understanding in 4D Motion Evidence**|Xuejun Zhang et.al.|[2612.47136](http://arxiv.org/abs/2612.47136)|null|
 |**2026-12-29**|**ReCAST-WAM: Rethinking Conditioning and Supervision Targets for Robust World-Action Modeling**|Shubin Chen et.al.|[2612.46953](http://arxiv.org/abs/2612.46953)|null|
 |**2026-12-29**|**StrokeForm: Semantic Co-Speech Gesture Generation with Kinematically Grounded Motion Tokens**|Jingchuan Hu et.al.|[2612.46211](http://arxiv.org/abs/2612.46211)|null|
@@ -3439,6 +3446,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-30**|**Threat Protection Configuration for AI-Assisted Programming**|Chao Zhang et.al.|[2612.49152](http://arxiv.org/abs/2612.49152)|null|
+|**2026-12-30**|**Designing Child-AI Relationships: Parents' Perspectives on AI Companions**|Lanjing Liu et.al.|[2612.49151](http://arxiv.org/abs/2612.49151)|null|
+|**2026-12-30**|**Context Cards: Understanding How Artists Use Materialized Context to Steer AI Feedback and Reassess Their Creative Intentions**|Wen-Fan Wang et.al.|[2612.49073](http://arxiv.org/abs/2612.49073)|null|
+|**2026-12-30**|**Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions**|Zihan Chen et.al.|[2612.49042](http://arxiv.org/abs/2612.49042)|null|
+|**2026-12-30**|**Doubt Where Doubt Is Due: Metacognitive AI and the Use of Peer Information in Collective Decisions**|Xiang Cheng et.al.|[2612.49032](http://arxiv.org/abs/2612.49032)|null|
+|**2026-12-30**|**Beyond Shared Context: Infrastructuring Human-Agent Work**|Siân Lindley et.al.|[2612.48754](http://arxiv.org/abs/2612.48754)|null|
+|**2026-12-30**|**Who Gets to Decide? Generative AI and Occupational Jurisdiction in UX Practice**|Prakash Chandra Shukla et.al.|[2612.48682](http://arxiv.org/abs/2612.48682)|null|
+|**2026-12-30**|**Exploring Road Crossing Challenges and Accessible eHMI Concepts for Deaf and Hard-of-Hearing Pedestrians: A Multidisciplinary Focus Group Study**|Wenge Xu et.al.|[2612.48580](http://arxiv.org/abs/2612.48580)|null|
+|**2026-12-30**|**Can LLM agents collaborate rationally under a budget?**|Christian Poelitz et.al.|[2612.48433](http://arxiv.org/abs/2612.48433)|null|
+|**2026-12-30**|**InterChartQA: Benchmarking Multimodal Large Language Models for Interaction-Driven Chart Analysis**|Wenjia Hua et.al.|[2612.48365](http://arxiv.org/abs/2612.48365)|null|
 |**2026-12-29**|**Toward Calibrating Mental Models of LLM-Infused Search through Onboarding**|Huang Oliver et.al.|[2612.47068](http://arxiv.org/abs/2612.47068)|null|
 |**2026-12-29**|**DtDTree: From Debate to Decision through Interactive Conflict-Centered LLM Debate Trees**|Lan Luo et.al.|[2612.47024](http://arxiv.org/abs/2612.47024)|null|
 |**2026-12-29**|**LogicalCompose: From a Graph of Ideas to an Article**|Marco Falda et.al.|[2612.46978](http://arxiv.org/abs/2612.46978)|null|
