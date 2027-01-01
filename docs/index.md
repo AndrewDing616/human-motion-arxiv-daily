@@ -3,7 +3,7 @@ layout: default
 ---
 
 # 3D Human Motion Generation Research Papers
-### Automatically Updated on 2026.12.31
+### Automatically Updated on 2027.01.01
 ## Talking Face
 
 | Publish Date | Title | Authors | PDF | Code |
@@ -959,6 +959,13 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**PolarFlow: World-Guided Reinforcement Learning via Attraction and Repulsion for One-Step Driving Policies**|Yuhao Wei et.al.|[2612.50734](http://arxiv.org/abs/2612.50734)|null|
+|**2026-12-31**|**PoseAdapt: Pose-Conditioned Action Policy Learning with Test-Time Adaptation for Robotic Manipulation**|Jian Liu et.al.|[2612.50682](http://arxiv.org/abs/2612.50682)|null|
+|**2026-12-31**|**EchoLoco: Adapting Kinematic Motion Planners to Pre-Trained Humanoid Whole-Body Controllers**|Siyuan Fan et.al.|[2612.50194](http://arxiv.org/abs/2612.50194)|null|
+|**2026-12-31**|**DualChainME: Dual-Stream Denoising with Holistic and Chain Views for Text-Based Human Motion Editing**|Xinyang Yuan et.al.|[2612.49990](http://arxiv.org/abs/2612.49990)|null|
+|**2026-12-31**|**DOTS: Demonstration-Guided Humanoid Obstacle Course Traversal from Single-Obstacle Motions**|Haecheol Park et.al.|[2612.49972](http://arxiv.org/abs/2612.49972)|null|
+|**2026-12-31**|**KineBridge-WAM: Bridging 3D Scene Geometry with Robot Actions via Kinematic 3D Velocity for Occlusion-Robust World Action Models**|Chupeng Liu et.al.|[2612.49933](http://arxiv.org/abs/2612.49933)|null|
+|**2026-12-31**|**Progress-Aware Action Generation and Selection for Web Agents**|Joonhyun Jeong et.al.|[2612.49652](http://arxiv.org/abs/2612.49652)|null|
 |**2026-12-30**|**AnthroVLA: Towards Human-Like Whole-Body Intelligence**|Xuchuan Chen et.al.|[2612.49157](http://arxiv.org/abs/2612.49157)|null|
 |**2026-12-30**|**SkyCUA: Towards Real-Time Computer-Use Agents**|Yuhan Guo et.al.|[2612.48821](http://arxiv.org/abs/2612.48821)|null|
 |**2026-12-30**|**SPINE: A 3D-Stacked, Private Near-Memory Architecture for On-Robot Multi-Rate VLA Inference**|Weikai Xu et.al.|[2612.48608](http://arxiv.org/abs/2612.48608)|null|
@@ -3446,6 +3453,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**Temporal Awareness as a Theoretical and Empirical Framework for Understanding Human-Autonomy Interactions**|Esa M. Rantanen et.al.|[2612.51100](http://arxiv.org/abs/2612.51100)|null|
+|**2026-12-31**|**On-the-go Personalization in Low-Vision AR Headsets with AI Agents**|Hrishikesh Haritas et.al.|[2612.50993](http://arxiv.org/abs/2612.50993)|null|
+|**2026-12-31**|**Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents**|Gaole He et.al.|[2612.50913](http://arxiv.org/abs/2612.50913)|null|
+|**2026-12-31**|**Whose Line Is It Anyway? LLM-Mediated Interaction Design in Dramamancer**|Shm Garanganao Almeda et.al.|[2612.50896](http://arxiv.org/abs/2612.50896)|null|
+|**2026-12-31**|**Error XAI: Residual-Based Explanations for Reliable Human-AI Decision Making under Distribution Shifts**|Gaole He et.al.|[2612.50889](http://arxiv.org/abs/2612.50889)|null|
+|**2026-12-31**|**Looking for Trouble: Review Suggestions Help People Catch AI-Generated Video, but Make Them Suspect Real Ones**|Konstantin Sturtzkopf et.al.|[2612.50865](http://arxiv.org/abs/2612.50865)|null|
+|**2026-12-31**|**Exploring Teens' Reflection in/on At-Home Play of Commercial Games**|Nisha Devasia et.al.|[2612.50809](http://arxiv.org/abs/2612.50809)|null|
+|**2026-12-31**|**Socratic Conversational AI for Critical Thinking: When Challenge Feels Productive or Adversarial**|Bingyi Han et.al.|[2612.50525](http://arxiv.org/abs/2612.50525)|null|
+|**2026-12-31**|**DuplexBridge: Enabling Full-Duplex GUI Interaction with Turn-Based Large Multimodal Models**|Caoyuan Ma et.al.|[2612.50494](http://arxiv.org/abs/2612.50494)|null|
+|**2026-12-31**|**Curbing Reward Hacking in AI Agent Swarms Performing Knowledge Work: Evidence From Swarms of up to 100,000 Agents**|Sumer S. Vaid et.al.|[2612.49975](http://arxiv.org/abs/2612.49975)|null|
 |**2026-12-30**|**Threat Protection Configuration for AI-Assisted Programming**|Chao Zhang et.al.|[2612.49152](http://arxiv.org/abs/2612.49152)|null|
 |**2026-12-30**|**Designing Child-AI Relationships: Parents' Perspectives on AI Companions**|Lanjing Liu et.al.|[2612.49151](http://arxiv.org/abs/2612.49151)|null|
 |**2026-12-30**|**Context Cards: Understanding How Artists Use Materialized Context to Steer AI Feedback and Reassess Their Creative Intentions**|Wen-Fan Wang et.al.|[2612.49073](http://arxiv.org/abs/2612.49073)|null|
